@@ -13009,3 +13009,149 @@
 
 ---
 
+## 2026-11-29
+
+**今日高频关键词**：`#生态环境` `#气候变化` `#环境保护` `#碳排放` `#环境监测`
+
+**今日 Top10 热点**
+
+### 1. 部长黄润秋：坚决刹住生态环境监测造假歪风，加大重大典型案件通报曝光力度，严肃开展追责问责，形成不敢造假的强大震慑 - Sohu
+- **来源**：Google News 生态环境
+- **热度**：85.6
+- **链接**：https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2dUN3EzcHdHMDNPRDA3T1hJdmFVczBQUV9rSVNzV0lvMTNuNmpBNW15dGVxSDV3Tl9oQXdNYU9QU2t2R3ZKZlBlTDl1TVk5N2tHVG1Mb284eXBhUkd1dmFZNnVTVmNMSjZ2Vlhuc284M01ManBxcDY1dGFoZjFuaU0ybUU0V1lE?oc=5
+- **摘要**：生态环境部部长黄润秋赴山西、陕西调研，严厉打击监测机构弄虚作假，加大典型案件通报曝光力度，严肃开展追责问责，形成不敢造假的强大震慑。
+- **分析**：该条目涉及【生态环境监测造假】话题，因来源较权威且发布时间较新，热度上升。
+
+### 2. Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+- **来源**：Environmental Research Letters
+- **热度**：80.1
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aeb9f8
+- **摘要**：道路运输是美国温室气体排放的主要来源之一，但不同估算方法和数据来源得出的详细时空估算结果存在差异。 Gurney（2026年《环境研究快报》，094018）将Climate TRACE排放清单中关于道路化石燃料二氧化碳的估算值与Vulcan清单中的相关数据进行了比较。 他们发现，这两个清单在2021年城市排放量方面的平均相对差异（MRD）为70.4%。我们使用更新的Climate TRACE数据（该数据在Gurney等人提交论文前近五个月已公开发布）重新进行了分析，发现平均相对差异（MRD）为8.6%。
+- **分析**：该条目涉及【Climate TRACE】话题，因来源权威性高，热度上升。
+
+### 3. Facing extinction, the world’s largest sea turtle is making a surprising move
+- **来源**：ScienceDaily 环境科学
+- **热度**：79.4
+- **链接**：https://www.sciencedaily.com/releases/2026/11/261127203623.htm
+- **摘要**：世界上最大的海龟可能正在通过在厄瓜多尔较凉爽的海岸线建立新的筑巢地来适应气候变化。研究人员在那里记录到了前所未有的筑巢活动以及令人鼓舞的孵化率。这一发现为这一濒危物种群体带来了一线希望——自20世纪80年代以来，该群体的数量已锐减90%以上。
+- **分析**：该条目涉及【气候变化】话题，因来源权威性高且多家媒体同题报道，热度上升。
+
+### 4. Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+- **来源**：Environmental Research Letters
+- **热度**：78.4
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aeb9fc
+- **摘要**：A Comment on Gurney et al (2026 Environ. Res. Lett.21 094018); G26) attributes our finding of a 70.4% mean relative difference (MRD) between Climate TRACE (CT) and Vulcan urban on-road CO2 emissions to a since-corrected error in one CT release, reporting an 8.6% MRD using corrected data. We ’s claimed correction date, but set this timing question aside to focus on more substantive concerns. The cited correction is a single multiplicative rescaling that, by construction, can—biases the Comment does ’s own claims of unprecedented spatial granularity. We further show that the national- and county-scale ‘agreement’ the Comment cites is uninformative about the sub-national accuracy G26 actually assessed, since CT’s national totals are explicitly calibrated to EDGAR by construction, while county-level differences remain large and widely dispersed. Vulcan’s own independent validation record—against atmospheric radiocarbon inversion, traffic count, and EPA state-level estimates—su’s recommendation that CT’s on-road emissions estimates be used with caution pending independent, peer-reviewed validation remains fully justified.
+- **分析**：该条目涉及【Climate TRACE】话题，因来源权威性高，热度上升。
+
+### 5. A scoping review of psychosocial factors of climate change inaction: implications for climate change communication and education
+- **来源**：Environmental Research Letters
+- **热度**：77.5
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aebcfd
+- **摘要**：气候变化传播与教育工作往往侧重于应对气候变化的认知层面，强调解决气候变化相关挑战的关键途径之一，可能是通过提高公众科学素养，使其更好地理解这一问题的科学原理。 然而，尽管数十年来开展了大量以知识传播为目标、信息密集型的传播与教育工作，但针对气候变化的有意义且持续的行动尚未在广泛范围内实现。这种有效且持续行动的缺失，促使来自多个领域的研究人员开始探讨阻碍气候变化行动的其他因素。 我们对聚焦于与气候变化不作为相关的心理和社会学（心理社会）因素的同行评审实证研究（n = 92）进行了系统性范围综述。 通过主题分析，我们识别出了各研究中的趋势和模式，但也注意到，尚未形成一份与气候不作为相关的、明确的独立心理社会因素清单。 政治意识形态和情绪是被讨论最多的、影响气候变化不作为的因素。其他受到显著关注的社会心理因素包括对气候变化的认知、对机构和领导者的信任、价值观以及效能信念。 为提高气候变化传播与教育成效，最常被推荐的策略包括：关注与气候相关的情绪；解决意识形态和信任问题；以及针对系统性和结构性障碍采取措施。研究结果还强调，高质量的气候传播与教育必须承认并基于人们与其所处环境、社区及个人故事之间的独特联系。
+- **分析**：该条目涉及【气候变化传播】话题，因来源权威性高且多家媒体同题报道，热度上升。
+
+### 6. Enhanced LiCoO<sub>2</sub> cathode bioleaching performance by <em>Shewanella oneidensis</em> MR-1 with thiosulfate addition
+- **来源**：Water Research
+- **热度**：76.5
+- **链接**：https://www.sciencedirect.com/science/article/pii/S0043135426020865?dgcid=rss_sd_all
+- **摘要**：通过添加硫代硫酸盐，利用<em>Shewanella oneidensis</em> MR-1 菌株提升 LiCoO<sub>2</sub> 正极材料的生物浸出性能
+- **分析**：该条目涉及【环境资讯】话题，因来源权威性高且多家媒体同题报道，热度上升。
+
+### 7. Genome-resolved and kinetic insights into microaerobic nitrification, partial denitrification, and anammox-associated nitrogen removal in IFAS biofilms
+- **来源**：Water Research
+- **热度**：75.8
+- **链接**：https://www.sciencedirect.com/science/article/pii/S0043135426020853?dgcid=rss_sd_all
+- **摘要**：基于基因组和动力学分析，揭示了IFAS生物膜中微氧硝化、部分反硝化及与好氧氧化铵相关的氮去除过程，阐明了微生物代谢途径与氮去除机制。
+- **分析**：该条目涉及【环境资讯】话题，因来源权威性高且多家媒体同题报道，热度上升。
+
+### 8. 气候资讯｜11月全球前沿气候科学研究&极端天气气候事件 - ThePaper.cn
+- **来源**：Google News 气候变化
+- **热度**：75.2
+- **链接**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nc3lHN3JBUDN3ZUl5b1l5d1dlem5XRjZaTExfN0lDdDA2dnd3SWNJM1pxcE42MVZ6LTVzVVZfd2hFR0NJdE9xMHY4RE50X3FRQ3IwQXVVa0I0QzM0ZVJVSQ?oc=5
+- **摘要**：COP31会议落幕，气候多边主义面临挑战；研究揭示全球前沿气候科学与极端天气气候事件关联，分析气候变化对极端天气的影响机制与趋势。
+- **分析**：该条目涉及【气候多边主义】话题，因来源较权威且发布时间较新，热度上升。
+
+### 9. 王卫东石建平督导调研省第四生态环境保护督察组转办信访举报问题办理情况时强调边督边改立行立改从严从实推动督察反馈问题整改到位-政务公开 - 青海省人民政府
+- **来源**：Google News 环境保护
+- **热度**：74.5
+- **链接**：https://news.google.com/rss/articles/CBMickFVX3lxTE9nVHFmQTZIY3c5NFdhLUlGZVExcFgtaGt0VGxQWEJYZFJYc3M1ODVnQXZoSFRmVUJtZlJPSTJfMVlCbWc1dGt2djlRY3UtN3o1aXZ1THdNLXMtd0IwX21pVHdpRkQwQWVYVXBWMlliWFY2QQ?oc=5
+- **摘要**：王卫东、石建平督导调研生态环境保护督察组信访举报问题办理情况，强调边督边改、立行立改，要求从严从实推动问题整改到位，确保督察反馈问题得到有效解决。
+- **分析**：该条目涉及【省第四生态环境保护督察组】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+### 10. Three studies link glyphosate to cancer, contradicting claims of Trump EPA
+- **来源**：The Guardian Environment
+- **热度**：74.1
+- **链接**：https://www.theguardian.com/us-news/2026/nov/27/glyphosate-cancer-studies-trump-epa
+- **摘要**：专家称，美国国立卫生研究院（NIH）的研究引发了人们对化工企业影响美国政府农药管理部门问题的担忧。美国政府最高级别的医学研究机构发布了三项新研究，指出全球使用最广泛的农药——草甘膦（“农达”的主要有效成分）与癌症有关。 美国国立卫生研究院（NIH）的研究结果与美国环境保护署（EPA）近期备受争议的结论相悖——后者认为该除草剂并非致癌物——同时也对白宫造成了一记重击，因为白宫一直与“农达”的生产商拜耳公司关系密切。NIH的这三篇论文可能会引发重大的政治和法律后果。 美国环保署目前正根据法院命令，对草甘膦的致癌风险进行重新评估。美国国立卫生研究院的研究结果给美国环保署带来了新的压力，迫使其认定该物质与癌症有关，这将导致对其监管力度适度加强。继续阅读...
+- **分析**：该条目涉及【cancer】话题，因来源权威性高，热度上升。
+
+**今日自动提取候选新词**
+
+- **生态**（出现 3 次）
+  - 上下文：部长黄润秋：坚决刹住生态环境监测造假歪风，加大重大典型案件通报曝光力度，严肃开展追责问责，形成不敢造假的强大震慑 - Sohu
+  - 上下文：王卫东石建平督导调研省第四生态环境保护督察组转办信访举报问题办理情况时强调边督边改立行立改从严从实推动督察反馈问题整改到位-政务公开 - 青海省人民政府
+  - 上下文：生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作 - 证券之星
+- **emissions**（出现 3 次）
+  - 上下文：Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+  - 上下文：Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+  - 上下文：Vegetation decay enhances terrestrial nitrous acid emissions through nitrate reduction
+- **部长**（出现 2 次）
+  - 上下文：部长黄润秋：坚决刹住生态环境监测造假歪风，加大重大典型案件通报曝光力度，严肃开展追责问责，形成不敢造假的强大震慑 - Sohu
+  - 上下文：生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作 - 证券之星
+- **黄润**（出现 2 次）
+  - 上下文：部长黄润秋：坚决刹住生态环境监测造假歪风，加大重大典型案件通报曝光力度，严肃开展追责问责，形成不敢造假的强大震慑 - Sohu
+  - 上下文：生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作 - 证券之星
+- **Comment**（出现 2 次）
+  - 上下文：Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+  - 上下文：Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+- **Assessing**（出现 2 次）
+  - 上下文：Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+  - 上下文：Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+- **accuracy**（出现 2 次）
+  - 上下文：Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+  - 上下文：Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+- **Climate**（出现 2 次）
+  - 上下文：Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+  - 上下文：Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+- **TRACE**（出现 2 次）
+  - 上下文：Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+  - 上下文：Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+- **global**（出现 2 次）
+  - 上下文：Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+  - 上下文：Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+- **vehicular**（出现 2 次）
+  - 上下文：Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+  - 上下文：Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+- **CO2**（出现 2 次）
+  - 上下文：Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+  - 上下文：Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’
+- **extinction**（出现 2 次）
+  - 上下文：Facing extinction, the world’s largest sea turtle is making a surprising move
+  - 上下文：Scientists discover signs of a hidden extinction crisis deep beneath the ocean
+- **world**（出现 2 次）
+  - 上下文：Facing extinction, the world’s largest sea turtle is making a surprising move
+  - 上下文：Audio long read: The world’s most precious brain samples — and what they teach us about being human
+- **气候**（出现 2 次）
+  - 上下文：气候资讯｜11月全球前沿气候科学研究&极端天气气候事件 - ThePaper.cn
+  - 上下文：​专访｜失败的COP31之后，“不能只是坐等下一届气候大会” - 新京报
+- **调研**（出现 2 次）
+  - 上下文：王卫东石建平督导调研省第四生态环境保护督察组转办信访举报问题办理情况时强调边督边改立行立改从严从实推动督察反馈问题整改到位-政务公开 - 青海省人民政府
+  - 上下文：生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作 - 证券之星
+- **情况**（出现 2 次）
+  - 上下文：王卫东石建平督导调研省第四生态环境保护督察组转办信访举报问题办理情况时强调边督边改立行立改从严从实推动督察反馈问题整改到位-政务公开 - 青海省人民政府
+  - 上下文：湖北就丹水河受污染情况成立联合调查组 - 凤凰网
+- **整改**（出现 2 次）
+  - 上下文：王卫东石建平督导调研省第四生态环境保护督察组转办信访举报问题办理情况时强调边督边改立行立改从严从实推动督察反馈问题整改到位-政务公开 - 青海省人民政府
+  - 上下文：秋冬季易高发重污染 “精准发现+差异管控+闭环整改”加强生态环境执法监管 - 央视网
+- **cancer**（出现 2 次）
+  - 上下文：Three studies link glyphosate to cancer, contradicting claims of Trump EPA
+  - 上下文：Life-saving cancer drug pumped out by a plant
+- **COP31**（出现 2 次）
+  - 上下文：​专访｜失败的COP31之后，“不能只是坐等下一届气候大会” - 新京报
+  - 上下文：COP31 Completes Adaptation Fund’s Transition to Serve the Paris Agreement Exclusively, Unlocking New Carbon Market Revenue
+- **执法**（出现 2 次）
+  - 上下文：秋冬季易高发重污染 “精准发现+差异管控+闭环整改”加强生态环境执法监管 - 央视网
+  - 上下文：AI识别环境违法线索！生态环境部推进智慧执法转型 - 凤凰网
+
+---
+

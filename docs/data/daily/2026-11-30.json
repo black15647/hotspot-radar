@@ -1,0 +1,550 @@
+{
+  "report_date": "2026-11-30",
+  "site_name": "环境学子雷达",
+  "total_items": 24,
+  "snapshot_items": 10,
+  "category_stats": {
+    "生态环境": {
+      "count": 6,
+      "total_heat": 446.5
+    },
+    "科研学术": {
+      "count": 2,
+      "total_heat": 164.5
+    },
+    "污染治理": {
+      "count": 2,
+      "total_heat": 143.8
+    },
+    "气候变化": {
+      "count": 7,
+      "total_heat": 492.3
+    },
+    "环境政策": {
+      "count": 4,
+      "total_heat": 268.3
+    },
+    "其他": {
+      "count": 2,
+      "total_heat": 136.3
+    },
+    "水处理": {
+      "count": 1,
+      "total_heat": 63.3
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 27,
+  "failed_sources": 0,
+  "week_total_items": 233,
+  "week_new_keywords": 70,
+  "policy_ratio": 10.3,
+  "items": [
+    {
+      "title": "2026年深入学习贯彻习近平生态文明思想研讨会在京举行 - 中华人民共和国生态环境部",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wUFZnc2RxdlUydEhRVmh1WkRmZEVyY3daQmk3TWlFNjh2QmdkQUQtdkVBOFhYbzdDRGhRdWU3ajR1RzBZZHcwc2Z5UFVucGdieGdPd1VCV0Q0WXY2akNacDlwRjJaWEt0Qy11ekpsQkZOVGtSREE?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-11-30T15:27:05+00:00",
+      "hotness": 84.0,
+      "score_v1": 30.36,
+      "score_v2": 84.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.38,
+        "topic_score": 9.56,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 0.0,
+        "info_score": 9.0,
+        "base": 26.61,
+        "base_max": 70.0,
+        "time_factor": 0.9923,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "中华人民共和国生态环境部",
+        "raw": 26.41,
+        "display_score": 84.0,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部在京召开研讨会，深入学习贯彻习近平生态文明思想，旨在推动生态文明建设工作。",
+      "analysis": "",
+      "topic_tags": [
+        "生态文明思想",
+        "生态环境部"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "Global opportunities for climate-resilient coral reef conservation to 2050",
+      "title_en": "Global opportunities for climate-resilient coral reef conservation to 2050",
+      "title_zh": "到2050年，具有气候韧性的珊瑚礁保护的全球机遇",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec17d",
+      "source": "Environmental Research Letters",
+      "published": "2026-11-30T00:00:00+00:00",
+      "hotness": 83.6,
+      "score_v1": 22.13,
+      "score_v2": 83.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 3.46,
+        "topic_score": 5.82,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 8.0,
+        "base": 31.82,
+        "base_max": 70.0,
+        "time_factor": 0.8155,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 25.95,
+        "display_score": 83.6,
+        "display_mode": "absolute"
+      },
+      "summary": "气候变化正在加速珊瑚礁的衰退，但某些地区可能仍具备在未来变暖条件下维持珊瑚礁存续的条件。 我们汇编了1960年至2025年间的45 064条珊瑚实地观测数据，以及42个气候、生物物理和人类压力预测因子，用于训练机器学习集合模型，以估算2020年和2050年的珊瑚覆盖率和群落组成。 随后，我们采用多目标优化框架，在每个生态区内部选取占珊瑚礁面积30%的区域（符合GBF“30×30”目标），该区域在当前和未来能同时最大化珊瑚覆盖率、群落组成、空间凝聚力以及作为气候韧性指标的模型确定性。 最后，我们参照三个全球珊瑚礁栖息地图层对研究结果进行了验证，其中包括来自“艾伦珊瑚图集”（Allen Coral Atlas）的两项产品（可见珊瑚礁范围和珊瑚栖息地子集）以及联合国环境规划署世界保护监测中心（UNEP-WCMC）的全球珊瑚礁分布图。 这三个图层共识别出36 466–167 352平方公里的珊瑚礁区域，这些区域预计具有相对较高的韧性，能够抵御气候变化，覆盖了79–81个国家的专属经济区（EEZ）以及57–60个领地和管辖区。 这些发现表明，如何将实证观测与多变量机器学习相结合，以高分辨率绘制具有气候韧性的候选珊瑚礁分布图，并揭示了其分布虽不均衡但遍及全球的特征。 尽管预测能力有限且各区域之间存在差异，但我们的研究结果指出了未来最有可能维持功能性珊瑚礁的候选地点（而非确定的优先保护区），应结合当地知识、国家评估以及更完善的监测数据，为保护政策、资金分配和管理提供依据。",
+      "analysis": "",
+      "topic_tags": [
+        "机器学习"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "Fisheries are smarter — but will they be sustainable?",
+      "title_en": "Fisheries are smarter — but will they be sustainable?",
+      "title_zh": "渔业变得更“智能”了——但能否实现可持续发展？",
+      "link": "https://www.nature.com/articles/d41586-026-03886-3",
+      "source": "Nature",
+      "published": "2026-11-30T00:00:00+00:00",
+      "hotness": 80.9,
+      "score_v1": 22.13,
+      "score_v2": 80.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 4.72,
+        "topic_score": 7.08,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 28.08,
+        "base_max": 70.0,
+        "time_factor": 0.8155,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Nature",
+        "raw": 22.9,
+        "display_score": 80.9,
+        "display_mode": "absolute"
+      },
+      "summary": "《自然》杂志，。在气候变暖的背景下，如果能找到平衡点，利用人工智能、卫星互联网和机器人技术既能提高渔获量，又能保护物种。",
+      "analysis": "",
+      "topic_tags": [
+        "人工智能",
+        "机器人技术"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [
+        "可持续发展"
+      ]
+    },
+    {
+      "title": "涉事企业借涨水排污，湖北丹水河污染事件4名嫌犯被抓 - 新浪新闻_手机新浪网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWGtmUU1VOElHaWI4QW56WURPRTVfSkhReXhta3JtaFUwbFBhRlBaUUREVUVEckV3bmNCLXpyYUlsT0hUdDh0UlZYdVhfQXJYX1A3a1pBa0l4SUo5WDNOM0N1UEhNdWdYVE5HNHJiMk1QYTlwdEVRaG5JRXFyNDVHS25zMl9ZX1phOUN0X1FpSWlTR01Pak80TGNheElxUQ?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-11-30T06:51:00+00:00",
+      "hotness": 80.0,
+      "score_v1": 15.42,
+      "score_v2": 80.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 24.81,
+        "base_max": 70.0,
+        "time_factor": 0.8869,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "手机新浪网",
+        "raw": 22.0,
+        "display_score": 80.0,
+        "display_mode": "absolute"
+      },
+      "summary": "执法部门抓获4名涉嫌利用雨水管网偷排污水的嫌疑人，该事件导致丹水河出现大面积死鱼死鱼死虾，水质严重污染。",
+      "analysis": "",
+      "topic_tags": [
+        "丹水河污染事件",
+        "涨水排污"
+      ],
+      "category": "污染治理",
+      "matched_keywords": []
+    },
+    {
+      "title": "站上联合国气候大会分享“中国方案” 郑州“小巨人”破解温室气体管控难题 - 中国日报网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kVGVTSTZlY2o5QVhpX0Jvb28tYmJicjhfX21ZanJVNDdNb0QxVnVoNlhBb3dSV25EbG9SSWlNbGhhWG9sTmNucEZTdHA4UEYycVdaYVcxV3J5bXFNSXpOYk85cEJYVVMzRGhfZGx0NEFabzNzT2pSZTdCcHU?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-11-30T02:54:49+00:00",
+      "hotness": 79.6,
+      "score_v1": 20.39,
+      "score_v2": 79.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 6.36,
+        "topic_score": 8.72,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 8.76,
+        "info_score": 0.0,
+        "base": 25.53,
+        "base_max": 70.0,
+        "time_factor": 0.8446,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "中国日报网",
+        "raw": 21.56,
+        "display_score": 79.6,
+        "display_mode": "absolute"
+      },
+      "summary": "郑州‘小巨人’技术在联合国气候大会上分享，成功破解温室气体管控难题，展示了中国在气候治理方面的创新方案。",
+      "analysis": "",
+      "topic_tags": [
+        "温室气体管控"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "温室气体"
+      ]
+    },
+    {
+      "title": "云南镇雄一小学附近“冒出”煤矸石堆场，生态环境部门受理举报 - ThePaper.cn",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xaWJyMUJLTjJvRFllbmJfMU9SUkQ1ZzlBMDJ5a3czSnRXNWxFM0kzNzFhRGcwZ0JqZTJhRFQzaExyNVROMHZGMDVGdVBaRmVJR29QLVZOT1h5QUZLNlY3Yw?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-11-30T08:37:01+00:00",
+      "hotness": 77.5,
+      "score_v1": 27.94,
+      "score_v2": 77.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.38,
+        "topic_score": 9.56,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 21.61,
+        "base_max": 70.0,
+        "time_factor": 0.9071,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "ThePaper.cn",
+        "raw": 19.61,
+        "display_score": 77.5,
+        "display_mode": "absolute"
+      },
+      "summary": "云南镇雄县一小学附近新现煤矸石堆场，引发师生关注，生态环境部门已受理举报并介入调查处理。",
+      "analysis": "",
+      "topic_tags": [
+        "昭通市生态环境局"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "The spatial divergence of Arctic marine heatwaves: mean shifts versus variance amplification",
+      "title_en": "The spatial divergence of Arctic marine heatwaves: mean shifts versus variance amplification",
+      "title_zh": "北极海洋热浪的空间分化：均值偏移与方差放大",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec030",
+      "source": "Environmental Research Letters",
+      "published": "2026-11-30T00:00:00+00:00",
+      "hotness": 77.4,
+      "score_v1": 16.13,
+      "score_v2": 77.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 24.0,
+        "base_max": 70.0,
+        "time_factor": 0.8155,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 19.57,
+        "display_score": 77.4,
+        "display_mode": "absolute"
+      },
+      "summary": "在北极放大效应这一更广泛的背景下，海冰的快速消融导致越来越多的开水区暴露在夏季增强的表层加热中，从而催生了一种新兴的海洋热浪（MHWs）现象。 通过综合分析数十年（1982–2024年）的卫星观测数据和再分析数据，我们确立了截然不同的海洋环境与海表温度（SST）变化路径之间的空间明确关联。 我们采用统计确定的2002年左右的时间分界点，将观测记录划分为基线期（1982–2001）和近期变暖期（2002–2024），从而揭示了北极热力模式中存在的根本性空间分化： 在大西洋流入区，持续的海洋热输送推动平均海表温度逐步升高，从而加剧了海洋热波（MHW）的发生频率；而在季节性海冰区（SIZ），海冰退缩引发的辐射强迫加剧了海表温度的变异性，进而主要导致极端海洋热波强度的增强。 这些截然不同的物理机制意味着生态影响也各不相同——流入区存在持续的热压力，而季节性海冰区则出现间歇性、高强度的热事件——这凸显了开展空间差异化北极MHW风险评估的必要性。",
+      "analysis": "",
+      "topic_tags": [
+        "海洋热浪"
+      ],
+      "category": "气候变化",
+      "matched_keywords": []
+    },
+    {
+      "title": "Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’",
+      "title_en": "Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’",
+      "title_zh": "对《评估Climate TRACE全球机动车二氧化碳排放数据的准确性》一文的评论",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aeb9f8",
+      "source": "Environmental Research Letters",
+      "published": "2026-11-27T00:00:00+00:00",
+      "hotness": 76.7,
+      "score_v1": 23.26,
+      "score_v2": 76.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 9.25,
+        "topic_score": 11.61,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 41.61,
+        "base_max": 70.0,
+        "time_factor": 0.4539,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 18.89,
+        "display_score": 76.7,
+        "display_mode": "absolute"
+      },
+      "summary": "道路运输是美国温室气体排放的主要来源之一，但不同估算方法和数据来源得出的详细时空估算结果存在差异。 Gurney（2026，《环境研究快报》21卷 094018）将Climate TRACE排放清单中关于道路化石燃料二氧化碳的估算值与Vulcan清单中的估算值进行了比较。 他们发现，这两个清单在2021年城市排放量方面的平均相对差异（MRD）为70.4%。我们使用更新的Climate TRACE数据（该数据在Gurney等人提交论文前近五个月已公开发布）重新进行了分析，发现平均相对差异（MRD）为8.6%。",
+      "analysis": "",
+      "topic_tags": [
+        "Climate TRACE",
+        "温室气体排放",
+        "化石燃料二氧化碳"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "碳排放",
+        "温室气体"
+      ]
+    },
+    {
+      "title": "重庆市第二轮第六批生态环境保护例行督察即将启动：地方、部门、企业穿透问效 - 凤凰网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwcV9BQjRMRC1aTlNRNzROd1Yza2tuNXVydW5iS1ZNSU9Scm1FNEExMzI2cTdmTWNhU0gxN2VHT3FpWUVPYkNNejh3?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-11-30T11:01:42+00:00",
+      "hotness": 74.4,
+      "score_v1": 36.72,
+      "score_v2": 74.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 9.79,
+        "topic_score": 14.98,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 0.0,
+        "info_score": 5.0,
+        "base": 28.03,
+        "base_max": 70.0,
+        "time_factor": 0.9358,
+        "density_factor": 0.65,
+        "density_note": "地方政务通稿",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "凤凰网",
+        "raw": 17.05,
+        "display_score": 74.4,
+        "display_mode": "absolute"
+      },
+      "summary": "重庆市将启动第二轮第六批生态环境保护例行督察，重点对地方、部门及企业进行穿透式问效，推动生态环境问题整改。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境保护",
+        "例行督察"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护",
+        "督察"
+      ]
+    },
+    {
+      "title": "一图读懂：排污许可证中的排放标准如何确定？_部门动态_首都之窗 - 北京市人民政府门户网站",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90VXlLX0FFNnRaWHVVVlRmUy1ZeWZRV1IxMlhvdzEwZVlmbTAxZGxsMktqanJpM21CZkpPT0tFeXAwTGQ0YjFYSjdCdm8zSjloTnBsdmF3Z2FxODZuR2hWa3ZaMlZJOXpMOUhqdmpHMHlUejVE?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-11-30T06:25:00+00:00",
+      "hotness": 72.5,
+      "score_v1": 19.3,
+      "score_v2": 72.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 9.66,
+        "topic_score": 9.66,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 0.0,
+        "base": 17.71,
+        "base_max": 70.0,
+        "time_factor": 0.8821,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "北京市人民政府门户网站",
+        "raw": 15.62,
+        "display_score": 72.5,
+        "display_mode": "absolute"
+      },
+      "summary": "文章详细解读了排污许可证中排放标准的制定流程、依据及核心要素，帮助企业和公众理解标准设定逻辑。",
+      "analysis": "",
+      "topic_tags": [
+        "排污许可证",
+        "排放标准"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "排污许可"
+      ]
+    }
+  ]
+}

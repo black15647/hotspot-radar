@@ -1,28 +1,28 @@
 {
-  "report_date": "2026-11-30",
-  "date": "2026-11-30",
+  "report_date": "2026-12-01",
+  "date": "2026-12-01",
   "site_name": "环境学子雷达",
-  "total_items": 24,
+  "total_items": 33,
   "total_sources": 28,
   "success_sources": 27,
   "failed_sources": 0,
-  "week_total_items": 233,
-  "week_new_keywords": 70,
-  "policy_ratio": 10.3,
+  "week_total_items": 226,
+  "week_new_keywords": 72,
+  "policy_ratio": 11.5,
   "items": [
     {
-      "title": "2026年深入学习贯彻习近平生态文明思想研讨会在京举行 - 中华人民共和国生态环境部",
+      "title": "关于印发《海阳核电厂3号机组运行许可证颁发前综合检查暨生态环境保护“三同时”检查报告》的函 - 国际电力网",
       "title_en": "",
       "title_zh": "",
       "summary_en": "",
       "summary_zh": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wUFZnc2RxdlUydEhRVmh1WkRmZEVyY3daQmk3TWlFNjh2QmdkQUQtdkVBOFhYbzdDRGhRdWU3ajR1RzBZZHcwc2Z5UFVucGdieGdPd1VCV0Q0WXY2akNacDlwRjJaWEt0Qy11ekpsQkZOVGtSREE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BQ21vMmIwUGZiM3FZYkJUWERNQUx2WldESzRBYTN6eDdxTVJNVWhzaW1Mc2tucWNEQ3pObVJQQmVWOVFMMzNXQVdjaXM2ckVvRXh1RmFseXg2amVQ?oc=5",
       "source": "Google News 环境保护",
-      "published": "2026-11-30T15:27:05+00:00",
-      "hotness": 84.0,
-      "score": 84.0,
-      "score_v1": 30.36,
-      "score_v2": 84.0,
+      "published": "2026-12-01T01:00:12+00:00",
+      "hotness": 92.3,
+      "score": 92.3,
+      "score_v1": 42.23,
+      "score_v2": 92.3,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -32,36 +32,104 @@
           "information": 16.0
         },
         "authority_score": 8.05,
-        "keyword_idf_score": 4.38,
-        "topic_score": 9.56,
-        "topic_burst_score": 5.19,
-        "topic_burst_count": 5,
-        "resonance_score": 0.0,
-        "info_score": 9.0,
-        "base": 26.61,
+        "keyword_idf_score": 7.34,
+        "topic_score": 12.84,
+        "topic_burst_score": 5.51,
+        "topic_burst_count": 6,
+        "resonance_score": 15.56,
+        "info_score": 5.0,
+        "base": 41.46,
         "base_max": 70.0,
-        "time_factor": 0.9923,
+        "time_factor": 0.988,
         "density_factor": 1.0,
         "density_note": "",
         "repeat_penalty": 1.0,
         "repeat_excused": false,
-        "event_size": 1,
-        "event_media_count": 1,
+        "event_size": 5,
+        "event_media_count": 4,
+        "event_cluster_source": "ai",
+        "origin_source": "国际电力网",
+        "raw": 40.96,
+        "display_score": 92.3,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 3.6,
+        "keyword_score": 4.0,
+        "time_score": 9.63,
+        "topic_bonus": 20.0,
+        "total": 42.23
+      },
+      "summary": "国际电力网报道，该文件涉及海阳核电3号机组运行许可前的综合检查及生态环境保护‘三同时’检查报告的印发工作。",
+      "analysis": "该条目涉及【海阳核电厂】话题，因来源较权威且发布时间较新，热度上升。",
+      "topic_tags": [
+        "海阳核电厂",
+        "核电",
+        "生态环境保护"
+      ],
+      "category": "能源与碳中和",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护"
+      ],
+      "keywords": [
+        "生态环境",
+        "环境保护"
+      ]
+    },
+    {
+      "title": "2026年深入学习贯彻习近平生态文明思想研讨会在京举行 - 中华人民共和国生态环境部",
+      "title_en": "",
+      "title_zh": "",
+      "summary_en": "",
+      "summary_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wUFZnc2RxdlUydEhRVmh1WkRmZEVyY3daQmk3TWlFNjh2QmdkQUQtdkVBOFhYbzdDRGhRdWU3ajR1RzBZZHcwc2Z5UFVucGdieGdPd1VCV0Q0WXY2akNacDlwRjJaWEt0Qy11ekpsQkZOVGtSREE?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-11-30T15:41:36+00:00",
+      "hotness": 90.7,
+      "score": 90.7,
+      "score_v1": 29.14,
+      "score_v2": 90.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.37,
+        "topic_score": 9.87,
+        "topic_burst_score": 5.51,
+        "topic_burst_count": 6,
+        "resonance_score": 15.56,
+        "info_score": 9.0,
+        "base": 42.49,
+        "base_max": 70.0,
+        "time_factor": 0.8755,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 5,
+        "event_media_count": 4,
         "event_cluster_source": "ai",
         "origin_source": "中华人民共和国生态环境部",
-        "raw": 26.41,
-        "display_score": 84.0,
+        "raw": 37.2,
+        "display_score": 90.7,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 3.6,
         "keyword_score": 2.0,
-        "time_score": 9.76,
-        "topic_bonus": 10.0,
-        "total": 30.36
+        "time_score": 6.54,
+        "topic_bonus": 12.0,
+        "total": 29.14
       },
-      "summary": "生态环境部在京召开研讨会，深入学习贯彻习近平生态文明思想，旨在推动生态文明建设工作。",
+      "summary": "生态环境部在京召开2026年研讨会，深入学习贯彻习近平生态文明思想，部署生态文明建设相关工作。",
       "analysis": "该条目涉及【生态文明思想】话题，因来源较权威且发布时间较新，热度上升。",
       "topic_tags": [
         "生态文明思想",
@@ -76,18 +144,84 @@
       ]
     },
     {
+      "title": "国际海事组织海上环境保护委员会会议开幕 - Sohu",
+      "title_en": "",
+      "title_zh": "",
+      "summary_en": "",
+      "summary_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVVUeHZHSm1SRHlFOUVzVjMxY0dLc3lWcXFTdkk5UXpCMWVHdEFxUzJIUExldUFGZHhkLU9JZmhER29EYVRQY1ZVS1loMHI2WFE0NmRmVXEtYmZxdmUwWG1xZjBFMjlhMm10Y3lLUGYtTHhYWkhYcjVmTUdSS2UzaERvTnBBRGpGY1Mw?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-01T01:13:00+00:00",
+      "hotness": 88.3,
+      "score": 88.3,
+      "score_v1": 28.32,
+      "score_v2": 88.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.67,
+        "topic_score": 9.33,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
+        "resonance_score": 15.56,
+        "info_score": 0.0,
+        "base": 32.94,
+        "base_max": 70.0,
+        "time_factor": 0.9909,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 5,
+        "event_media_count": 4,
+        "event_cluster_source": "ai",
+        "origin_source": "Sohu",
+        "raw": 32.64,
+        "display_score": 88.3,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 3.6,
+        "keyword_score": 2.0,
+        "time_score": 9.72,
+        "topic_bonus": 8.0,
+        "total": 28.32
+      },
+      "summary": "国际海事组织海上环境保护委员会第85届会议在英国伦敦开幕，聚焦全球航运业温室气体排放、压载水管理及船舶污染防治等议题。",
+      "analysis": "该条目涉及【海上环境保护委员会】话题，因来源较权威且发布时间较新，热度上升。",
+      "topic_tags": [
+        "海上环境保护委员会",
+        "温室气体排放",
+        "压载水管理"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "环境保护"
+      ],
+      "keywords": [
+        "环境保护"
+      ]
+    },
+    {
       "title": "Global opportunities for climate-resilient coral reef conservation to 2050",
       "title_en": "Global opportunities for climate-resilient coral reef conservation to 2050",
       "title_zh": "到2050年，具有气候韧性的珊瑚礁保护的全球机遇",
       "summary_en": "Climate change is accelerating the decline of coral reefs, yet some locations may retain conditions that support persistence under future warming. We compiled 45 064 coral field observations from 1960–2025 and 42 climate, biophysical, and human-pressure predictors to train machine-learning ensembles estimating coral cover and community composition in 2020 and 2050. We then used a multi-objective optimization framework to select, within each ecoregion, 30% of the reef area (consistent with the GBF 30 × 30 target) that jointly maximized current and future coral cover, community composition, spatial cohesion, and model certainty as indicators of climate resilience. Finally, we evaluated our results against three global coral reef habitat layers, including two products from the Allen Coral Atlas (visible reef extent and a coral habitat subset) and a UNEP-WCMC global distribution of coral reefs. The three layers identify between 36 466–167 352 km2 of coral reef areas with relatively high projected persistence to survive climate change, spanning 79–81 national EEZs and 57–60 territories and jurisdictions. These findings show how empirical observations and multivariate machine learning can be combined to map candidate climate-resilient reefs at fine resolution, and reveal their uneven but widespread global distribution. While predictive skill was modest and varied among provinces, our results identify candidate locations with the highest probability of sustaining functioning coral reef futures rather than definitive priorities, and should be combined with local knowledge, national assessments and improved monitoring data to inform conservation policy, finance and management.",
-      "summary_zh": "气候变化正在加速珊瑚礁的衰退，但某些地区可能仍具备在未来变暖条件下维持珊瑚礁存续的条件。 我们汇编了1960年至2025年间的45 064条珊瑚实地观测数据，以及42个气候、生物物理和人类压力预测因子，用于训练机器学习集合模型，以估算2020年和2050年的珊瑚覆盖率和群落组成。 随后，我们采用多目标优化框架，在每个生态区内部选取占珊瑚礁面积30%的区域（符合GBF“30×30”目标），该区域在当前和未来能同时最大化珊瑚覆盖率、群落组成、空间凝聚力以及作为气候韧性指标的模型确定性。 最后，我们参照三个全球珊瑚礁栖息地图层对研究结果进行了验证，其中包括来自“艾伦珊瑚图集”（Allen Coral Atlas）的两项产品（可见珊瑚礁范围和珊瑚栖息地子集）以及联合国环境规划署世界保护监测中心（UNEP-WCMC）的全球珊瑚礁分布图。 这三个图层共识别出36 466–167 352平方公里的珊瑚礁区域，这些区域预计具有相对较高的韧性，能够抵御气候变化，覆盖了79–81个国家的专属经济区（EEZ）以及57–60个领地和管辖区。 这些发现表明，如何将实证观测与多变量机器学习相结合，以高分辨率绘制具有气候韧性的候选珊瑚礁分布图，并揭示了其分布虽不均衡但遍及全球的特征。 尽管预测能力有限且各区域之间存在差异，但我们的研究结果指出了未来最有可能维持功能性珊瑚礁的候选地点（而非确定的优先保护区），应结合当地知识、国家评估以及更完善的监测数据，为保护政策、资金分配和管理提供依据。",
+      "summary_zh": "气候变化正在加速珊瑚礁的衰退，但某些地区可能仍具备在未来变暖条件下维持珊瑚礁存续的条件。 我们汇编了1960年至2025年间的45 064条珊瑚实地观测数据，以及42个气候、生物物理和人类压力预测因子，用于训练机器学习集合模型，以估算2020年和2050年的珊瑚覆盖率和群落组成。 随后，我们采用多目标优化框架，在每个生态区内部选取30%的珊瑚礁面积（符合“全球生物多样性框架”（GBF）30×30目标），该区域在当前和未来的珊瑚覆盖度、群落组成、空间凝聚力以及作为气候韧性指标的模型确定性方面实现了综合最大化。 最后，我们参照三个全球珊瑚礁栖息地图层对研究结果进行了验证，其中包括来自“艾伦珊瑚图集”（Allen Coral Atlas）的两个产品（可见珊瑚礁范围和珊瑚栖息地子集）以及联合国环境规划署世界保护监测中心（UNEP-WCMC）的全球珊瑚礁分布图。 这三个图层共识别出36 466–167 352平方公里的珊瑚礁区域，这些区域预计具有相对较高的韧性，能够抵御气候变化，覆盖了79–81个国家的专属经济区（EEZ）以及57–60个领地和管辖区。 这些发现表明，如何将实证观测与多变量机器学习相结合，以高分辨率绘制具有气候韧性的候选珊瑚礁分布图，并揭示了其分布虽不均匀但遍及全球的特征。 尽管预测能力有限且各区域之间存在差异，但我们的研究结果指出了未来最有可能维持功能性珊瑚礁的候选地点（而非绝对优先区域），应结合当地知识、国家评估以及更完善的监测数据，为保护政策、资金和管理提供依据。",
       "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec17d",
       "source": "Environmental Research Letters",
       "published": "2026-11-30T00:00:00+00:00",
-      "hotness": 83.6,
-      "score": 83.6,
-      "score_v1": 22.13,
-      "score_v2": 83.6,
+      "hotness": 85.1,
+      "score": 85.1,
+      "score_v1": 28.4,
+      "score_v2": 85.1,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -97,15 +231,15 @@
           "information": 16.0
         },
         "authority_score": 18.0,
-        "keyword_idf_score": 3.46,
-        "topic_score": 5.82,
-        "topic_burst_score": 2.36,
-        "topic_burst_count": 2,
+        "keyword_idf_score": 7.53,
+        "topic_score": 12.19,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
         "resonance_score": 0.0,
         "info_score": 8.0,
-        "base": 31.82,
+        "base": 38.19,
         "base_max": 70.0,
-        "time_factor": 0.8155,
+        "time_factor": 0.729,
         "density_factor": 1.0,
         "density_note": "",
         "repeat_penalty": 1.0,
@@ -114,219 +248,31 @@
         "event_media_count": 1,
         "event_cluster_source": "ai",
         "origin_source": "Environmental Research Letters",
-        "raw": 25.95,
-        "display_score": 83.6,
+        "raw": 27.84,
+        "display_score": 85.1,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 6.0,
-        "keyword_score": 2.0,
-        "time_score": 5.13,
-        "topic_bonus": 4.0,
-        "total": 22.13
+        "keyword_score": 4.0,
+        "time_score": 3.4,
+        "topic_bonus": 10.0,
+        "total": 28.4
       },
-      "summary": "气候变化正在加速珊瑚礁的衰退，但某些地区可能仍具备在未来变暖条件下维持珊瑚礁存续的条件。 我们汇编了1960年至2025年间的45 064条珊瑚实地观测数据，以及42个气候、生物物理和人类压力预测因子，用于训练机器学习集合模型，以估算2020年和2050年的珊瑚覆盖率和群落组成。 随后，我们采用多目标优化框架，在每个生态区内部选取占珊瑚礁面积30%的区域（符合GBF“30×30”目标），该区域在当前和未来能同时最大化珊瑚覆盖率、群落组成、空间凝聚力以及作为气候韧性指标的模型确定性。 最后，我们参照三个全球珊瑚礁栖息地图层对研究结果进行了验证，其中包括来自“艾伦珊瑚图集”（Allen Coral Atlas）的两项产品（可见珊瑚礁范围和珊瑚栖息地子集）以及联合国环境规划署世界保护监测中心（UNEP-WCMC）的全球珊瑚礁分布图。 这三个图层共识别出36 466–167 352平方公里的珊瑚礁区域，这些区域预计具有相对较高的韧性，能够抵御气候变化，覆盖了79–81个国家的专属经济区（EEZ）以及57–60个领地和管辖区。 这些发现表明，如何将实证观测与多变量机器学习相结合，以高分辨率绘制具有气候韧性的候选珊瑚礁分布图，并揭示了其分布虽不均衡但遍及全球的特征。 尽管预测能力有限且各区域之间存在差异，但我们的研究结果指出了未来最有可能维持功能性珊瑚礁的候选地点（而非确定的优先保护区），应结合当地知识、国家评估以及更完善的监测数据，为保护政策、资金分配和管理提供依据。",
-      "analysis": "该条目涉及【机器学习】话题，因来源权威性高，热度上升。",
+      "summary": "气候变化正在加速珊瑚礁的衰退，但某些地区可能仍具备在未来变暖条件下维持珊瑚礁存续的条件。 我们汇编了1960年至2025年间的45 064条珊瑚实地观测数据，以及42个气候、生物物理和人类压力预测因子，用于训练机器学习集合模型，以估算2020年和2050年的珊瑚覆盖率和群落组成。 随后，我们采用多目标优化框架，在每个生态区内部选取30%的珊瑚礁面积（符合“全球生物多样性框架”（GBF）30×30目标），该区域在当前和未来的珊瑚覆盖度、群落组成、空间凝聚力以及作为气候韧性指标的模型确定性方面实现了综合最大化。 最后，我们参照三个全球珊瑚礁栖息地图层对研究结果进行了验证，其中包括来自“艾伦珊瑚图集”（Allen Coral Atlas）的两个产品（可见珊瑚礁范围和珊瑚栖息地子集）以及联合国环境规划署世界保护监测中心（UNEP-WCMC）的全球珊瑚礁分布图。 这三个图层共识别出36 466–167 352平方公里的珊瑚礁区域，这些区域预计具有相对较高的韧性，能够抵御气候变化，覆盖了79–81个国家的专属经济区（EEZ）以及57–60个领地和管辖区。 这些发现表明，如何将实证观测与多变量机器学习相结合，以高分辨率绘制具有气候韧性的候选珊瑚礁分布图，并揭示了其分布虽不均匀但遍及全球的特征。 尽管预测能力有限且各区域之间存在差异，但我们的研究结果指出了未来最有可能维持功能性珊瑚礁的候选地点（而非绝对优先区域），应结合当地知识、国家评估以及更完善的监测数据，为保护政策、资金和管理提供依据。",
+      "analysis": "该条目涉及【机器学习】话题，因来源权威性高且话题稀缺度高，热度上升。",
       "topic_tags": [
         "机器学习"
       ],
       "category": "科研学术",
       "matched_keywords": [
-        "气候变化"
+        "气候变化",
+        "生物多样性"
       ],
       "keywords": [
-        "气候变化"
-      ]
-    },
-    {
-      "title": "Fisheries are smarter — but will they be sustainable?",
-      "title_en": "Fisheries are smarter — but will they be sustainable?",
-      "title_zh": "渔业变得更“智能”了——但能否实现可持续发展？",
-      "summary_en": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03886-3Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
-      "summary_zh": "《自然》杂志，在线发表于：2026年11月30日；doi:10.1038/d41586-026-03886-3。在气候变暖的背景下，如果能找到平衡点，利用人工智能、卫星互联网和机器人技术既能提高渔获量，又能保护物种。",
-      "link": "https://www.nature.com/articles/d41586-026-03886-3",
-      "source": "Nature",
-      "published": "2026-11-30T00:00:00+00:00",
-      "hotness": 80.9,
-      "score": 80.9,
-      "score_v1": 22.13,
-      "score_v2": 80.9,
-      "score_breakdown": {
-        "algorithm": "v3.0",
-        "dimension_max": {
-          "authority": 18.0,
-          "topic": 18.0,
-          "resonance": 18.0,
-          "information": 16.0
-        },
-        "authority_score": 18.0,
-        "keyword_idf_score": 4.72,
-        "topic_score": 7.08,
-        "topic_burst_score": 2.36,
-        "topic_burst_count": 2,
-        "resonance_score": 0.0,
-        "info_score": 3.0,
-        "base": 28.08,
-        "base_max": 70.0,
-        "time_factor": 0.8155,
-        "density_factor": 1.0,
-        "density_note": "",
-        "repeat_penalty": 1.0,
-        "repeat_excused": false,
-        "event_size": 1,
-        "event_media_count": 1,
-        "event_cluster_source": "ai",
-        "origin_source": "Nature",
-        "raw": 22.9,
-        "display_score": 80.9,
-        "display_mode": "absolute"
-      },
-      "score_v1_breakdown": {
-        "base": 5.0,
-        "source_score": 6.0,
-        "keyword_score": 2.0,
-        "time_score": 5.13,
-        "topic_bonus": 4.0,
-        "total": 22.13
-      },
-      "summary": "《自然》杂志，。在气候变暖的背景下，如果能找到平衡点，利用人工智能、卫星互联网和机器人技术既能提高渔获量，又能保护物种。",
-      "analysis": "该条目涉及【人工智能】话题，因来源权威性高，热度上升。",
-      "topic_tags": [
-        "人工智能",
-        "机器人技术"
-      ],
-      "category": "科研学术",
-      "matched_keywords": [
-        "可持续发展"
-      ],
-      "keywords": [
-        "可持续发展"
-      ]
-    },
-    {
-      "title": "涉事企业借涨水排污，湖北丹水河污染事件4名嫌犯被抓 - 新浪新闻_手机新浪网",
-      "title_en": "",
-      "title_zh": "",
-      "summary_en": "",
-      "summary_zh": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWGtmUU1VOElHaWI4QW56WURPRTVfSkhReXhta3JtaFUwbFBhRlBaUUREVUVEckV3bmNCLXpyYUlsT0hUdDh0UlZYdVhfQXJYX1A3a1pBa0l4SUo5WDNOM0N1UEhNdWdYVE5HNHJiMk1QYTlwdEVRaG5JRXFyNDVHS25zMl9ZX1phOUN0X1FpSWlTR01Pak80TGNheElxUQ?oc=5",
-      "source": "Google News 环境污染",
-      "published": "2026-11-30T06:51:00+00:00",
-      "hotness": 80.0,
-      "score": 80.0,
-      "score_v1": 15.42,
-      "score_v2": 80.0,
-      "score_breakdown": {
-        "algorithm": "v3.0",
-        "dimension_max": {
-          "authority": 18.0,
-          "topic": 18.0,
-          "resonance": 18.0,
-          "information": 16.0
-        },
-        "authority_score": 8.05,
-        "keyword_idf_score": 0.0,
-        "topic_score": 3.0,
-        "topic_burst_score": 0.0,
-        "topic_burst_count": 1,
-        "resonance_score": 8.76,
-        "info_score": 5.0,
-        "base": 24.81,
-        "base_max": 70.0,
-        "time_factor": 0.8869,
-        "density_factor": 1.0,
-        "density_note": "",
-        "repeat_penalty": 1.0,
-        "repeat_excused": false,
-        "event_size": 2,
-        "event_media_count": 2,
-        "event_cluster_source": "ai",
-        "origin_source": "手机新浪网",
-        "raw": 22.0,
-        "display_score": 80.0,
-        "display_mode": "absolute"
-      },
-      "score_v1_breakdown": {
-        "base": 5.0,
-        "source_score": 3.6,
-        "keyword_score": 0.0,
-        "time_score": 6.82,
-        "topic_bonus": 0.0,
-        "total": 15.42
-      },
-      "summary": "执法部门抓获4名涉嫌利用雨水管网偷排污水的嫌疑人，该事件导致丹水河出现大面积死鱼死鱼死虾，水质严重污染。",
-      "analysis": "该条目涉及【丹水河污染事件】话题，因来源较权威且发布时间较新，热度上升。",
-      "topic_tags": [
-        "丹水河污染事件",
-        "涨水排污"
-      ],
-      "category": "污染治理",
-      "matched_keywords": [],
-      "keywords": []
-    },
-    {
-      "title": "站上联合国气候大会分享“中国方案” 郑州“小巨人”破解温室气体管控难题 - 中国日报网",
-      "title_en": "",
-      "title_zh": "",
-      "summary_en": "",
-      "summary_zh": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kVGVTSTZlY2o5QVhpX0Jvb28tYmJicjhfX21ZanJVNDdNb0QxVnVoNlhBb3dSV25EbG9SSWlNbGhhWG9sTmNucEZTdHA4UEYycVdaYVcxV3J5bXFNSXpOYk85cEJYVVMzRGhfZGx0NEFabzNzT2pSZTdCcHU?oc=5",
-      "source": "Google News 气候变化",
-      "published": "2026-11-30T02:54:49+00:00",
-      "hotness": 79.6,
-      "score": 79.6,
-      "score_v1": 20.39,
-      "score_v2": 79.6,
-      "score_breakdown": {
-        "algorithm": "v3.0",
-        "dimension_max": {
-          "authority": 18.0,
-          "topic": 18.0,
-          "resonance": 18.0,
-          "information": 16.0
-        },
-        "authority_score": 8.05,
-        "keyword_idf_score": 6.36,
-        "topic_score": 8.72,
-        "topic_burst_score": 2.36,
-        "topic_burst_count": 2,
-        "resonance_score": 8.76,
-        "info_score": 0.0,
-        "base": 25.53,
-        "base_max": 70.0,
-        "time_factor": 0.8446,
-        "density_factor": 1.0,
-        "density_note": "",
-        "repeat_penalty": 1.0,
-        "repeat_excused": true,
-        "event_size": 2,
-        "event_media_count": 2,
-        "event_cluster_source": "ai",
-        "origin_source": "中国日报网",
-        "raw": 21.56,
-        "display_score": 79.6,
-        "display_mode": "absolute"
-      },
-      "score_v1_breakdown": {
-        "base": 5.0,
-        "source_score": 3.6,
-        "keyword_score": 2.0,
-        "time_score": 5.79,
-        "topic_bonus": 4.0,
-        "total": 20.39
-      },
-      "summary": "郑州‘小巨人’技术在联合国气候大会上分享，成功破解温室气体管控难题，展示了中国在气候治理方面的创新方案。",
-      "analysis": "该条目涉及【温室气体管控】话题，因来源较权威且多家媒体同题报道，热度上升。",
-      "topic_tags": [
-        "温室气体管控"
-      ],
-      "category": "气候变化",
-      "matched_keywords": [
-        "温室气体"
-      ],
-      "keywords": [
-        "温室气体"
+        "气候变化",
+        "生物多样性"
       ]
     },
     {
@@ -338,10 +284,10 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xaWJyMUJLTjJvRFllbmJfMU9SUkQ1ZzlBMDJ5a3czSnRXNWxFM0kzNzFhRGcwZ0JqZTJhRFQzaExyNVROMHZGMDVGdVBaRmVJR29QLVZOT1h5QUZLNlY3Yw?oc=5",
       "source": "Google News 生态环境",
       "published": "2026-11-30T08:37:01+00:00",
-      "hotness": 77.5,
-      "score": 77.5,
-      "score_v1": 27.94,
-      "score_v2": 77.5,
+      "hotness": 82.5,
+      "score": 82.5,
+      "score_v1": 27.47,
+      "score_v2": 82.5,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -351,37 +297,37 @@
           "information": 16.0
         },
         "authority_score": 8.05,
-        "keyword_idf_score": 4.38,
-        "topic_score": 9.56,
-        "topic_burst_score": 5.19,
-        "topic_burst_count": 5,
-        "resonance_score": 0.0,
+        "keyword_idf_score": 4.37,
+        "topic_score": 9.87,
+        "topic_burst_score": 5.51,
+        "topic_burst_count": 6,
+        "resonance_score": 8.76,
         "info_score": 4.0,
-        "base": 21.61,
+        "base": 30.68,
         "base_max": 70.0,
-        "time_factor": 0.9071,
+        "time_factor": 0.8035,
         "density_factor": 1.0,
         "density_note": "",
         "repeat_penalty": 1.0,
         "repeat_excused": false,
-        "event_size": 1,
-        "event_media_count": 1,
+        "event_size": 2,
+        "event_media_count": 2,
         "event_cluster_source": "ai",
         "origin_source": "ThePaper.cn",
-        "raw": 19.61,
-        "display_score": 77.5,
+        "raw": 24.65,
+        "display_score": 82.5,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 3.6,
         "keyword_score": 2.0,
-        "time_score": 7.34,
-        "topic_bonus": 10.0,
-        "total": 27.94
+        "time_score": 4.87,
+        "topic_bonus": 12.0,
+        "total": 27.47
       },
-      "summary": "云南镇雄县一小学附近新现煤矸石堆场，引发师生关注，生态环境部门已受理举报并介入调查处理。",
-      "analysis": "该条目涉及【昭通市生态环境局】话题，因来源较权威且发布时间较新，热度上升。",
+      "summary": "云南镇雄县塘房镇芒部山小学附近新冒出煤矸石堆场，引起生态环境部门注意并受理相关举报，现场情况引发关注。",
+      "analysis": "该条目涉及【昭通市生态环境局】话题，因来源较权威且多家媒体同题报道，热度上升。",
       "topic_tags": [
         "昭通市生态环境局"
       ],
@@ -394,134 +340,6 @@
       ]
     },
     {
-      "title": "The spatial divergence of Arctic marine heatwaves: mean shifts versus variance amplification",
-      "title_en": "The spatial divergence of Arctic marine heatwaves: mean shifts versus variance amplification",
-      "title_zh": "北极海洋热浪的空间分化：均值偏移与方差放大",
-      "summary_en": "Rapid sea-ice loss, within the broader context of Arctic amplification, has exposed expanding open-water areas to enhanced summer surface heating, driving an emerging regime of marine heatwaves (MHWs). By synthesizing multi-decade (1982–2024) satellite observations and reanalysis data, we establish a spatially explicit linkage between contrasting oceanographic environments and divergent pathways of sea surface temperature (SST) modification. Applying a statistically identified temporal boundary near 2002 to partition the record into baseline (1982–2001) and recent warming (2002–2024) periods, we reveal a fundamental spatial divergence in the Arctic thermal regime: in the Atlantic Inflow sector, continuous oceanic heat transport drives a progressive mean SST elevation, amplifying MHW frequency; in the Seasonal Ice Zone (SIZ), sea-ice-retreat-driven radiative forcing amplifies SST variance, preferentially driving extreme MHW intensity. These contrasting physical pathways imply divergent ecological implications—persistent thermal pressure in the Inflow regions versus episodic, high-intensity thermal events in the SIZ—underscoring the need for spatially differentiated Arctic MHW risk assessments.",
-      "summary_zh": "在北极放大效应这一更广泛的背景下，海冰的快速消融导致越来越多的开水区暴露在夏季增强的表层加热中，从而催生了一种新兴的海洋热浪（MHWs）现象。 通过综合分析数十年（1982–2024年）的卫星观测数据和再分析数据，我们确立了截然不同的海洋环境与海表温度（SST）变化路径之间的空间明确关联。 我们采用统计确定的2002年左右的时间分界点，将观测记录划分为基线期（1982–2001）和近期变暖期（2002–2024），从而揭示了北极热力模式中存在的根本性空间分化： 在大西洋流入区，持续的海洋热输送推动平均海表温度逐步升高，从而加剧了海洋热波（MHW）的发生频率；而在季节性海冰区（SIZ），海冰退缩引发的辐射强迫加剧了海表温度的变异性，进而主要导致极端海洋热波强度的增强。 这些截然不同的物理机制意味着生态影响也各不相同——流入区存在持续的热压力，而季节性海冰区则出现间歇性、高强度的热事件——这凸显了开展空间差异化北极MHW风险评估的必要性。",
-      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec030",
-      "source": "Environmental Research Letters",
-      "published": "2026-11-30T00:00:00+00:00",
-      "hotness": 77.4,
-      "score": 77.4,
-      "score_v1": 16.13,
-      "score_v2": 77.4,
-      "score_breakdown": {
-        "algorithm": "v3.0",
-        "dimension_max": {
-          "authority": 18.0,
-          "topic": 18.0,
-          "resonance": 18.0,
-          "information": 16.0
-        },
-        "authority_score": 18.0,
-        "keyword_idf_score": 0.0,
-        "topic_score": 3.0,
-        "topic_burst_score": 0.0,
-        "topic_burst_count": 1,
-        "resonance_score": 0.0,
-        "info_score": 3.0,
-        "base": 24.0,
-        "base_max": 70.0,
-        "time_factor": 0.8155,
-        "density_factor": 1.0,
-        "density_note": "",
-        "repeat_penalty": 1.0,
-        "repeat_excused": false,
-        "event_size": 1,
-        "event_media_count": 1,
-        "event_cluster_source": "ai",
-        "origin_source": "Environmental Research Letters",
-        "raw": 19.57,
-        "display_score": 77.4,
-        "display_mode": "absolute"
-      },
-      "score_v1_breakdown": {
-        "base": 5.0,
-        "source_score": 6.0,
-        "keyword_score": 0.0,
-        "time_score": 5.13,
-        "topic_bonus": 0.0,
-        "total": 16.13
-      },
-      "summary": "在北极放大效应这一更广泛的背景下，海冰的快速消融导致越来越多的开水区暴露在夏季增强的表层加热中，从而催生了一种新兴的海洋热浪（MHWs）现象。 通过综合分析数十年（1982–2024年）的卫星观测数据和再分析数据，我们确立了截然不同的海洋环境与海表温度（SST）变化路径之间的空间明确关联。 我们采用统计确定的2002年左右的时间分界点，将观测记录划分为基线期（1982–2001）和近期变暖期（2002–2024），从而揭示了北极热力模式中存在的根本性空间分化： 在大西洋流入区，持续的海洋热输送推动平均海表温度逐步升高，从而加剧了海洋热波（MHW）的发生频率；而在季节性海冰区（SIZ），海冰退缩引发的辐射强迫加剧了海表温度的变异性，进而主要导致极端海洋热波强度的增强。 这些截然不同的物理机制意味着生态影响也各不相同——流入区存在持续的热压力，而季节性海冰区则出现间歇性、高强度的热事件——这凸显了开展空间差异化北极MHW风险评估的必要性。",
-      "analysis": "该条目涉及【海洋热浪】话题，因来源权威性高，热度上升。",
-      "topic_tags": [
-        "海洋热浪"
-      ],
-      "category": "气候变化",
-      "matched_keywords": [],
-      "keywords": []
-    },
-    {
-      "title": "Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’",
-      "title_en": "Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’",
-      "title_zh": "对《评估Climate TRACE全球机动车二氧化碳排放数据的准确性》一文的评论",
-      "summary_en": "On-road transportation is a key contributor to greenhouse gas emissions in the US, but detailed spatio-temporal estimates vary among different estimation methods and data sources. Gurney (2026 Environ. Res. Lett.21 094018) compares on-road fossil-fuel CO estimates of the Climate TRACE emissions inventory to those of the Vulcan inventory. They find a 70.4% mean relative difference (MRD) between the inventories’ urban emissions for 2021. We re-run their analysis using updated Climate TRACE data that was publicly available nearly five months before Gurney et al’s submission and find the MRD is 8.6%.",
-      "summary_zh": "道路运输是美国温室气体排放的主要来源之一，但不同估算方法和数据来源得出的详细时空估算结果存在差异。 Gurney（2026，《环境研究快报》21卷 094018）将Climate TRACE排放清单中关于道路化石燃料二氧化碳的估算值与Vulcan清单中的估算值进行了比较。 他们发现，这两个清单在2021年城市排放量方面的平均相对差异（MRD）为70.4%。我们使用更新的Climate TRACE数据（该数据在Gurney等人提交论文前近五个月已公开发布）重新进行了分析，发现平均相对差异（MRD）为8.6%。",
-      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aeb9f8",
-      "source": "Environmental Research Letters",
-      "published": "2026-11-27T00:00:00+00:00",
-      "hotness": 76.7,
-      "score": 76.7,
-      "score_v1": 23.26,
-      "score_v2": 76.7,
-      "score_breakdown": {
-        "algorithm": "v3.0",
-        "dimension_max": {
-          "authority": 18.0,
-          "topic": 18.0,
-          "resonance": 18.0,
-          "information": 16.0
-        },
-        "authority_score": 18.0,
-        "keyword_idf_score": 9.25,
-        "topic_score": 11.61,
-        "topic_burst_score": 2.36,
-        "topic_burst_count": 2,
-        "resonance_score": 0.0,
-        "info_score": 12.0,
-        "base": 41.61,
-        "base_max": 70.0,
-        "time_factor": 0.4539,
-        "density_factor": 1.0,
-        "density_note": "",
-        "repeat_penalty": 1.0,
-        "repeat_excused": false,
-        "event_size": 2,
-        "event_media_count": 1,
-        "event_cluster_source": "ai",
-        "origin_source": "Environmental Research Letters",
-        "raw": 18.89,
-        "display_score": 76.7,
-        "display_mode": "absolute"
-      },
-      "score_v1_breakdown": {
-        "base": 5.0,
-        "source_score": 6.0,
-        "keyword_score": 4.0,
-        "time_score": 0.26,
-        "topic_bonus": 8.0,
-        "total": 23.26
-      },
-      "summary": "道路运输是美国温室气体排放的主要来源之一，但不同估算方法和数据来源得出的详细时空估算结果存在差异。 Gurney（2026，《环境研究快报》21卷 094018）将Climate TRACE排放清单中关于道路化石燃料二氧化碳的估算值与Vulcan清单中的估算值进行了比较。 他们发现，这两个清单在2021年城市排放量方面的平均相对差异（MRD）为70.4%。我们使用更新的Climate TRACE数据（该数据在Gurney等人提交论文前近五个月已公开发布）重新进行了分析，发现平均相对差异（MRD）为8.6%。",
-      "analysis": "该条目涉及【Climate TRACE】话题，因来源权威性高，热度上升。",
-      "topic_tags": [
-        "Climate TRACE",
-        "温室气体排放",
-        "化石燃料二氧化碳"
-      ],
-      "category": "气候变化",
-      "matched_keywords": [
-        "碳排放",
-        "温室气体"
-      ],
-      "keywords": [
-        "碳排放",
-        "温室气体"
-      ]
-    },
-    {
       "title": "重庆市第二轮第六批生态环境保护例行督察即将启动：地方、部门、企业穿透问效 - 凤凰网",
       "title_en": "",
       "title_zh": "",
@@ -530,10 +348,10 @@
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwcV9BQjRMRC1aTlNRNzROd1Yza2tuNXVydW5iS1ZNSU9Scm1FNEExMzI2cTdmTWNhU0gxN2VHT3FpWUVPYkNNejh3?oc=5",
       "source": "Google News 环境保护",
       "published": "2026-11-30T11:01:42+00:00",
-      "hotness": 74.4,
-      "score": 74.4,
-      "score_v1": 36.72,
-      "score_v2": 74.4,
+      "hotness": 81.6,
+      "score": 81.6,
+      "score_v1": 41.98,
+      "score_v2": 81.6,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -543,37 +361,37 @@
           "information": 16.0
         },
         "authority_score": 8.05,
-        "keyword_idf_score": 9.79,
-        "topic_score": 14.98,
-        "topic_burst_score": 5.19,
-        "topic_burst_count": 5,
-        "resonance_score": 0.0,
+        "keyword_idf_score": 9.76,
+        "topic_score": 15.27,
+        "topic_burst_score": 5.51,
+        "topic_burst_count": 6,
+        "resonance_score": 15.56,
         "info_score": 5.0,
-        "base": 28.03,
+        "base": 43.88,
         "base_max": 70.0,
-        "time_factor": 0.9358,
+        "time_factor": 0.8269,
         "density_factor": 0.65,
         "density_note": "地方政务通稿",
         "repeat_penalty": 1.0,
-        "repeat_excused": false,
-        "event_size": 1,
-        "event_media_count": 1,
+        "repeat_excused": true,
+        "event_size": 5,
+        "event_media_count": 4,
         "event_cluster_source": "ai",
         "origin_source": "凤凰网",
-        "raw": 17.05,
-        "display_score": 74.4,
+        "raw": 23.59,
+        "display_score": 81.6,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 3.6,
         "keyword_score": 6.0,
-        "time_score": 8.12,
-        "topic_bonus": 14.0,
-        "total": 36.72
+        "time_score": 5.38,
+        "topic_bonus": 22.0,
+        "total": 41.98
       },
-      "summary": "重庆市将启动第二轮第六批生态环境保护例行督察，重点对地方、部门及企业进行穿透式问效，推动生态环境问题整改。",
-      "analysis": "该条目涉及【生态环境保护】话题，因来源较权威且发布时间较新，热度上升。",
+      "summary": "重庆市将启动第二轮第六批生态环境保护例行督察，聚焦地方、部门、企业‘穿透问效’，推动生态环境保护责任落实。",
+      "analysis": "该条目涉及【生态环境保护】话题，因来源较权威且多家媒体同题报道，热度上升。",
       "topic_tags": [
         "生态环境保护",
         "例行督察"
@@ -591,7 +409,133 @@
       ]
     },
     {
-      "title": "一图读懂：排污许可证中的排放标准如何确定？_部门动态_首都之窗 - 北京市人民政府门户网站",
+      "title": "Nearly 200 rescued from flooded retail park as rain sweeps across Scotland",
+      "title_en": "Nearly 200 rescued from flooded retail park as rain sweeps across Scotland",
+      "title_zh": "随着暴雨席卷苏格兰，近200人从被洪水淹没的零售园区获救",
+      "summary_en": "Firefighters used inflatable boats to ferry dozens of people to safety after they were stranded at the Queen's Drive Retail Park in Kilmarnock.",
+      "summary_zh": "在基尔马诺克的女王大道零售园，数十人被困后，消防员使用充气艇将他们转移至安全地带。",
+      "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学与环境",
+      "published": "2026-11-30T22:53:20+00:00",
+      "hotness": 80.8,
+      "score": 80.8,
+      "score_v1": 18.32,
+      "score_v2": 80.8,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 8.0,
+        "base": 23.73,
+        "base_max": 70.0,
+        "time_factor": 0.9605,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "BBC 科学与环境",
+        "raw": 22.79,
+        "display_score": 80.8,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 4.5,
+        "keyword_score": 0.0,
+        "time_score": 8.82,
+        "topic_bonus": 0.0,
+        "total": 18.32
+      },
+      "summary": "在基尔马诺克的女王大道零售园，数十人被困后，消防员使用充气艇将他们转移至安全地带。",
+      "analysis": "该条目涉及【洪水】话题，因来源权威性高且发布时间较新，热度上升。",
+      "topic_tags": [
+        "洪水"
+      ],
+      "category": "水处理",
+      "matched_keywords": [],
+      "keywords": []
+    },
+    {
+      "title": "Fisheries are smarter — but will they be sustainable?",
+      "title_en": "Fisheries are smarter — but will they be sustainable?",
+      "title_zh": "渔业变得更“智能”了——但能否实现可持续发展？",
+      "summary_en": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03886-3Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
+      "summary_zh": "《自然》杂志，在线发表于：2026年11月30日；doi:10.1038/d41586-026-03886-3。在气候变暖的背景下，如果能找到平衡点，利用人工智能、卫星互联网和机器人技术既能提高渔获量，又能保护物种。",
+      "link": "https://www.nature.com/articles/d41586-026-03886-3",
+      "source": "Nature",
+      "published": "2026-11-30T00:00:00+00:00",
+      "hotness": 79.5,
+      "score": 79.5,
+      "score_v1": 22.4,
+      "score_v2": 79.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 4.71,
+        "topic_score": 8.5,
+        "topic_burst_score": 3.79,
+        "topic_burst_count": 3,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 29.5,
+        "base_max": 70.0,
+        "time_factor": 0.729,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Nature",
+        "raw": 21.5,
+        "display_score": 79.5,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 6.0,
+        "keyword_score": 2.0,
+        "time_score": 3.4,
+        "topic_bonus": 6.0,
+        "total": 22.4
+      },
+      "summary": "《自然》杂志，。在气候变暖的背景下，如果能找到平衡点，利用人工智能、卫星互联网和机器人技术既能提高渔获量，又能保护物种。",
+      "analysis": "该条目涉及【人工智能】话题，因来源权威性高，热度上升。",
+      "topic_tags": [
+        "人工智能",
+        "机器人技术",
+        "可持续"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [
+        "可持续发展"
+      ],
+      "keywords": [
+        "可持续发展"
+      ]
+    },
+    {
+      "title": "一图读懂：排污许可证中的排放标准如何确定？ - 北京市人民政府门户网站",
       "title_en": "",
       "title_zh": "",
       "summary_en": "",
@@ -599,10 +543,10 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90VXlLX0FFNnRaWHVVVlRmUy1ZeWZRV1IxMlhvdzEwZVlmbTAxZGxsMktqanJpM21CZkpPT0tFeXAwTGQ0YjFYSjdCdm8zSjloTnBsdmF3Z2FxODZuR2hWa3ZaMlZJOXpMOUhqdmpHMHlUejVE?oc=5",
       "source": "Google News 环境污染",
       "published": "2026-11-30T06:25:00+00:00",
-      "hotness": 72.5,
-      "score": 72.5,
-      "score_v1": 19.3,
-      "score_v2": 72.5,
+      "hotness": 78.4,
+      "score": 78.4,
+      "score_v1": 17.04,
+      "score_v2": 78.4,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -612,37 +556,37 @@
           "information": 16.0
         },
         "authority_score": 8.05,
-        "keyword_idf_score": 9.66,
-        "topic_score": 9.66,
+        "keyword_idf_score": 9.33,
+        "topic_score": 9.33,
         "topic_burst_score": 0.0,
         "topic_burst_count": 1,
-        "resonance_score": 0.0,
+        "resonance_score": 8.76,
         "info_score": 0.0,
-        "base": 17.71,
+        "base": 26.14,
         "base_max": 70.0,
-        "time_factor": 0.8821,
+        "time_factor": 0.7832,
         "density_factor": 1.0,
         "density_note": "",
         "repeat_penalty": 1.0,
         "repeat_excused": false,
-        "event_size": 1,
-        "event_media_count": 1,
+        "event_size": 2,
+        "event_media_count": 2,
         "event_cluster_source": "ai",
         "origin_source": "北京市人民政府门户网站",
-        "raw": 15.62,
-        "display_score": 72.5,
+        "raw": 20.47,
+        "display_score": 78.4,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 3.6,
         "keyword_score": 2.0,
-        "time_score": 6.7,
+        "time_score": 4.44,
         "topic_bonus": 2.0,
-        "total": 19.3
+        "total": 17.04
       },
-      "summary": "文章详细解读了排污许可证中排放标准的制定流程、依据及核心要素，帮助企业和公众理解标准设定逻辑。",
-      "analysis": "该条目涉及【排污许可证】话题，因来源较权威且发布时间较新，热度上升。",
+      "summary": "文章详细解读了排污许可证中排放标准的制定依据、技术路径及监管要点，帮助企业理解合规要求。",
+      "analysis": "该条目涉及【排污许可证】话题，因来源较权威且多家媒体同题报道，热度上升。",
       "topic_tags": [
         "排污许可证",
         "排放标准"
@@ -656,18 +600,83 @@
       ]
     },
     {
-      "title": "法典润滨城 执法蕴温度——大连生态环境执法刚柔并济提公信 - Sohu",
+      "title": "A simple way Democrats can ease energy prices – and fight the climate crisis | Aaron Regunberg",
+      "title_en": "A simple way Democrats can ease energy prices – and fight the climate crisis | Aaron Regunberg",
+      "title_zh": "民主党缓解能源价格上涨、应对气候危机的简便方法 | 亚伦·雷根伯格",
+      "summary_en": "An excess profit tax on fossil fuels would ease pain at the pump and limit rank profiteering as oil companies rake in cashThere’s no single explanation for the voter angst that just delivered Democrats their best midterm results since Watergate. But if you had to identify one particularly potent dynamic, Americans’ pain at the pump is an obvious choice, especially viewed in the context of US oil companies’ soaring profits.While consumers were dealing with the highest gas prices of any election day in US history, the biggest US oil and gas corporations were celebrating more than $130bn in profits – not revenues, profits – raked in between April and September of this year, nearly three times their earnings during the same period last year. Continue reading...",
+      "summary_zh": "对化石燃料征收超额利润税，既能缓解民众在加油站的负担，又能遏制石油公司大肆牟利、坐收暴利的现象。选民们此次表达的焦虑情绪——正是这种情绪让民主党取得了自“水门事件”以来最好的中期选举成绩——并没有单一的解释。 但如果非要找出一个特别有力的驱动因素，美国民众在加油站的痛苦无疑是显而易见的，尤其是在美国石油公司利润飙升的背景下。当消费者正面临美国历史上任何选举日都未曾有过的最高汽油价格时，美国最大的石油和天然气公司却在庆祝今年4月至9月间赚取了超过1300亿美元的利润——注意，是利润，不是营收——这一数字几乎是去年同期利润的三倍。继续阅读...",
+      "link": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
+      "source": "The Guardian Environment",
+      "published": "2026-11-30T11:00:59+00:00",
+      "hotness": 77.6,
+      "score": 77.6,
+      "score_v1": 24.88,
+      "score_v2": 77.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 3.46,
+        "topic_score": 8.12,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 23.85,
+        "base_max": 70.0,
+        "time_factor": 0.8267,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Aaron Regunberg",
+        "raw": 19.72,
+        "display_score": 77.6,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 4.5,
+        "keyword_score": 2.0,
+        "time_score": 5.38,
+        "topic_bonus": 8.0,
+        "total": 24.88
+      },
+      "summary": "对化石燃料征收超额利润税，既能缓解民众在加油站的负担，又能遏制石油公司大肆牟利、坐收暴利的现象。选民们此次表达的焦虑情绪——正是这种情绪让民主党取得了自“水门事件”以来最好的中期选举成绩——并没有单一的解释。 但如果非要找出一个特别有力的驱动因素，美国民众在加油站的痛苦无疑是显而易见的，尤其是在美国石油公司利润飙升的背景下。当消费者正面临美国历史上任何选举日都未曾有过的最高汽油价格时，美国最大的石油和天然气公司却在庆祝今年4月至9月间赚取了超过1300亿美元的利润——注意，是利润，不是营收——这一数字几乎是去年同期利润的三倍。继续阅读...",
+      "analysis": "该条目涉及【能源价格】话题，因来源权威性高，热度上升。",
+      "topic_tags": [
+        "能源价格",
+        "气候危机"
+      ],
+      "category": "能源与碳中和",
+      "matched_keywords": [
+        "气候变化"
+      ],
+      "keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "动态森林建模与专家评估融合下气候变化对瑞士落石防护林生态服务功能的影响研究 - 生物通",
       "title_en": "",
       "title_zh": "",
       "summary_en": "",
       "summary_zh": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEhsMmxwVHlTRk9xZWlPMnhDSjJuQ3oyU0Z4VXd2aUs1OTVvaVNDaERCNDNjX0xIdmNXTF9PQTZOYkNoa3YwaWJ5T1JWeGx5ZTlHYmhQRGdaWUFYWTAtZm5PelBhemdaeFpFOXc1VjhaTHBOYk8zTmFNaF9ycnIyU09lWXIyVnNlN0Zv?oc=5",
-      "source": "Google News 生态环境",
-      "published": "2026-11-30T02:35:31+00:00",
-      "hotness": 71.4,
-      "score": 71.4,
-      "score_v1": 26.31,
-      "score_v2": 71.4,
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1udXFucmFhVEV4cE5FUldiRDdyb2g4Nk5pMFdGNGxWUGsyZ1k3b3NhcDY4Zm4xWlYxd0JsQUE1ZmIxTkloRUJUUHEtS002MVlVcUdwZHhaeW9BY2Q4bWFKVFRlbXFSZGt2RG5NVnRB?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-11-30T23:58:33+00:00",
+      "hotness": 77.5,
+      "score": 77.5,
+      "score_v1": 27.83,
+      "score_v2": 77.5,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -677,15 +686,15 @@
           "information": 16.0
         },
         "authority_score": 8.05,
-        "keyword_idf_score": 4.38,
-        "topic_score": 9.56,
-        "topic_burst_score": 5.19,
-        "topic_burst_count": 5,
+        "keyword_idf_score": 3.46,
+        "topic_score": 8.12,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
         "resonance_score": 0.0,
-        "info_score": 0.0,
-        "base": 17.61,
+        "info_score": 4.0,
+        "base": 20.17,
         "base_max": 70.0,
-        "time_factor": 0.8413,
+        "time_factor": 0.9745,
         "density_factor": 1.0,
         "density_note": "",
         "repeat_penalty": 1.0,
@@ -693,41 +702,601 @@
         "event_size": 1,
         "event_media_count": 1,
         "event_cluster_source": "ai",
-        "origin_source": "Sohu",
-        "raw": 14.82,
-        "display_score": 71.4,
+        "origin_source": "生物通",
+        "raw": 19.66,
+        "display_score": 77.5,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 3.6,
         "keyword_score": 2.0,
-        "time_score": 5.71,
-        "topic_bonus": 10.0,
-        "total": 26.31
+        "time_score": 9.23,
+        "topic_bonus": 8.0,
+        "total": 27.83
       },
-      "summary": "大连生态环境执法部门在办理一起水产品加工企业工业固体废物管理台账缺失案件时，依据《生态环境法典》施行前行为定性，最终决定不予处罚，体现了执法的柔性与刚性并济。",
-      "analysis": "该条目涉及【生态环境】话题，因来源较权威，热度上升。",
+      "summary": "研究通过动态森林模型和专家评估，量化了气候变化对瑞士落石防护林生态服务功能的影响，为林业管理提供科学依据。",
+      "analysis": "该条目涉及【气候变化】话题，因来源较权威且发布时间较新，热度上升。",
       "topic_tags": [
-        "生态环境"
+        "气候变化"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化"
+      ],
+      "keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "涉事企业借涨水排污，湖北丹水河污染事件4名嫌犯被抓 - 新浪新闻_手机新浪网",
+      "title_en": "",
+      "title_zh": "",
+      "summary_en": "",
+      "summary_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWGtmUU1VOElHaWI4QW56WURPRTVfSkhReXhta3JtaFUwbFBhRlBaUUREVUVEckV3bmNCLXpyYUlsT0hUdDh0UlZYdVhfQXJYX1A3a1pBa0l4SUo5WDNOM0N1UEhNdWdYVE5HNHJiMk1QYTlwdEVRaG5JRXFyNDVHS25zMl9ZX1phOUN0X1FpSWlTR01Pak80TGNheElxUQ?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-11-30T06:51:00+00:00",
+      "hotness": 77.4,
+      "score": 77.4,
+      "score_v1": 13.12,
+      "score_v2": 77.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 24.81,
+        "base_max": 70.0,
+        "time_factor": 0.7871,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "手机新浪网",
+        "raw": 19.53,
+        "display_score": 77.4,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 3.6,
+        "keyword_score": 0.0,
+        "time_score": 4.52,
+        "topic_bonus": 0.0,
+        "total": 13.12
+      },
+      "summary": "报道湖北丹水河污染事件，涉事企业利用雨水管网偷排污水导致水体黑臭，警方已抓获4名涉嫌污染犯罪的嫌疑人。",
+      "analysis": "该条目涉及【污染治理】话题，因来源较权威且多家媒体同题报道，热度上升。",
+      "topic_tags": [
+        "污染治理"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [],
+      "keywords": []
+    },
+    {
+      "title": "2026年湖南省环境应急比武竞赛落幕 常德代表队斩获佳绩 - www.cdyee.com",
+      "title_en": "",
+      "title_zh": "",
+      "summary_en": "",
+      "summary_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tUFd2RTg2ZW5zdWhZOUx5azFnLVdrYVlTbWNDdzdXc2Q4a3JkQjJhVlE2c2RnS1V1WDFLQ1hGbV9GM1h2cHVUMVVkSFBwXzQzNVdKekF4NFhZbHhCRUlsbndmdWtGeVJubm9ETzMzYnpMeTg?oc=5",
+      "source": "Google News 环境竞赛",
+      "published": "2026-11-30T10:15:55+00:00",
+      "hotness": 76.7,
+      "score": 76.7,
+      "score_v1": 18.41,
+      "score_v2": 76.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 11.38,
+        "keyword_idf_score": 6.73,
+        "topic_score": 6.73,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 5.0,
+        "base": 23.12,
+        "base_max": 70.0,
+        "time_factor": 0.8193,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "www.cdyee.com",
+        "raw": 18.94,
+        "display_score": 76.7,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 4.2,
+        "keyword_score": 2.0,
+        "time_score": 5.21,
+        "topic_bonus": 2.0,
+        "total": 18.41
+      },
+      "summary": "2026年湖南省环境应急比武竞赛落幕，常德市生态环境局代表队在比赛中表现优异，斩获佳绩。",
+      "analysis": "该条目涉及【环境资讯】话题，因来源较权威，热度上升。",
+      "topic_tags": [
+        "环境资讯"
+      ],
+      "category": "其他",
+      "matched_keywords": [
+        "竞赛"
+      ],
+      "keywords": [
+        "竞赛"
+      ]
+    },
+    {
+      "title": "Flights delayed across US on one of busiest travel days of the year",
+      "title_en": "Flights delayed across US on one of busiest travel days of the year",
+      "title_zh": "在今年最繁忙的出行日之一，全美各地航班出现延误",
+      "summary_en": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+      "summary_zh": "预计周日将有超过300万人次经由美国各机场中转，恶劣天气和大量旅客导致航班延误。",
+      "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学与环境",
+      "published": "2026-11-30T01:28:40+00:00",
+      "hotness": 75.8,
+      "score": 75.8,
+      "score_v1": 13.12,
+      "score_v2": 75.8,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 0.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 3.0,
+        "base": 24.49,
+        "base_max": 70.0,
+        "time_factor": 0.7408,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "BBC 科学与环境",
+        "raw": 18.14,
+        "display_score": 75.8,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 4.5,
+        "keyword_score": 0.0,
+        "time_score": 3.62,
+        "topic_bonus": 0.0,
+        "total": 13.12
+      },
+      "summary": "预计周日将有超过300万人次经由美国各机场中转，恶劣天气和大量旅客导致航班延误。",
+      "analysis": "该条目涉及【环境资讯】话题，因来源权威性高且多家媒体同题报道，热度上升。",
+      "topic_tags": [
+        "环境资讯"
+      ],
+      "category": "其他",
+      "matched_keywords": [],
+      "keywords": []
+    },
+    {
+      "title": "Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’",
+      "title_en": "Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’",
+      "title_zh": "对《评估Climate TRACE全球机动车二氧化碳排放数据的准确性》一文的评论",
+      "summary_en": "On-road transportation is a key contributor to greenhouse gas emissions in the US, but detailed spatio-temporal estimates vary among different estimation methods and data sources. Gurney (2026 Environ. Res. Lett.21 094018) compares on-road fossil-fuel CO estimates of the Climate TRACE emissions inventory to those of the Vulcan inventory. They find a 70.4% mean relative difference (MRD) between the inventories’ urban emissions for 2021. We re-run their analysis using updated Climate TRACE data that was publicly available nearly five months before Gurney et al’s submission and find the MRD is 8.6%.",
+      "summary_zh": "道路运输是美国温室气体排放的主要来源之一，但不同估算方法和数据来源得出的详细时空估算结果存在差异。 Gurney（2026，《环境研究快报》21卷 094018）将Climate TRACE排放清单中关于道路化石燃料二氧化碳的估算值与Vulcan清单中的估算值进行了比较。 他们发现，这两个清单在2021年城市排放量方面的平均相对差异（MRD）为70.4%。我们使用更新的Climate TRACE数据（该数据在Gurney等人提交论文前近五个月已公开发布）重新进行了分析，发现平均相对差异（MRD）为8.6%。",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aeb9f8",
+      "source": "Environmental Research Letters",
+      "published": "2026-11-27T00:00:00+00:00",
+      "hotness": 75.7,
+      "score": 75.7,
+      "score_v1": 21.17,
+      "score_v2": 75.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 9.21,
+        "topic_score": 11.57,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 41.57,
+        "base_max": 70.0,
+        "time_factor": 0.4346,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 18.07,
+        "display_score": 75.7,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 6.0,
+        "keyword_score": 4.0,
+        "time_score": 0.17,
+        "topic_bonus": 6.0,
+        "total": 21.17
+      },
+      "summary": "道路运输是美国温室气体排放的主要来源之一，但不同估算方法和数据来源得出的详细时空估算结果存在差异。 Gurney（2026，《环境研究快报》21卷 094018）将Climate TRACE排放清单中关于道路化石燃料二氧化碳的估算值与Vulcan清单中的估算值进行了比较。 他们发现，这两个清单在2021年城市排放量方面的平均相对差异（MRD）为70.4%。我们使用更新的Climate TRACE数据（该数据在Gurney等人提交论文前近五个月已公开发布）重新进行了分析，发现平均相对差异（MRD）为8.6%。",
+      "analysis": "该条目涉及【碳排放】话题，因来源权威性高，热度上升。",
+      "topic_tags": [
+        "碳排放"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "碳排放",
+        "温室气体"
+      ],
+      "keywords": [
+        "碳排放",
+        "温室气体"
+      ]
+    },
+    {
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "title_en": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "title_zh": "洛杉矶正严阵以待“危及生命”的风暴和山洪暴发",
+      "summary_en": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+      "summary_zh": "就在加利福尼亚州刚刚遭受强震和创纪录的海啸袭击数日后，洛杉矶正严阵以待一场强劲的冬季风暴。",
+      "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学与环境",
+      "published": "2026-11-30T22:57:15+00:00",
+      "hotness": 75.6,
+      "score": 75.6,
+      "score_v1": 18.35,
+      "score_v2": 75.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 18.73,
+        "base_max": 70.0,
+        "time_factor": 0.9614,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "BBC 科学与环境",
+        "raw": 18.0,
+        "display_score": 75.6,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 4.5,
+        "keyword_score": 0.0,
+        "time_score": 8.85,
+        "topic_bonus": 0.0,
+        "total": 18.35
+      },
+      "summary": "就在加利福尼亚州刚刚遭受强震和创纪录的海啸袭击数日后，洛杉矶正严阵以待一场强劲的冬季风暴。",
+      "analysis": "该条目涉及【气候变化】话题，因来源权威性高且发布时间较新，热度上升。",
+      "topic_tags": [
+        "气候变化"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [],
+      "keywords": []
+    },
+    {
+      "title": "Disease-Carrying Mosquitos Push Hawaii's Honeycreepers to the Brink",
+      "title_en": "Disease-Carrying Mosquitos Push Hawaii's Honeycreepers to the Brink",
+      "title_zh": "携带疾病的蚊子将夏威夷的蜜吸鸟逼至灭绝边缘",
+      "summary_en": "Warming is allowing mosquitoes on the Hawaiian island of Kauai to move upslope, spreading malaria to its endemic honeycreepers. Researchers warn that the last of the island's wild honeycreepers could be lost as soon as Christmas. Read more on E360 →",
+      "summary_zh": "气候变暖导致夏威夷考艾岛上的蚊子向高处迁移，从而将疟疾传播给该岛的本土蜜吸鸟。研究人员警告称，该岛最后一批野生蜜吸鸟可能最早在圣诞节前就将灭绝。在 E360 上阅读更多内容 →",
+      "link": "https://e360.yale.edu/digest/mosquitoes-climb-chase-hawaiian-honeycreepers-toward-extinction",
+      "source": "Yale Environment 360",
+      "published": "2026-11-30T19:12:00+00:00",
+      "hotness": 74.5,
+      "score": 74.5,
+      "score_v1": 17.07,
+      "score_v2": 74.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 18.73,
+        "base_max": 70.0,
+        "time_factor": 0.9154,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Yale Environment 360",
+        "raw": 17.14,
+        "display_score": 74.5,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 4.5,
+        "keyword_score": 0.0,
+        "time_score": 7.57,
+        "topic_bonus": 0.0,
+        "total": 17.07
+      },
+      "summary": "气候变暖导致夏威夷考艾岛上的蚊子向高处迁移，从而将疟疾传播给该岛的本土蜜吸鸟。研究人员警告称，该岛最后一批野生蜜吸鸟可能最早在圣诞节前就将灭绝。在 E360 上阅读更多内容 →",
+      "analysis": "该条目涉及【科研学术】话题，因来源权威性高且发布时间较新，热度上升。",
+      "topic_tags": [
+        "科研学术"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [],
+      "keywords": []
+    },
+    {
+      "title": "Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’",
+      "title_en": "Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’",
+      "title_zh": "对《评估Climate TRACE全球机动车二氧化碳排放数据的准确性》一文的评论的回复",
+      "summary_en": "A Comment on Gurney et al (2026 Environ. Res. Lett.21 094018); G26) attributes our finding of a 70.4% mean relative difference (MRD) between Climate TRACE (CT) and Vulcan urban on-road CO2 emissions to a since-corrected error in one CT release, reporting an 8.6% MRD using corrected data. We ’s claimed correction date, but set this timing question aside to focus on more substantive concerns. The cited correction is a single multiplicative rescaling that, by construction, can—biases the Comment does ’s own claims of unprecedented spatial granularity. We further show that the national- and county-scale ‘agreement’ the Comment cites is uninformative about the sub-national accuracy G26 actually assessed, since CT’s national totals are explicitly calibrated to EDGAR by construction, while county-level differences remain large and widely dispersed. Vulcan’s own independent validation record—against atmospheric radiocarbon inversion, traffic count, and EPA state-level estimates—su’s recommendation that CT’s on-road emissions estimates be used with caution pending independent, peer-reviewed validation remains fully justified.",
+      "summary_zh": "",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aeb9fc",
+      "source": "Environmental Research Letters",
+      "published": "2026-11-27T00:00:00+00:00",
+      "hotness": 74.0,
+      "score": 74.0,
+      "score_v1": 17.17,
+      "score_v2": 74.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 6.12,
+        "topic_score": 8.48,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 38.48,
+        "base_max": 70.0,
+        "time_factor": 0.4346,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 16.72,
+        "display_score": 74.0,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 6.0,
+        "keyword_score": 2.0,
+        "time_score": 0.17,
+        "topic_bonus": 4.0,
+        "total": 17.17
+      },
+      "summary": "A Comment on Gurney et al (2026 Environ. Res. Lett.21 094018); G26) attributes our finding of a 70.4% mean relative difference (MRD) between Climate TRACE (CT) and Vulcan urban on-road CO2 emissions to a since-corrected error in one CT release, reporting an 8.6% MRD using corrected data. We ’s claimed correction date, but set this timing question aside to focus on more substantive concerns. The cited correction is a single multiplicative rescaling that, by construction, can—biases the Comment does ’s own claims of unprecedented spatial granularity. We further show that the national- and county-scale ‘agreement’ the Comment cites is uninformative about the sub-national accuracy G26 actually assessed, since CT’s national totals are explicitly calibrated to EDGAR by construction, while county-level differences remain large and widely dispersed. Vulcan’s own independent validation record—against atmospheric radiocarbon inversion, traffic count, and EPA state-level estimates—su’s recommendation that CT’s on-road emissions estimates be used with caution pending independent, peer-reviewed validation remains fully justified.",
+      "analysis": "该条目涉及【碳排放】话题，因来源权威性高，热度上升。",
+      "topic_tags": [
+        "碳排放"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "碳排放"
+      ],
+      "keywords": [
+        "碳排放"
+      ]
+    },
+    {
+      "title": "11月30日 人民论坛每日推荐 |（5篇） - 人民论坛网",
+      "title_en": "",
+      "title_zh": "",
+      "summary_en": "",
+      "summary_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZMUc5dEcwanBxOW1IcV9XWk5RekJmV2FoY2JjTEtGMWEzZjBJNkZGV0gxTGlrZ2k0UU1rSXdnTjNPNG15MUgwSXkxVVBNZGNtVVNZRVo5YkllUQ?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-11-29T23:00:00+00:00",
+      "hotness": 72.7,
+      "score": 72.7,
+      "score_v1": 11.86,
+      "score_v2": 72.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 0.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 21.81,
+        "base_max": 70.0,
+        "time_factor": 0.7212,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "人民论坛网",
+        "raw": 15.73,
+        "display_score": 72.7,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 3.6,
+        "keyword_score": 0.0,
+        "time_score": 3.26,
+        "topic_bonus": 0.0,
+        "total": 11.86
+      },
+      "summary": "人民论坛网每日推荐文章共5篇，其中一篇聚焦气候适应型社会的政策体系构建与制度创新，探讨应对气候风险的治理路径。",
+      "analysis": "该条目涉及【环境资讯】话题，因来源较权威且多家媒体同题报道，热度上升。",
+      "topic_tags": [
+        "环境资讯"
+      ],
+      "category": "其他",
+      "matched_keywords": [],
+      "keywords": []
+    },
+    {
+      "title": "生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作 - 中华人民共和国生态环境部",
+      "title_en": "",
+      "title_zh": "",
+      "summary_en": "",
+      "summary_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZQWx6MXBnZFV1aVBXRzFJMTdLYWNuNWRBR2xVVm1OWmhkSUlZYl9PVTJYOFhUS3ZrRXFXZjltN0x1LUhpTTBFeXN4WHlNZVR3d0RfN3VsRWdFNlFsWTlrTUZEYXo0OVhlQi1kV185TmtCcUJhYUE?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-11-29T03:35:56+00:00",
+      "hotness": 72.7,
+      "score": 72.7,
+      "score_v1": 34.05,
+      "score_v2": 72.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 7.34,
+        "topic_score": 12.84,
+        "topic_burst_score": 5.51,
+        "topic_burst_count": 6,
+        "resonance_score": 15.56,
+        "info_score": 4.0,
+        "base": 40.46,
+        "base_max": 70.0,
+        "time_factor": 0.5978,
+        "density_factor": 0.65,
+        "density_note": "地方政务通稿",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 5,
+        "event_media_count": 4,
+        "event_cluster_source": "ai",
+        "origin_source": "中华人民共和国生态环境部",
+        "raw": 15.72,
+        "display_score": 72.7,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 3.6,
+        "keyword_score": 4.0,
+        "time_score": 1.45,
+        "topic_bonus": 20.0,
+        "total": 34.05
+      },
+      "summary": "生态环境部部长黄润秋深入山西、陕西省调研生态环境保护工作，重点督察督导生态环境保护重大决策部署落实情况。",
+      "analysis": "该条目涉及【生态环境部】话题，因来源较权威且多家媒体同题报道，热度上升。",
+      "topic_tags": [
+        "生态环境部"
       ],
       "category": "生态环境",
       "matched_keywords": [
-        "生态环境"
+        "生态环境",
+        "环境保护"
       ],
       "keywords": [
-        "生态环境"
+        "生态环境",
+        "环境保护"
       ]
     },
     {
       "title": "Agricultural expansion and forest degradation accelerate riverine phosphorus export across Africa under hydrological amplification",
       "title_en": "Agricultural expansion and forest degradation accelerate riverine phosphorus export across Africa under hydrological amplification",
-      "title_zh": "在水文放大效应的作用下，农业扩张和森林退化加速了整个非洲河流系统的磷输出",
+      "title_zh": "在水文放大效应的作用下，农业扩张和森林退化加速了整个非洲河流中的磷输出",
       "summary_en": "",
       "summary_zh": "",
       "link": "https://www.sciencedirect.com/science/article/pii/S0043135426020774?dgcid=rss_sd_all",
       "source": "Water Research",
-      "published": "2026-11-28T16:00:48.073397+00:00",
+      "published": "2026-11-29T01:53:19.633564+00:00",
       "hotness": 71.3,
       "score": 71.3,
       "score_v1": 12.35,
@@ -770,7 +1339,7 @@
         "topic_bonus": 0.0,
         "total": 12.35
       },
-      "summary": "研究表明，非洲农业扩张和森林退化显著加剧河流磷的输出，水文放大效应是影响磷输送的关键驱动因素，对非洲水体富营养化具有重要警示。",
+      "summary": "非洲农业扩张与森林退化在水文放大效应下加速河流磷外输，加剧水体富营养化风险。",
       "analysis": "该条目涉及【生态环境】话题，因来源权威性高，热度上升。",
       "topic_tags": [
         "生态环境"
@@ -780,142 +1349,18 @@
       "keywords": []
     },
     {
-      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-      "title_en": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-      "title_zh": "科学家将一种全球最难回收的塑料转化为高性能润滑油",
-      "summary_en": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic pollution into a valuable industrial resource while making lubricant production more sustainable.",
-      "summary_zh": "弗吉尼亚理工大学的科学家们发现了一种方法，能够将世界上最难回收的塑料之一转化为高性能发动机油的宝贵原料。他们创新的工艺仅需三小时，就能将废弃的聚氯乙烯（PVC）转化为有用的润滑剂材料。这一突破有望将塑料污染的主要来源转化为宝贵的工业资源，同时使润滑剂的生产更加可持续。",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-      "source": "ScienceDaily 环境科学",
-      "published": "2026-11-27T09:52:24+00:00",
-      "hotness": 68.7,
-      "score": 68.7,
-      "score_v1": 13.89,
-      "score_v2": 68.7,
-      "score_breakdown": {
-        "algorithm": "v3.0",
-        "dimension_max": {
-          "authority": 18.0,
-          "topic": 18.0,
-          "resonance": 18.0,
-          "information": 16.0
-        },
-        "authority_score": 12.73,
-        "keyword_idf_score": 7.52,
-        "topic_score": 7.52,
-        "topic_burst_score": 0.0,
-        "topic_burst_count": 1,
-        "resonance_score": 0.0,
-        "info_score": 7.0,
-        "base": 27.25,
-        "base_max": 70.0,
-        "time_factor": 0.4776,
-        "density_factor": 1.0,
-        "density_note": "",
-        "repeat_penalty": 1.0,
-        "repeat_excused": false,
-        "event_size": 1,
-        "event_media_count": 1,
-        "event_cluster_source": "ai",
-        "origin_source": "ScienceDaily 环境科学",
-        "raw": 13.01,
-        "display_score": 68.7,
-        "display_mode": "absolute"
-      },
-      "score_v1_breakdown": {
-        "base": 5.0,
-        "source_score": 4.5,
-        "keyword_score": 2.0,
-        "time_score": 0.39,
-        "topic_bonus": 2.0,
-        "total": 13.89
-      },
-      "summary": "弗吉尼亚理工大学的科学家们发现了一种方法，能够将世界上最难回收的塑料之一转化为高性能发动机油的宝贵原料。他们创新的工艺仅需三小时，就能将废弃的聚氯乙烯（PVC）转化为有用的润滑剂材料。这一突破有望将塑料污染的主要来源转化为宝贵的工业资源，同时使润滑剂的生产更加可持续。",
-      "analysis": "该条目涉及【环境政策】话题，因来源权威性高，热度上升。",
-      "topic_tags": [
-        "环境政策"
-      ],
-      "category": "环境政策",
-      "matched_keywords": [
-        "塑料污染"
-      ],
-      "keywords": [
-        "塑料污染"
-      ]
-    },
-    {
-      "title": "Genome-resolved and kinetic insights into microaerobic nitrification, partial denitrification, and anammox-associated nitrogen removal in IFAS biofilms",
-      "title_en": "Genome-resolved and kinetic insights into microaerobic nitrification, partial denitrification, and anammox-associated nitrogen removal in IFAS biofilms",
-      "title_zh": "基于基因组解析和动力学分析的IFAS生物膜中微好氧硝化、部分反硝化和与anammox相关的脱氮机制研究",
-      "summary_en": "",
+      "title": "PhosTailor: structure-to-sequence distillation for kinase discovery in sparse phosphoproteomes",
+      "title_en": "PhosTailor: structure-to-sequence distillation for kinase discovery in sparse phosphoproteomes",
+      "title_zh": "PhosTailor：基于稀疏磷酸化蛋白组中的结构到序列蒸馏技术进行激酶发现",
+      "summary_en": "arXiv:2611.36095v1 An: new Abstract: Phosphoproteomics maps thousands of phosphorylation sites, yet upstream kinase assignment remains difficult in systems where few kinase-substrate pairs have been characterized experimentally. PhosTailor transfers structural and biochemical k% of top-fifth-ranked sites versus 51.5% overall. In a do% with GSK8612 and 26.6% with vehicle. These findings",
       "summary_zh": "",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0043135426020853?dgcid=rss_sd_all",
-      "source": "Water Research",
-      "published": "2026-11-28T16:00:48.073397+00:00",
-      "hotness": 68.6,
-      "score": 68.6,
-      "score_v1": 12.35,
-      "score_v2": 68.6,
-      "score_breakdown": {
-        "algorithm": "v3.0",
-        "dimension_max": {
-          "authority": 18.0,
-          "topic": 18.0,
-          "resonance": 18.0,
-          "information": 16.0
-        },
-        "authority_score": 18.0,
-        "keyword_idf_score": 0.0,
-        "topic_score": 0.0,
-        "topic_burst_score": 0.0,
-        "topic_burst_count": 1,
-        "resonance_score": 0.0,
-        "info_score": 4.0,
-        "base": 22.0,
-        "base_max": 70.0,
-        "time_factor": 0.5891,
-        "density_factor": 1.0,
-        "density_note": "",
-        "repeat_penalty": 1.0,
-        "repeat_excused": false,
-        "event_size": 1,
-        "event_media_count": 1,
-        "event_cluster_source": "ai",
-        "origin_source": "Water Research",
-        "raw": 12.96,
-        "display_score": 68.6,
-        "display_mode": "absolute"
-      },
-      "score_v1_breakdown": {
-        "base": 5.0,
-        "source_score": 6.0,
-        "keyword_score": 0.0,
-        "time_score": 1.35,
-        "topic_bonus": 0.0,
-        "total": 12.35
-      },
-      "summary": "研究通过基因组分析和动力学模型，揭示了IFAS生物膜中微氧硝化、部分反硝化及厌氧氨氧化相关的氮去除机制，为提升污水处理效率提供科学依据。",
-      "analysis": "该条目涉及【环境资讯】话题，因来源权威性高，热度上升。",
-      "topic_tags": [
-        "环境资讯"
-      ],
-      "category": "科研学术",
-      "matched_keywords": [],
-      "keywords": []
-    },
-    {
-      "title": "深圳市生态环境局关于国家（深圳）气候投融资项目库第五批拟入库项目名单的公示 - 深圳政府在线",
-      "title_en": "",
-      "title_zh": "",
-      "summary_en": "",
-      "summary_zh": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVZDFwZDYyczF3T3IwcXNKVXJQRy1aTWlsNXdEMWFQNVBqdG9aYVBCTE82TEM2ZmpnQ1JMOU5OWkhaVm5Gb3F4RW1ib0hDeTg4ZEhxLUo5SVYwSmptMnJIUHA4VmttaTRROWJsTTY3dENOOEVTSU9B?oc=5",
-      "source": "Google News 环境保护",
-      "published": "2026-11-30T07:08:00+00:00",
-      "hotness": 67.9,
-      "score": 67.9,
-      "score_v1": 27.5,
-      "score_v2": 67.9,
+      "link": "https://arxiv.org/abs/2611.36095",
+      "source": "arXiv Environmental Engineering",
+      "published": "2026-11-30T05:00:00+00:00",
+      "hotness": 70.1,
+      "score": 70.1,
+      "score_v1": 12.79,
+      "score_v2": 70.1,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -925,37 +1370,97 @@
           "information": 16.0
         },
         "authority_score": 8.05,
-        "keyword_idf_score": 4.38,
-        "topic_score": 9.56,
-        "topic_burst_score": 5.19,
-        "topic_burst_count": 5,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
         "resonance_score": 0.0,
-        "info_score": 4.0,
-        "base": 21.61,
+        "info_score": 7.0,
+        "base": 18.05,
         "base_max": 70.0,
-        "time_factor": 0.8901,
-        "density_factor": 0.65,
-        "density_note": "地方政务通稿",
+        "time_factor": 0.7706,
+        "density_factor": 1.0,
+        "density_note": "",
         "repeat_penalty": 1.0,
         "repeat_excused": false,
         "event_size": 1,
         "event_media_count": 1,
         "event_cluster_source": "ai",
-        "origin_source": "深圳政府在线",
-        "raw": 12.51,
-        "display_score": 67.9,
+        "origin_source": "arXiv Environmental Engineering",
+        "raw": 13.91,
+        "display_score": 70.1,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 3.6,
+        "keyword_score": 0.0,
+        "time_score": 4.19,
+        "topic_bonus": 0.0,
+        "total": 12.79
+      },
+      "summary": "arXiv:2611.36095v1 An: new Abstract: Phosphoproteomics maps thousands of phosphorylation sites, yet upstream kinase assignment remains difficult in systems where few kinase-substrate pairs have been characterized experimentally. PhosTailor transfers structural and biochemical k% of top-fifth-ranked sites versus 51.5% overall. In a do% with GSK8612 and 26.6% with vehicle. These findings",
+      "analysis": "该条目涉及【科研学术】话题，因来源较权威，热度上升。",
+      "topic_tags": [
+        "科研学术"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [],
+      "keywords": []
+    },
+    {
+      "title": "法典润滨城 执法蕴温度——大连生态环境执法刚柔并济提公信 - Sohu",
+      "title_en": "",
+      "title_zh": "",
+      "summary_en": "",
+      "summary_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTy1zVVhKdmlOV1lESWNXWFVaV21TYU91NmJEWkFLR2hHWTRSTHktZlRBcFhHZG9nWVYzUndUX3gyYWMxZnRBa21LVFlLa0gxZXRaTHNMWlE3RE1ZQ2l0MEdSZ3daZW9jbkFhU1V1ejVfUmVkVkJBT1pQNmQ3cHJ4YzBycXZtV0dS?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-11-30T02:35:31+00:00",
+      "hotness": 69.4,
+      "score": 69.4,
+      "score_v1": 26.39,
+      "score_v2": 69.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.37,
+        "topic_score": 9.87,
+        "topic_burst_score": 5.51,
+        "topic_burst_count": 6,
+        "resonance_score": 0.0,
+        "info_score": 0.0,
+        "base": 17.92,
+        "base_max": 70.0,
+        "time_factor": 0.75,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Sohu",
+        "raw": 13.44,
+        "display_score": 69.4,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 3.6,
         "keyword_score": 2.0,
-        "time_score": 6.9,
-        "topic_bonus": 10.0,
-        "total": 27.5
+        "time_score": 3.79,
+        "topic_bonus": 12.0,
+        "total": 26.39
       },
-      "summary": "深圳生态环境局发布了国家深圳气候投融资项目库第五批拟入库项目的公示名单，旨在通过项目库平台引导社会资本参与生态环保领域的气候投融资合作。",
-      "analysis": "该条目涉及【生态环境】话题，因来源较权威且发布时间较新，热度上升。",
+      "summary": "",
+      "analysis": "该条目涉及【生态环境】话题，因来源较权威，热度上升。",
       "topic_tags": [
         "生态环境"
       ],
@@ -975,7 +1480,7 @@
       "summary_zh": "",
       "link": "https://www.sciencedirect.com/science/article/pii/S0043135426020671?dgcid=rss_sd_all",
       "source": "Water Research",
-      "published": "2026-11-28T16:00:48.073397+00:00",
+      "published": "2026-11-29T01:53:19.633564+00:00",
       "hotness": 67.7,
       "score": 67.7,
       "score_v1": 12.35,
@@ -1018,12 +1523,136 @@
         "topic_bonus": 0.0,
         "total": 12.35
       },
-      "summary": "研究水体中蒽醌类化合物的光化学转化过程，阐明其从去除到解毒的转化机制，为水体污染治理提供新视角。",
+      "summary": "水体中蒽醌类化合物在光化学转化过程中，父体化合物去除与毒性解除脱耦，影响水体生态风险评估。",
       "analysis": "该条目涉及【环境资讯】话题，因来源权威性高，热度上升。",
       "topic_tags": [
         "环境资讯"
       ],
       "category": "水处理",
+      "matched_keywords": [],
+      "keywords": []
+    },
+    {
+      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+      "title_en": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+      "title_zh": "科学家将一种全球最难回收的塑料转化为高性能润滑油",
+      "summary_en": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic pollution into a valuable industrial resource while making lubricant production more sustainable.",
+      "summary_zh": "弗吉尼亚理工大学的科学家们发现了一种方法，能够将世界上最难回收的塑料之一转化为高性能发动机油的宝贵原料。他们创新的工艺仅需三小时，就能将废弃的聚氯乙烯（PVC）转化为有用的润滑剂材料。这一突破有望将塑料污染的主要来源转化为宝贵的工业资源，同时使润滑剂的生产更加可持续。",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "source": "ScienceDaily 环境科学",
+      "published": "2026-11-27T09:52:24+00:00",
+      "hotness": 67.6,
+      "score": 67.6,
+      "score_v1": 13.76,
+      "score_v2": 67.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 7.43,
+        "topic_score": 7.43,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 27.16,
+        "base_max": 70.0,
+        "time_factor": 0.4539,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "ScienceDaily 环境科学",
+        "raw": 12.33,
+        "display_score": 67.6,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 4.5,
+        "keyword_score": 2.0,
+        "time_score": 0.26,
+        "topic_bonus": 2.0,
+        "total": 13.76
+      },
+      "summary": "弗吉尼亚理工大学的科学家们发现了一种方法，能够将世界上最难回收的塑料之一转化为高性能发动机油的宝贵原料。他们创新的工艺仅需三小时，就能将废弃的聚氯乙烯（PVC）转化为有用的润滑剂材料。这一突破有望将塑料污染的主要来源转化为宝贵的工业资源，同时使润滑剂的生产更加可持续。",
+      "analysis": "该条目涉及【环境政策】话题，因来源权威性高，热度上升。",
+      "topic_tags": [
+        "环境政策"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "塑料污染"
+      ],
+      "keywords": [
+        "塑料污染"
+      ]
+    },
+    {
+      "title": "美环保署称美军炸药未致铅污染 环保人士：不信 - 新华网",
+      "title_en": "",
+      "title_zh": "",
+      "summary_en": "",
+      "summary_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rX0NtcVBHZ01yalY4S00yQV9CdWNyS1V5M3l2MV82eFZZX0tpay13NGZlOE43aHk1WUMzNVU0Z3FNZU1xZUpqckNxUzVrNWxEZEJ4WlU3TUFTOVhCOC1zTC0wX256Si1xS09MeHQ1X1B1Nzk5SHEwandLZ3NrRUU?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-11-29T07:26:53+00:00",
+      "hotness": 67.5,
+      "score": 67.5,
+      "score_v1": 10.31,
+      "score_v2": 67.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 0.0,
+        "base": 19.81,
+        "base_max": 70.0,
+        "time_factor": 0.6184,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "新华网",
+        "raw": 12.25,
+        "display_score": 67.5,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 3.6,
+        "keyword_score": 0.0,
+        "time_score": 1.71,
+        "topic_bonus": 0.0,
+        "total": 10.31
+      },
+      "summary": "美国环保署声称美军炸药未导致铅污染，但环保人士对该结论表示不信，关注污染真实性与责任归属。",
+      "analysis": "该条目涉及【环境政策】话题，因来源较权威且多家媒体同题报道，热度上升。",
+      "topic_tags": [
+        "环境政策"
+      ],
+      "category": "环境政策",
       "matched_keywords": [],
       "keywords": []
     },
@@ -1036,10 +1665,10 @@
       "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
       "source": "ScienceDaily 环境科学",
       "published": "2026-11-28T04:03:17+00:00",
-      "hotness": 66.3,
-      "score": 66.3,
-      "score_v1": 16.32,
-      "score_v2": 66.3,
+      "hotness": 67.0,
+      "score": 67.0,
+      "score_v1": 20.04,
+      "score_v2": 67.0,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -1050,14 +1679,14 @@
         },
         "authority_score": 12.73,
         "keyword_idf_score": 3.46,
-        "topic_score": 5.82,
-        "topic_burst_score": 2.36,
-        "topic_burst_count": 2,
+        "topic_score": 8.12,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
         "resonance_score": 0.0,
         "info_score": 3.0,
-        "base": 21.55,
+        "base": 23.85,
         "base_max": 70.0,
-        "time_factor": 0.5363,
+        "time_factor": 0.5017,
         "density_factor": 1.0,
         "density_note": "",
         "repeat_penalty": 1.0,
@@ -1066,17 +1695,17 @@
         "event_media_count": 1,
         "event_cluster_source": "ai",
         "origin_source": "ScienceDaily 环境科学",
-        "raw": 11.56,
-        "display_score": 66.3,
+        "raw": 11.96,
+        "display_score": 67.0,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 4.5,
         "keyword_score": 2.0,
-        "time_score": 0.82,
-        "topic_bonus": 4.0,
-        "total": 16.32
+        "time_score": 0.54,
+        "topic_bonus": 8.0,
+        "total": 20.04
       },
       "summary": "世界上最大的海龟可能正在通过在厄瓜多尔较凉爽的海岸线建立新的筑巢地来适应气候变化。研究人员在那里记录到了前所未有的筑巢活动，且孵化率令人鼓舞。这一发现为这一濒危物种群体带来了一线希望——自20世纪80年代以来，该群体的数量已锐减90%以上。",
       "analysis": "该条目涉及【气候变化】话题，因来源权威性高，热度上升。",
@@ -1096,14 +1725,14 @@
       "title_en": "Ultrafast cellulose nanocrystal production from diverse lignocellulosic biomass",
       "title_zh": "利用多种木质纤维素生物质制备超快纤维素纳米晶体",
       "summary_en": "Nature Sustainability, Published online: 25 November 2026; doi:10.1038/s41893-026-01989-3Producing cellulose nanocrystals conventionally involves hazardous chemicals, complex purification and high energy consumption. A recyclable hydrolytic quasi-solvent strategy now enables rapid production of cellulose nanocrystals from cellulose and untreated biomass with lower environmental impacts and costs.",
-      "summary_zh": "《自然·可持续性》（Nature Sustainability），在线发表于：2026年11月25日；doi:10.1038/s41893-026-01989-3 传统上，生产纤维素纳米晶体需要使用有害化学品，且净化过程复杂、能耗高。 一种可回收的水解准溶剂策略，现可利用纤维素和未经处理的生物质快速制备纤维素纳米晶体，且对环境的影响较小，成本也更低。",
+      "summary_zh": "《自然·可持续性》（Nature Sustainability），在线发表于：2026年11月25日；doi:10.1038/s41893-026-01989-3 传统上，制备纤维素纳米晶体需要使用有害化学品，且净化过程复杂、能耗高。 一种可回收的水解准溶剂策略，现可利用纤维素和未经处理的生物质快速制备纤维素纳米晶体，且对环境的影响较小，成本也更低。",
       "link": "https://www.nature.com/articles/s41893-026-01989-3",
       "source": "Nature Sustainability",
       "published": "2026-11-25T00:00:00+00:00",
-      "hotness": 65.2,
-      "score": 65.2,
-      "score_v1": 17.03,
-      "score_v2": 65.2,
+      "hotness": 65.8,
+      "score": 65.8,
+      "score_v1": 19.02,
+      "score_v2": 65.8,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -1113,15 +1742,15 @@
           "information": 16.0
         },
         "authority_score": 18.0,
-        "keyword_idf_score": 4.72,
-        "topic_score": 7.08,
-        "topic_burst_score": 2.36,
-        "topic_burst_count": 2,
+        "keyword_idf_score": 4.71,
+        "topic_score": 8.5,
+        "topic_burst_score": 3.79,
+        "topic_burst_count": 3,
         "resonance_score": 0.0,
         "info_score": 3.0,
-        "base": 28.08,
+        "base": 29.5,
         "base_max": 70.0,
-        "time_factor": 0.3882,
+        "time_factor": 0.3811,
         "density_factor": 1.0,
         "density_note": "",
         "repeat_penalty": 1.0,
@@ -1130,24 +1759,88 @@
         "event_media_count": 1,
         "event_cluster_source": "ai",
         "origin_source": "Nature Sustainability",
-        "raw": 10.9,
-        "display_score": 65.2,
+        "raw": 11.24,
+        "display_score": 65.8,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 6.0,
         "keyword_score": 2.0,
-        "time_score": 0.03,
-        "topic_bonus": 4.0,
-        "total": 17.03
+        "time_score": 0.02,
+        "topic_bonus": 6.0,
+        "total": 19.02
       },
-      "summary": "《自然·可持续性》（Nature Sustainability）， 传统上，生产纤维素纳米晶体需要使用有害化学品，且净化过程复杂、能耗高。 一种可回收的水解准溶剂策略，现可利用纤维素和未经处理的生物质快速制备纤维素纳米晶体，且对环境的影响较小，成本也更低。",
+      "summary": "《自然·可持续性》（Nature Sustainability）， 传统上，制备纤维素纳米晶体需要使用有害化学品，且净化过程复杂、能耗高。 一种可回收的水解准溶剂策略，现可利用纤维素和未经处理的生物质快速制备纤维素纳米晶体，且对环境的影响较小，成本也更低。",
       "analysis": "该条目涉及【环境政策】话题，因来源权威性高，热度上升。",
       "topic_tags": [
         "环境政策"
       ],
       "category": "环境政策",
+      "matched_keywords": [
+        "可持续发展"
+      ],
+      "keywords": [
+        "可持续发展"
+      ]
+    },
+    {
+      "title": "Superspreading droplets for scalable and green perovskite photovoltaics",
+      "title_en": "Superspreading droplets for scalable and green perovskite photovoltaics",
+      "title_zh": "适用于可扩展且环保的钙钛矿光伏技术的超扩散飞沫",
+      "summary_en": "Nature Sustainability, Published online: 25 November 2026; doi:10.1038/s41893-026-01991-9Scaling up the manufacturing of perovskite solar cells requires rapid, zero-waste film deposition.",
+      "summary_zh": "《自然·可持续性》（Nature Sustainability），在线发表日期：2026年11月25日；doi:10.1038/s41893-026-01991-9。要扩大钙钛矿太阳能电池的生产规模，需要采用快速且零废料的薄膜沉积工艺。",
+      "link": "https://www.nature.com/articles/s41893-026-01991-9",
+      "source": "Nature Sustainability",
+      "published": "2026-11-25T00:00:00+00:00",
+      "hotness": 65.8,
+      "score": 65.8,
+      "score_v1": 19.02,
+      "score_v2": 65.8,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 4.71,
+        "topic_score": 8.5,
+        "topic_burst_score": 3.79,
+        "topic_burst_count": 3,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 29.5,
+        "base_max": 70.0,
+        "time_factor": 0.3811,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Nature Sustainability",
+        "raw": 11.24,
+        "display_score": 65.8,
+        "display_mode": "absolute"
+      },
+      "score_v1_breakdown": {
+        "base": 5.0,
+        "source_score": 6.0,
+        "keyword_score": 2.0,
+        "time_score": 0.02,
+        "topic_bonus": 6.0,
+        "total": 19.02
+      },
+      "summary": "《自然·可持续性》（Nature Sustainability），。要扩大钙钛矿太阳能电池的生产规模，需要采用快速且零废料的薄膜沉积工艺。",
+      "analysis": "该条目涉及【光伏】话题，因来源权威性高，热度上升。",
+      "topic_tags": [
+        "光伏"
+      ],
+      "category": "能源与碳中和",
       "matched_keywords": [
         "可持续发展"
       ],
@@ -1164,10 +1857,10 @@
       "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2607492123?af=R",
       "source": "PNAS 环境科学",
       "published": "2026-11-24T08:00:00+00:00",
-      "hotness": 64.6,
-      "score": 64.6,
-      "score_v1": 11.02,
-      "score_v2": 64.6,
+      "hotness": 64.4,
+      "score": 64.4,
+      "score_v1": 11.01,
+      "score_v2": 64.4,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -1185,7 +1878,7 @@
         "info_score": 7.0,
         "base": 28.0,
         "base_max": 70.0,
-        "time_factor": 0.3774,
+        "time_factor": 0.3723,
         "density_factor": 1.0,
         "density_note": "",
         "repeat_penalty": 1.0,
@@ -1194,17 +1887,17 @@
         "event_media_count": 1,
         "event_cluster_source": "ai",
         "origin_source": "PNAS 环境科学",
-        "raw": 10.57,
-        "display_score": 64.6,
+        "raw": 10.42,
+        "display_score": 64.4,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 6.0,
         "keyword_score": 0.0,
-        "time_score": 0.02,
+        "time_score": 0.01,
         "topic_bonus": 0.0,
-        "total": 11.02
+        "total": 11.01
       },
       "summary": "《美国国家科学院院刊》，，，2026年12月。意义：来自地上植物残体分解的HO，对大气氧化过程具有重要影响。通过整合实地观测数据，……",
       "analysis": "该条目涉及【气候变化】话题，因来源权威性高，热度上升。",
@@ -1216,18 +1909,18 @@
       "keywords": []
     },
     {
-      "title": "Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’",
-      "title_en": "Reply to Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’",
-      "title_zh": "对《评估Climate TRACE全球机动车二氧化碳排放数据的准确性》一文的评论的回复",
-      "summary_en": "A Comment on Gurney et al (2026 Environ. Res. Lett.21 094018); G26) attributes our finding of a 70.4% mean relative difference (MRD) between Climate TRACE (CT) and Vulcan urban on-road CO2 emissions to a since-corrected error in one CT release, reporting an 8.6% MRD using corrected data. We ’s claimed correction date, but set this timing question aside to focus on more substantive concerns. The cited correction is a single multiplicative rescaling that, by construction, can—biases the Comment does ’s own claims of unprecedented spatial granularity. We further show that the national- and county-scale ‘agreement’ the Comment cites is uninformative about the sub-national accuracy G26 actually assessed, since CT’s national totals are explicitly calibrated to EDGAR by construction, while county-level differences remain large and widely dispersed. Vulcan’s own independent validation record—against atmospheric radiocarbon inversion, traffic count, and EPA state-level estimates—su’s recommendation that CT’s on-road emissions estimates be used with caution pending independent, peer-reviewed validation remains fully justified.",
-      "summary_zh": "",
-      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aeb9fc",
+      "title": "Exploring participatory methods for achieving more just processes in the food systems transformation",
+      "title_en": "Exploring participatory methods for achieving more just processes in the food systems transformation",
+      "title_zh": "探索参与式方法，以在食品系统转型中实现更公正的进程",
+      "summary_en": "Food systems must urgently be transformed to be more just, healthy, and sustainable. Due to the enormous scope of change required, food systems transformation (FST) literature to date has focused on coordination of actors and efficiency. While this is important for achieving change, for that change to be more just, it must also be inclusive of actors across all FST processes, particularly low-influence actors that may be otherwise ‘left behind’ in such processes. Recent calls have encouraged diverse stakeholder inclusion and participatory approaches, however, how to go about this for the purpose of facilitating transformation remains relatively unexplored and there has been a lack of comparative evidence on methods aimed at engaging low influence actors. Using justice-oriented participatory systems approaches in a case study with Papua New Guinea cocoa smallholder farmers, this Letter investigates and compares a suite of participatory methods used to elicit system drivers, outcomes, and feedbacks. We go on to explore the implications of each method for systems understandings and how participatory methods can support and shape transformation in data-poor contexts. Methods are reflexively compared for their transformative potential and their use in enabling more just processes around FSTs. Results indicate that co-creative methods in which researchers adopted a facilitative rather than directive role, enabling greater participant-participant interaction, were most useful in problem framing by shedding light on trade-offs, blind spots, or assumptions from top-down perspectives (those informed only by interviews and/or literature). Further, this work explores how these methods contribute to or constrain justice-oriented systems transformations.",
+      "summary_zh": "必须紧急推动食品系统的转型，使其更加公正、健康和可持续。鉴于所需变革的范围极其广泛，迄今为止关于食品系统转型（FST）的文献主要侧重于各行为体的协调与效率。 虽然这对实现变革至关重要，但若要使变革更加公正，就必须让所有利益相关方——尤其是那些在变革过程中可能被“遗忘”的、影响力较小的利益相关方——参与到FST的各个环节中。 尽管近期呼吁鼓励纳入多元利益相关方并采用参与式方法，但如何以此促进转型仍相对未被深入探讨，且针对如何吸引影响力较小的参与者参与的方法，目前缺乏比较性证据。 本文以巴布亚新几内亚可可小农为案例，采用以正义为导向的参与式系统方法，对用于挖掘系统驱动因素、结果及反馈的一系列参与式方法进行了考察和比较。 我们进而探讨了每种方法对系统理解的启示，以及在数据匮乏的背景下，参与式方法如何支持并塑造转型。我们从反思性角度比较了各种方法的转型潜力，以及它们在促进公平、公正、透明（FST）进程中的应用效果。 结果表明，在研究者采取促进性而非指令性角色、从而促进参与者之间更深入互动的共创方法中，最有助于问题界定——这些方法揭示了自上而下视角（仅基于访谈和/或文献）中的权衡取舍、盲点或假设。 此外，本研究还探讨了这些方法如何促进或制约以正义为导向的系统转型。",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aeb957",
       "source": "Environmental Research Letters",
       "published": "2026-11-27T00:00:00+00:00",
-      "hotness": 64.5,
-      "score": 64.5,
-      "score_v1": 17.26,
-      "score_v2": 64.5,
+      "hotness": 64.4,
+      "score": 64.4,
+      "score_v1": 11.17,
+      "score_v2": 64.4,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -1237,47 +1930,43 @@
           "information": 16.0
         },
         "authority_score": 18.0,
-        "keyword_idf_score": 6.16,
-        "topic_score": 8.52,
-        "topic_burst_score": 2.36,
-        "topic_burst_count": 2,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
         "resonance_score": 0.0,
-        "info_score": 12.0,
-        "base": 38.52,
+        "info_score": 3.0,
+        "base": 24.0,
         "base_max": 70.0,
-        "time_factor": 0.4539,
+        "time_factor": 0.4346,
         "density_factor": 1.0,
         "density_note": "",
-        "repeat_penalty": 0.6,
+        "repeat_penalty": 1.0,
         "repeat_excused": false,
-        "event_size": 2,
+        "event_size": 1,
         "event_media_count": 1,
         "event_cluster_source": "ai",
         "origin_source": "Environmental Research Letters",
-        "raw": 10.49,
-        "display_score": 64.5,
+        "raw": 10.43,
+        "display_score": 64.4,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 6.0,
-        "keyword_score": 2.0,
-        "time_score": 0.26,
-        "topic_bonus": 4.0,
-        "total": 17.26
+        "keyword_score": 0.0,
+        "time_score": 0.17,
+        "topic_bonus": 0.0,
+        "total": 11.17
       },
-      "summary": "A Comment on Gurney et al (2026 Environ. Res. Lett.21 094018); G26) attributes our finding of a 70.4% mean relative difference (MRD) between Climate TRACE (CT) and Vulcan urban on-road CO2 emissions to a since-corrected error in one CT release, reporting an 8.6% MRD using corrected data. We ’s claimed correction date, but set this timing question aside to focus on more substantive concerns. The cited correction is a single multiplicative rescaling that, by construction, can—biases the Comment does ’s own claims of unprecedented spatial granularity. We further show that the national- and county-scale ‘agreement’ the Comment cites is uninformative about the sub-national accuracy G26 actually assessed, since CT’s national totals are explicitly calibrated to EDGAR by construction, while county-level differences remain large and widely dispersed. Vulcan’s own independent validation record—against atmospheric radiocarbon inversion, traffic count, and EPA state-level estimates—su’s recommendation that CT’s on-road emissions estimates be used with caution pending independent, peer-reviewed validation remains fully justified.",
-      "analysis": "该条目涉及【碳排放】话题，因来源权威性高，热度上升。",
+      "summary": "必须紧急推动食品系统的转型，使其更加公正、健康和可持续。鉴于所需变革的范围极其广泛，迄今为止关于食品系统转型（FST）的文献主要侧重于各行为体的协调与效率。 虽然这对实现变革至关重要，但若要使变革更加公正，就必须让所有利益相关方——尤其是那些在变革过程中可能被“遗忘”的、影响力较小的利益相关方——参与到FST的各个环节中。 尽管近期呼吁鼓励纳入多元利益相关方并采用参与式方法，但如何以此促进转型仍相对未被深入探讨，且针对如何吸引影响力较小的参与者参与的方法，目前缺乏比较性证据。 本文以巴布亚新几内亚可可小农为案例，采用以正义为导向的参与式系统方法，对用于挖掘系统驱动因素、结果及反馈的一系列参与式方法进行了考察和比较。 我们进而探讨了每种方法对系统理解的启示，以及在数据匮乏的背景下，参与式方法如何支持并塑造转型。我们从反思性角度比较了各种方法的转型潜力，以及它们在促进公平、公正、透明（FST）进程中的应用效果。 结果表明，在研究者采取促进性而非指令性角色、从而促进参与者之间更深入互动的共创方法中，最有助于问题界定——这些方法揭示了自上而下视角（仅基于访谈和/或文献）中的权衡取舍、盲点或假设。 此外，本研究还探讨了这些方法如何促进或制约以正义为导向的系统转型。",
+      "analysis": "该条目涉及【能源与碳中和】话题，因来源权威性高，热度上升。",
       "topic_tags": [
-        "碳排放"
+        "能源与碳中和"
       ],
       "category": "气候变化",
-      "matched_keywords": [
-        "碳排放"
-      ],
-      "keywords": [
-        "碳排放"
-      ]
+      "matched_keywords": [],
+      "keywords": []
     },
     {
       "title": "虾农反映污染被说“贡献不如园区大”，账不能这么算 - 凤凰网",
@@ -1288,10 +1977,10 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wZHhpRFVodk4tOFhLdlRVeVNMd0Nxck5hQUxmeWc4bWZqcU1YVE5kMEJHSS01WlYtWUs0YU1lejFNc2ZHaExlVVhEaGw?oc=5",
       "source": "Google News 环境污染",
       "published": "2026-11-30T09:17:20+00:00",
-      "hotness": 63.8,
-      "score": 63.8,
-      "score_v1": 16.15,
-      "score_v2": 63.8,
+      "hotness": 61.6,
+      "score": 61.6,
+      "score_v1": 13.61,
+      "score_v2": 61.6,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -1309,7 +1998,7 @@
         "info_score": 0.0,
         "base": 11.05,
         "base_max": 70.0,
-        "time_factor": 0.9149,
+        "time_factor": 0.8099,
         "density_factor": 1.0,
         "density_note": "",
         "repeat_penalty": 1.0,
@@ -1318,20 +2007,20 @@
         "event_media_count": 1,
         "event_cluster_source": "ai",
         "origin_source": "凤凰网",
-        "raw": 10.11,
-        "display_score": 63.8,
+        "raw": 8.95,
+        "display_score": 61.6,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 3.6,
         "keyword_score": 0.0,
-        "time_score": 7.55,
+        "time_score": 5.01,
         "topic_bonus": 0.0,
-        "total": 16.15
+        "total": 13.61
       },
-      "summary": "虾农反映污染问题，被指贡献不如工业园区显著，文章探讨了污染责任归属与数据核算的争议与逻辑。",
-      "analysis": "该条目涉及【污染治理】话题，因来源较权威且发布时间较新，热度上升。",
+      "summary": "丹水河污染导致河水臭气扑鼻、死鱼翻浮，沿岸村民水产养殖全军覆没。跟青吉工业园区污染脱不了关系，昔可饮用河水现全死。",
+      "analysis": "该条目涉及【污染治理】话题，因来源较权威，热度上升。",
       "topic_tags": [
         "污染治理"
       ],
@@ -1340,138 +2029,18 @@
       "keywords": []
     },
     {
-      "title": "央视曝光丹水河变“黑水河”、大面积死鱼死虾，记者取样被当场阻拦，最新进展 - Sohu",
+      "title": "加强全球运河保护、开发与合作（权威论坛） --国际 - 人民网",
       "title_en": "",
       "title_zh": "",
       "summary_en": "",
       "summary_zh": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRU1mNWJXTk1XZ2poSGdfTzE1VllfUHBUaWNZaUcteGZSbmEyS2ZxNzJ1R0ZibGxUZ2ctalZkMElsLXpDc25jTlNyYVlyMTM5TWRfdFhxWDRhcF9RYUM1cjFOUC1kWDgxbks1RkdTUl9JQmtZZjhEdHAzOGJIbEJ0THFveHZES09Y?oc=5",
-      "source": "Google News 环境污染",
-      "published": "2026-11-30T07:03:37+00:00",
-      "hotness": 63.3,
-      "score": 63.3,
-      "score_v1": 15.48,
-      "score_v2": 63.3,
-      "score_breakdown": {
-        "algorithm": "v3.0",
-        "dimension_max": {
-          "authority": 18.0,
-          "topic": 18.0,
-          "resonance": 18.0,
-          "information": 16.0
-        },
-        "authority_score": 8.05,
-        "keyword_idf_score": 0.0,
-        "topic_score": 3.0,
-        "topic_burst_score": 0.0,
-        "topic_burst_count": 1,
-        "resonance_score": 0.0,
-        "info_score": 0.0,
-        "base": 11.05,
-        "base_max": 70.0,
-        "time_factor": 0.8893,
-        "density_factor": 1.0,
-        "density_note": "",
-        "repeat_penalty": 1.0,
-        "repeat_excused": false,
-        "event_size": 1,
-        "event_media_count": 1,
-        "event_cluster_source": "ai",
-        "origin_source": "Sohu",
-        "raw": 9.83,
-        "display_score": 63.3,
-        "display_mode": "absolute"
-      },
-      "score_v1_breakdown": {
-        "base": 5.0,
-        "source_score": 3.6,
-        "keyword_score": 0.0,
-        "time_score": 6.88,
-        "topic_bonus": 0.0,
-        "total": 15.48
-      },
-      "summary": "央视报道丹水河变黑水河并出现大面积死鱼死虾，记者取样时被阻拦，随后当地公安立案侦查并抓获4名嫌疑人。",
-      "analysis": "该条目涉及【水处理】话题，因来源较权威且发布时间较新，热度上升。",
-      "topic_tags": [
-        "水处理"
-      ],
-      "category": "水处理",
-      "matched_keywords": [],
-      "keywords": []
-    },
-    {
-      "title": "中国二手循环实践再登联合国气候大会 转转以标准化质检推动资源循环利用 - 中国经济网",
-      "title_en": "",
-      "title_zh": "",
-      "summary_en": "",
-      "summary_zh": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RLWY2dmxxeElkbGN1ck4tTDZ3eUdZQ1Zlek9HeVdwTV9WVjVUX1FuX3RaVVc0TjFHVjdlLUJHdDJEdG0wb3BZV0poR0NMNEthMTREQXhITUNadGY2RnpDcE9XaVNDcFdpaHhja3BLU2RGNUVoOXA4?oc=5",
-      "source": "Google News 气候变化",
-      "published": "2026-11-30T06:25:00+00:00",
-      "hotness": 63.2,
-      "score": 63.2,
-      "score_v1": 15.3,
-      "score_v2": 63.2,
-      "score_breakdown": {
-        "algorithm": "v3.0",
-        "dimension_max": {
-          "authority": 18.0,
-          "topic": 18.0,
-          "resonance": 18.0,
-          "information": 16.0
-        },
-        "authority_score": 8.05,
-        "keyword_idf_score": 0.0,
-        "topic_score": 3.0,
-        "topic_burst_score": 0.0,
-        "topic_burst_count": 1,
-        "resonance_score": 0.0,
-        "info_score": 0.0,
-        "base": 11.05,
-        "base_max": 70.0,
-        "time_factor": 0.8821,
-        "density_factor": 1.0,
-        "density_note": "",
-        "repeat_penalty": 1.0,
-        "repeat_excused": false,
-        "event_size": 1,
-        "event_media_count": 1,
-        "event_cluster_source": "ai",
-        "origin_source": "中国经济网",
-        "raw": 9.75,
-        "display_score": 63.2,
-        "display_mode": "absolute"
-      },
-      "score_v1_breakdown": {
-        "base": 5.0,
-        "source_score": 3.6,
-        "keyword_score": 0.0,
-        "time_score": 6.7,
-        "topic_bonus": 0.0,
-        "total": 15.3
-      },
-      "summary": "中国二手循环实践亮相联合国气候大会，转转公司通过标准化质检推动资源循环利用，助力碳达峰碳中和目标。",
-      "analysis": "该条目涉及【联合国】话题，因来源较权威且发布时间较新，热度上升。",
-      "topic_tags": [
-        "联合国"
-      ],
-      "category": "气候变化",
-      "matched_keywords": [],
-      "keywords": []
-    },
-    {
-      "title": "推动生态环保从“分头管”到“协同治” - 新华网",
-      "title_en": "",
-      "title_zh": "",
-      "summary_en": "",
-      "summary_zh": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWk2YzFKckJRNWVRZW9yaU1DUmNzRzBLc0NyWGNQaG1sbTBXNEZ3TDFMdHJjOXh3dmMwTWw4SGFyaWVUc2dSdjNwcThVTjU4YzBIRndDUnVIUjV6TThKTFZiQXdiLUpzVTJuWk9fQ3poVFBjM2xWOEJ1ZlZMaXJrb3pB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53eHRlQ3dpUHJOY2pQYVFSZktrNjVnZkdtcndpaWM0SW9FRVNXLW9mMjFkOEMxZGRpMWxzeHVvWFEzNTBpdHBJX0N1SGJRajBuQkllcl9vOGFkems4czVBLUZZQl92UnNuM094SQ?oc=5",
       "source": "Google News 环境保护",
-      "published": "2026-11-30T00:34:33+00:00",
-      "hotness": 61.9,
-      "score": 61.9,
-      "score_v1": 13.85,
-      "score_v2": 61.9,
+      "published": "2026-11-30T22:14:00+00:00",
+      "hotness": 59.1,
+      "score": 59.1,
+      "score_v1": 17.18,
+      "score_v2": 59.1,
       "score_breakdown": {
         "algorithm": "v3.0",
         "dimension_max": {
@@ -1482,14 +2051,14 @@
         },
         "authority_score": 8.05,
         "keyword_idf_score": 0.0,
-        "topic_score": 3.0,
+        "topic_score": 0.0,
         "topic_burst_score": 0.0,
         "topic_burst_count": 1,
         "resonance_score": 0.0,
         "info_score": 0.0,
-        "base": 11.05,
+        "base": 8.05,
         "base_max": 70.0,
-        "time_factor": 0.8211,
+        "time_factor": 0.9522,
         "density_factor": 1.0,
         "density_note": "",
         "repeat_penalty": 1.0,
@@ -1497,25 +2066,25 @@
         "event_size": 1,
         "event_media_count": 1,
         "event_cluster_source": "ai",
-        "origin_source": "新华网",
-        "raw": 9.07,
-        "display_score": 61.9,
+        "origin_source": "人民网",
+        "raw": 7.67,
+        "display_score": 59.1,
         "display_mode": "absolute"
       },
       "score_v1_breakdown": {
         "base": 5.0,
         "source_score": 3.6,
         "keyword_score": 0.0,
-        "time_score": 5.25,
+        "time_score": 8.58,
         "topic_bonus": 0.0,
-        "total": 13.85
+        "total": 17.18
       },
-      "summary": "文章探讨生态环保治理模式从分散管理向协同治理转变的必要性，分析了协同治理的路径与意义。",
-      "analysis": "该条目涉及【环境政策】话题，因来源较权威，热度上升。",
+      "summary": "聚焦全球运河保护、开发与国际合作，旨在通过权威论坛推动运河生态保护与可持续开发利用。",
+      "analysis": "该条目涉及【环境资讯】话题，因来源较权威且发布时间较新，热度上升。",
       "topic_tags": [
-        "环境政策"
+        "环境资讯"
       ],
-      "category": "环境政策",
+      "category": "其他",
       "matched_keywords": [],
       "keywords": []
     }
@@ -1523,27 +2092,27 @@
   "keyword_analysis": [
     {
       "keyword": "生态环境",
-      "count": 5,
+      "count": 6,
       "term": "生态环境",
       "category": "生态环境"
     },
     {
+      "keyword": "环境保护",
+      "count": 4,
+      "term": "环境保护",
+      "category": "环境政策"
+    },
+    {
       "keyword": "气候变化",
-      "count": 2,
+      "count": 4,
       "term": "气候变化",
       "category": "气候变化"
     },
     {
       "keyword": "可持续发展",
-      "count": 2,
+      "count": 3,
       "term": "可持续发展",
       "category": "环境政策"
-    },
-    {
-      "keyword": "温室气体",
-      "count": 2,
-      "term": "温室气体",
-      "category": "气候变化"
     },
     {
       "keyword": "碳排放",
@@ -1552,10 +2121,10 @@
       "category": "气候变化"
     },
     {
-      "keyword": "环境保护",
+      "keyword": "生物多样性",
       "count": 1,
-      "term": "环境保护",
-      "category": "环境政策"
+      "term": "生物多样性",
+      "category": "生态环境"
     },
     {
       "keyword": "督察",
@@ -1570,72 +2139,66 @@
       "category": "环境政策"
     },
     {
+      "keyword": "温室气体",
+      "count": 1,
+      "term": "温室气体",
+      "category": "气候变化"
+    },
+    {
       "keyword": "塑料污染",
       "count": 1,
       "term": "塑料污染",
       "category": "环境政策"
     },
     {
-      "keyword": "生态文明建设",
+      "keyword": "核电",
       "count": 1,
-      "term": "生态文明建设",
+      "term": "核电",
+      "category": "能源与碳中和"
+    },
+    {
+      "keyword": "生态文明思想",
+      "count": 1,
+      "term": "生态文明思想",
       "category": "生态环境"
     },
     {
-      "keyword": "气候变暖",
+      "keyword": "海上环境保护",
       "count": 1,
-      "term": "气候变暖",
-      "category": "气候变化"
-    },
-    {
-      "keyword": "污染防治",
-      "count": 1,
-      "term": "污染防治",
-      "category": "污染治理"
-    },
-    {
-      "keyword": "温室气体管控",
-      "count": 1,
-      "term": "温室气体管控",
-      "category": "气候变化"
-    },
-    {
-      "keyword": "海洋热浪",
-      "count": 1,
-      "term": "海洋热浪",
-      "category": "气候变化"
-    },
-    {
-      "keyword": "道路化石燃料二氧化碳",
-      "count": 1,
-      "term": "道路化石燃料二氧化碳",
+      "term": "海上环境保护",
       "category": "其他"
+    },
+    {
+      "keyword": "生态环境保护例行督察",
+      "count": 1,
+      "term": "生态环境保护例行督察",
+      "category": "环境政策"
     }
   ],
   "keywords": [
     {
       "keyword": "生态环境",
-      "count": 5,
+      "count": 6,
       "term": "生态环境",
       "category": "生态环境"
     },
     {
+      "keyword": "环境保护",
+      "count": 4,
+      "term": "环境保护",
+      "category": "环境政策"
+    },
+    {
       "keyword": "气候变化",
-      "count": 2,
+      "count": 4,
       "term": "气候变化",
       "category": "气候变化"
     },
     {
       "keyword": "可持续发展",
-      "count": 2,
+      "count": 3,
       "term": "可持续发展",
       "category": "环境政策"
-    },
-    {
-      "keyword": "温室气体",
-      "count": 2,
-      "term": "温室气体",
-      "category": "气候变化"
     },
     {
       "keyword": "碳排放",
@@ -1644,10 +2207,10 @@
       "category": "气候变化"
     },
     {
-      "keyword": "环境保护",
+      "keyword": "生物多样性",
       "count": 1,
-      "term": "环境保护",
-      "category": "环境政策"
+      "term": "生物多样性",
+      "category": "生态环境"
     },
     {
       "keyword": "督察",
@@ -1662,52 +2225,46 @@
       "category": "环境政策"
     },
     {
+      "keyword": "温室气体",
+      "count": 1,
+      "term": "温室气体",
+      "category": "气候变化"
+    },
+    {
       "keyword": "塑料污染",
       "count": 1,
       "term": "塑料污染",
       "category": "环境政策"
     },
     {
-      "keyword": "生态文明建设",
+      "keyword": "核电",
       "count": 1,
-      "term": "生态文明建设",
+      "term": "核电",
+      "category": "能源与碳中和"
+    },
+    {
+      "keyword": "生态文明思想",
+      "count": 1,
+      "term": "生态文明思想",
       "category": "生态环境"
     },
     {
-      "keyword": "气候变暖",
+      "keyword": "海上环境保护",
       "count": 1,
-      "term": "气候变暖",
-      "category": "气候变化"
-    },
-    {
-      "keyword": "污染防治",
-      "count": 1,
-      "term": "污染防治",
-      "category": "污染治理"
-    },
-    {
-      "keyword": "温室气体管控",
-      "count": 1,
-      "term": "温室气体管控",
-      "category": "气候变化"
-    },
-    {
-      "keyword": "海洋热浪",
-      "count": 1,
-      "term": "海洋热浪",
-      "category": "气候变化"
-    },
-    {
-      "keyword": "道路化石燃料二氧化碳",
-      "count": 1,
-      "term": "道路化石燃料二氧化碳",
+      "term": "海上环境保护",
       "category": "其他"
+    },
+    {
+      "keyword": "生态环境保护例行督察",
+      "count": 1,
+      "term": "生态环境保护例行督察",
+      "category": "环境政策"
     }
   ],
-  "hot_summary": "今日热点围绕生态环境、气候变化、可持续发展、温室气体、碳排放等话题，共聚合24条资讯。",
-  "summary": "今日热点围绕生态环境、气候变化、可持续发展、温室气体、碳排放等话题，共聚合24条资讯。",
-  "weekly_summary": "近7天环境热点以气候变化、生态环境、污染治理为主，总计233条。",
-  "weekly_insight": "近7天环境热点呈现“气候变化、生态环境、环境政策”三大类集中，总计141条，占全量近六成，显示公众关注度高度集中。污染治理与科研学术虽位居前列，但热度相对分散；能源与碳中和话题虽数量较少，但关联度日益提升，整体趋势呈现“主流热点聚焦、细分领域活跃、科技引领并进”的特征。",
+  "hot_summary": "今日热点围绕生态环境、环境保护、气候变化、可持续发展、碳排放等话题，共聚合33条资讯。",
+  "summary": "今日热点围绕生态环境、环境保护、气候变化、可持续发展、碳排放等话题，共聚合33条资讯。",
+  "weekly_summary": "近7天环境热点以气候变化、生态环境、环境政策为主，共226条目。",
+  "weekly_insight": "近7天环境热点呈现出显著的分类集中特征，以气候变化与生态环境为核心，政策与科研紧随其后。污染治理与能源碳中和热度相对分散，整体格局呈现“气候生态双轮驱动、政策科研同步发力”的明显趋势。",
   "weekly_keywords": [
     {
       "term": "生态环境部",
@@ -1726,11 +2283,15 @@
       "count": 5
     },
     {
-      "term": "流域",
+      "term": "温室气体排放",
       "count": 4
     },
     {
-      "term": "COP31",
+      "term": "督察",
+      "count": 4
+    },
+    {
+      "term": "流域",
       "count": 4
     },
     {
@@ -1738,33 +2299,15 @@
       "count": 4
     },
     {
-      "term": "温室气体排放",
+      "term": "生态环境保护",
       "count": 3
     },
     {
       "term": "化石燃料二氧化碳",
       "count": 3
-    },
-    {
-      "term": "督察",
-      "count": 3
     }
   ],
   "weekly_categories": [
-    {
-      "date": "2026-11-24",
-      "categories": {
-        "气候变化": 14,
-        "污染治理": 7,
-        "生态环境": 8,
-        "环境政策": 2,
-        "能源与碳中和": 1,
-        "水处理": 0,
-        "科研学术": 5,
-        "环境健康": 0,
-        "其他": 3
-      }
-    },
     {
       "date": "2026-11-25",
       "categories": {
@@ -1848,41 +2391,58 @@
         "环境健康": 0,
         "其他": 2
       }
+    },
+    {
+      "date": "2026-12-01",
+      "categories": {
+        "气候变化": 8,
+        "污染治理": 2,
+        "生态环境": 6,
+        "环境政策": 4,
+        "能源与碳中和": 3,
+        "水处理": 1,
+        "科研学术": 4,
+        "环境健康": 0,
+        "其他": 5
+      }
     }
   ],
   "today_categories": [
     {
       "category": "气候变化",
-      "count": 7
+      "count": 8
     },
     {
       "category": "生态环境",
       "count": 6
     },
     {
+      "category": "科研学术",
+      "count": 4
+    },
+    {
       "category": "环境政策",
       "count": 4
     },
     {
-      "category": "科研学术",
+      "category": "其他",
+      "count": 4
+    },
+    {
+      "category": "能源与碳中和",
       "count": 3
     },
     {
-      "category": "污染治理",
+      "category": "水处理",
       "count": 2
     },
     {
-      "category": "水处理",
+      "category": "污染治理",
       "count": 2
     }
   ],
   "timeline": {
     "气候变化": [
-      {
-        "date": "2026-11-01",
-        "count": 11,
-        "total_heat": 778.8
-      },
       {
         "date": "2026-11-02",
         "count": 7,
@@ -2027,14 +2587,14 @@
         "date": "2026-11-30",
         "count": 7,
         "total_heat": 492.3
+      },
+      {
+        "date": "2026-12-01",
+        "count": 8,
+        "total_heat": 586.9
       }
     ],
     "污染治理": [
-      {
-        "date": "2026-11-01",
-        "count": 5,
-        "total_heat": 353.4
-      },
       {
         "date": "2026-11-02",
         "count": 3,
@@ -2179,14 +2739,14 @@
         "date": "2026-11-30",
         "count": 2,
         "total_heat": 143.8
+      },
+      {
+        "date": "2026-12-01",
+        "count": 2,
+        "total_heat": 139.0
       }
     ],
     "生态环境": [
-      {
-        "date": "2026-11-01",
-        "count": 5,
-        "total_heat": 341.8
-      },
       {
         "date": "2026-11-02",
         "count": 6,
@@ -2331,14 +2891,14 @@
         "date": "2026-11-30",
         "count": 6,
         "total_heat": 446.5
+      },
+      {
+        "date": "2026-12-01",
+        "count": 6,
+        "total_heat": 468.2
       }
     ],
     "环境政策": [
-      {
-        "date": "2026-11-01",
-        "count": 1,
-        "total_heat": 60.0
-      },
       {
         "date": "2026-11-02",
         "count": 5,
@@ -2483,14 +3043,14 @@
         "date": "2026-11-30",
         "count": 4,
         "total_heat": 268.3
+      },
+      {
+        "date": "2026-12-01",
+        "count": 4,
+        "total_heat": 279.3
       }
     ],
     "能源与碳中和": [
-      {
-        "date": "2026-11-01",
-        "count": 1,
-        "total_heat": 75.2
-      },
       {
         "date": "2026-11-02",
         "count": 0,
@@ -2635,14 +3195,14 @@
         "date": "2026-11-30",
         "count": 0,
         "total_heat": 0.0
+      },
+      {
+        "date": "2026-12-01",
+        "count": 3,
+        "total_heat": 235.7
       }
     ],
     "水处理": [
-      {
-        "date": "2026-11-01",
-        "count": 1,
-        "total_heat": 67.7
-      },
       {
         "date": "2026-11-02",
         "count": 1,
@@ -2787,14 +3347,14 @@
         "date": "2026-11-30",
         "count": 1,
         "total_heat": 63.3
+      },
+      {
+        "date": "2026-12-01",
+        "count": 1,
+        "total_heat": 80.8
       }
     ],
     "科研学术": [
-      {
-        "date": "2026-11-01",
-        "count": 1,
-        "total_heat": 72.5
-      },
       {
         "date": "2026-11-02",
         "count": 2,
@@ -2939,14 +3499,14 @@
         "date": "2026-11-30",
         "count": 2,
         "total_heat": 164.5
+      },
+      {
+        "date": "2026-12-01",
+        "count": 4,
+        "total_heat": 309.2
       }
     ],
     "环境健康": [
-      {
-        "date": "2026-11-01",
-        "count": 2,
-        "total_heat": 159.5
-      },
       {
         "date": "2026-11-02",
         "count": 0,
@@ -3091,14 +3651,14 @@
         "date": "2026-11-30",
         "count": 0,
         "total_heat": 0.0
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0,
+        "total_heat": 0.0
       }
     ],
     "其他": [
-      {
-        "date": "2026-11-01",
-        "count": 4,
-        "total_heat": 268.1
-      },
       {
         "date": "2026-11-02",
         "count": 5,
@@ -3243,6 +3803,11 @@
         "date": "2026-11-30",
         "count": 2,
         "total_heat": 136.3
+      },
+      {
+        "date": "2026-12-01",
+        "count": 5,
+        "total_heat": 352.0
       }
     ]
   }

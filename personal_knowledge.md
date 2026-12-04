@@ -13716,3 +13716,141 @@
 
 ---
 
+## 2026-12-04
+
+**今日高频关键词**：`#生态环境` `#生态系统` `#气候变化` `#生态环境质量` `#环境保护`
+
+**今日 Top10 热点**
+
+### 1. 2026年黄岩岛海域生态环境状况调查评估报告发布 - Sohu
+- **来源**：Google News 生态环境
+- **热度**：87.9
+- **链接**：https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX05oSHZRVzNtRncyYUd0Y3lOd1VsbkpJTzh4RU9HVXQ2RFN0Nm5lcXE0RGNxenRlNjgyclV5TVA4NDF4M2w2eEctY3FvYkZKWTR2NHpXQ1hjZEpsSEZLMkJWT1kyMUJiTm8xa3lSWnkwTERVenpyX0wwY0JCWkh6d0wyRDl6UkhN?oc=5
+- **摘要**：生态环境部12月3日发布报告，认为黄岩岛海域生态环境质量优，自然生态系统多样性、稳定性和持续性稳步向好，国家级自然保护区保护成效显著。
+- **分析**：该条目涉及【海域生态环境】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+### 2. 公开曝光！商丘市生态环境局明查暗访发现一批突出生态环境问题 - Sohu
+- **来源**：Google News 环境污染
+- **热度**：83.4
+- **链接**：https://news.google.com/rss/articles/CBMijAFBVV95cUxPNUYybF9GNE0zaEU0bkVaNWVGWU92TWxWbGpWVy1pcVlfQmZWYjB3aEJOazlOWE11OVduLXJaUTdTaUZ6eTFkeHRUWEJCdUx6eld4MzdrUkRTdEo2UXI2REhvVHVfdUQ1Zi04em8zcGgwaGJQSVNlcDZ6X2dOQWV5RGJENF9jelk1dlNULQ?oc=5
+- **摘要**：商丘市生态环境局持续开展常态化明查暗访，聚焦工业企业污染、移动源污染及扬尘污染等重点领域，近期组织执法力量开展突击检查，公开曝光一批突出生态环境问题。
+- **分析**：该条目涉及【商丘市生态环境局】话题，因来源较权威且发布时间较新，热度上升。
+
+### 3. 违规堆存、擅自倾倒工业固废 新余公布2起生态环境执法典型案例 - 凤凰网江西
+- **来源**：Google News 环境污染
+- **热度**：81.7
+- **链接**：https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4TXdyWXVCajhLM3hwYkdPdGRBZ2NJUlpjdms0R29tNy1wZjRGTEtITXltMXIyY2tlMGlSNnBjSC13N0NpTE83aTln?oc=5
+- **摘要**：新余公布2起生态环境执法典型案例，涉及违规堆存、擅自倾倒工业固废行为，依法对相关责任人进行处理，进一步强化固废监管严肃性。
+- **分析**：该条目涉及【工业固废】话题，因来源较权威且话题稀缺度高，热度上升。
+
+### 4. How 2026 became one of the most extraordinary weather years on record
+- **来源**：BBC 科学与环境
+- **热度**：81.3
+- **链接**：https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss
+- **摘要**：从猛烈的风暴、干旱、野火到夏季极端热浪，2026年出现了许多引人注目的天气现象，西蒙·金对此进行了说明。
+- **分析**：该条目涉及【极端天气】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 5. Carney abandons 2030 climate target as his major projects bill advances
+- **来源**：BBC 科学与环境
+- **热度**：80.6
+- **链接**：https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss
+- **摘要**：卡尼表示，此前制定的气候目标无法应对加拿大当前面临的挑战；与此同时，旨在加快重大项目审批进程的C-39号法案在众议院的一项关键投票中获得通过。
+- **分析**：该条目涉及【climate target】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 6. City-level CO<sub>2</sub> emission inventories in China over 1997–2023
+- **来源**：Nature Sustainability
+- **热度**：79.6
+- **链接**：https://www.nature.com/articles/s41893-026-02000-9
+- **摘要**：《自然·可持续性》（Nature Sustainability），。中国城市层面的二氧化碳排放情况仍缺乏充分记录，特别是在能源数据有限的地区。 一项最新研究采用IPCC基于活动的混合方法与机器学习方法，提供了1997年至2023年间325个城市的详细排放清单。
+- **分析**：该条目涉及【城市碳排放】话题，因来源权威性高，热度上升。
+
+### 7. War-induced forest damage in Ukraine: stronger associations with conflict density than with pre-war forest structure
+- **来源**：Environmental Research Letters
+- **热度**：79.3
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aebd01
+- **摘要**：武装冲突日益被公认为环境变化的主要驱动因素，但其对森林结构韧性的影响仍知之甚少。 本研究利用多时相“哨兵-2”卫星数据，评估了2022年至2024年间乌克兰两个交战区（研究区域，即“东部”和“南部”）的森林覆盖受损情况。 我们运用“全球生态系统动态调查”（GEDI）卫星激光扫描数据，将战前的森林结构与受损严重程度的分布模式联系起来。研究结果表明，森林受损程度急剧加剧，增幅近五倍。两个研究区域内的受损森林覆盖面积均有所扩大（37 000 (±7622) 公顷， 57 000 (±11 655) 公顷，187 000 (±26 329) 公顷； “南部”研究区分别为17 000（±4024）公顷、31 000（±7249）公顷、57 900（±9843）公顷）。 特别是，“东部”受影响总面积从2023年的10.1%增加到2024年的33.1%（占战前森林覆盖面积的比例）。 在“南部”地区，受影响的比例更为严重，占森林覆盖面积的 66.9%，其中“中度”至“高度”严重程度的破坏占受影响面积的一半以上。 纳入“武装冲突地点与事件数据项目”（ACLED）提供的冲突事件密度数据的广义加性模型，其解释力有限，仅能解释“东部”AOI中15.5%的偏差，以及“南部”AOI中7.7%的偏差。 ACLED衍生的密度在两个研究区域内均与破坏严重程度存在显著关联。在“东部”区域，检测到的垂直植被层数量与中度至高度破坏严重程度的概率呈微弱的负相关，而平均植被面积指数、林冠高度和可燃土地利用类型则呈现显著的非线性关系。 在“南部”研究区，ACLED衍生的密度是唯一的显著预测因子，而所考察的森林结构和景观变量均不显著。这些结果表明，记录在案的冲突事件暴露、战前森林结构以及
+- **分析**：该条目涉及【森林受损】话题，因来源权威性高，热度上升。
+
+### 8. Mitigating downstream thermal stress and hydropeaking through reservoir operation in Alpine systems
+- **来源**：Environmental Research Letters
+- **热度**：79.3
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aec4f4
+- **摘要**：在敏感的山地环境中，多目标水库优化对于应对水资源短缺以及水文输入日益加剧的不确定性起着关键作用。虽然现有的多目标运行计算框架在平衡水力发电和供水等传统竞争性用途方面很有效，但它们往往对环境影响的表征过于简化。 特别是，尽管运行操作导致的流量模式变化（峰谷调节）以及下游水质（尤其是水温）的变化是阿尔卑斯山河流生态系统面临的最关键压力源之一，但这些因素却极少被纳入为明确的目标。 在本研究中，我们通过将经典的小时质量平衡与基于物理原理的能量平衡相结合，从而推进了水库运行框架中环境影响的表征，该方法能明确解决水库引发的水温变化问题。 我们通过进化多目标直接政策搜索，设计了旨在最小化热应激和水峰效应，同时最大化水电收入和灌溉可靠性的水库运行政策。将该框架应用于格兰帕拉迪索国家公园（意大利）的切雷索莱水库时，生成了一个平衡这四个目标的帕累托前沿。 随着降低水峰和热应力这两个目标接近其最小值，相应的收益成本急剧上升；而在帕累托前沿的其余部分，三个非经济目标之间耦合较弱，可以共同优化。 最有效的策略是通过提前冬季水位降低和管理夏季蓄水水位来缓冲季节性分层循环，从而减轻热应力，在水力发电收益仅受轻微影响的情况下，显著减少了水温变化。 与历史运行相比，将收益控制在基准值1%以内的政策，可将灌溉缺口、热应力和水力峰值分别降低多达63%、32%和33%。兼顾生态系统的运行
+- **分析**：该条目涉及【水库运行】话题，因来源权威性高，热度上升。
+
+### 9. Historical population exposure to temperature extremes in Peru: evidence for health adaptation in a changing climate
+- **来源**：Environmental Research Letters
+- **热度**：77.7
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aec311
+- **摘要**：极端气温现象日益频繁，对人口健康构成了日益加剧的风险。然而，针对拉丁美洲国家的、具有空间分辨率且基于人口加权的评估研究却寥寥无几。我们旨在估算秘鲁各地理条件各异的地区中基于人口加权的暴露情况。 基于2000–2025年的ERA5-Land日数据，以0.1°×0.1°的分辨率计算了8项与健康相关的极端温度指数，并采用1961–1990年作为百分位阈值的基准。 将网格级值与“全球人类聚居层”（Global Human Settlement Layer）人口网格相结合，估算了人口加权平均值、暴露人日数，以及全国及各地区暴露于阈值超标情况的人口比例。 通过Sen斜率和Mann-Kendall检验评估了时间趋势，并通过结合危害强度和人口密度来识别热点区域。所有八项指标均显示出国家层面上具有统计学意义的变暖趋势。 按人口加权的变暖幅度达到每十年0.42–0.56 °C，其中夜间极端气温的上升速度最快。在2000–2009年与2016–2025年期间，暖日和暖夜的数量翻了一番以上，而冷日和冷夜则减少了约三分之一。 根据各项指标，中部高原地区（胡宁、库斯科、阿普里马克）成为变暖速度最快的地区，而沿海城市中心（利马、卡亚俄、皮乌拉）累计的人日热暴露负担最大。 秘鲁正经历着以人口加权为基准的极端温度快速加剧，虽然各地区存在差异，但全国范围内的变暖趋势具有一致性。这些发现为制定健康适应规划、开发预警系统以及各大区以公平为导向的优先事项排序提供了明确的空间基准。
+- **分析**：该条目涉及【极端气温】话题，因来源权威性高，热度上升。
+
+### 10. 环保科普 | 环境保护，从6件小事开始 - 新浪网
+- **来源**：Google News 环境保护
+- **热度**：76.8
+- **链接**：https://news.google.com/rss/articles/CBMif0FVX3lxTE8xbG8tWEhCMkpaRDNIY3NOV0t3cE04SVcwYUNWTlhValdPUHR6UXREMGR6UWxFM2VTajlqMlpGeTlwLTVuOGZGczJqeWthc3B5SHl4b1dDUzdWTHNveU92dTNkUlJ1SnRLR3JibU5RLUhmUHkySWdaVGx6OEtwZlk?oc=5
+- **摘要**：科普文章介绍6件具体的环境保护小事，旨在引导公众从日常行为入手，共同参与环境保护行动，提升生态环境意识。
+- **分析**：该条目涉及【环保科普】话题，因来源较权威且发布时间较新，热度上升。
+
+**今日自动提取候选新词**
+
+- **黄岩岛**（出现 3 次）
+  - 上下文：2026年黄岩岛海域生态环境状况调查评估报告发布 - Sohu
+  - 上下文：《2026年黄岩岛海域生态环境状况调查评估报告》发布 - 中国青年网
+  - 上下文：黄岩岛海域生态环境状况调查评估，有这些新发现 - 新华网
+- **海域**（出现 3 次）
+  - 上下文：2026年黄岩岛海域生态环境状况调查评估报告发布 - Sohu
+  - 上下文：《2026年黄岩岛海域生态环境状况调查评估报告》发布 - 中国青年网
+  - 上下文：黄岩岛海域生态环境状况调查评估，有这些新发现 - 新华网
+- **状况**（出现 3 次）
+  - 上下文：2026年黄岩岛海域生态环境状况调查评估报告发布 - Sohu
+  - 上下文：《2026年黄岩岛海域生态环境状况调查评估报告》发布 - 中国青年网
+  - 上下文：黄岩岛海域生态环境状况调查评估，有这些新发现 - 新华网
+- **调查**（出现 3 次）
+  - 上下文：2026年黄岩岛海域生态环境状况调查评估报告发布 - Sohu
+  - 上下文：《2026年黄岩岛海域生态环境状况调查评估报告》发布 - 中国青年网
+  - 上下文：黄岩岛海域生态环境状况调查评估，有这些新发现 - 新华网
+- **评估**（出现 3 次）
+  - 上下文：2026年黄岩岛海域生态环境状况调查评估报告发布 - Sohu
+  - 上下文：《2026年黄岩岛海域生态环境状况调查评估报告》发布 - 中国青年网
+  - 上下文：黄岩岛海域生态环境状况调查评估，有这些新发现 - 新华网
+- **环保**（出现 3 次）
+  - 上下文：环保科普 | 环境保护，从6件小事开始 - 新浪网
+  - 上下文：在太空建造AI数据中心：更环保的方案还是高风险的实验？ - BBC
+  - 上下文：环保天地 - SpaceX火箭爆炸污染环境 墨西哥称将向美国提出交涉 - RFI
+- **报告**（出现 2 次）
+  - 上下文：2026年黄岩岛海域生态环境状况调查评估报告发布 - Sohu
+  - 上下文：《2026年黄岩岛海域生态环境状况调查评估报告》发布 - 中国青年网
+- **Sohu**（出现 2 次）
+  - 上下文：2026年黄岩岛海域生态环境状况调查评估报告发布 - Sohu
+  - 上下文：公开曝光！商丘市生态环境局明查暗访发现一批突出生态环境问题 - Sohu
+- **典型**（出现 2 次）
+  - 上下文：违规堆存、擅自倾倒工业固废 新余公布2起生态环境执法典型案例 - 凤凰网江西
+  - 上下文：“环境应急·2026”广西典型突发生态环境事件部区联合应急演练成功举行- 中国日报网 - China Daily
+- **案例**（出现 2 次）
+  - 上下文：违规堆存、擅自倾倒工业固废 新余公布2起生态环境执法典型案例 - 凤凰网江西
+  - 上下文：气候变化下登革热经济影响估算的数据挑战与方法学路径——加勒比区域及特立尼达和多巴哥案例 - 生物通
+- **one**（出现 2 次）
+  - 上下文：How 2026 became one of the most extraordinary weather years on record
+  - 上下文：Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil
+- **climate**（出现 2 次）
+  - 上下文：Carney abandons 2030 climate target as his major projects bill advances
+  - 上下文：Historical population exposure to temperature extremes in Peru: evidence for health adaptation in a changing climate
+- **China**（出现 2 次）
+  - 上下文：City-level CO<sub>2</sub> emission inventories in China over 1997–2023
+  - 上下文：“环境应急·2026”广西典型突发生态环境事件部区联合应急演练成功举行- 中国日报网 - China Daily
+- **carbon**（出现 2 次）
+  - 上下文：Refinery closing 'proves' Scotland needs carbon capture, says new boss
+  - 上下文：The Great Atlantic Sargassum Belt’s contribution to deep carbon export
+- **largest**（出现 2 次）
+  - 上下文：Watch: World's largest wildlife crossing opens in California
+  - 上下文：Facing extinction, the world’s largest sea turtle is making a surprising move
+- **财经**（出现 2 次）
+  - 上下文：深圳首宗！一瓶洗板水罚款一万元 - 21财经
+  - 上下文：全球气候过冲风险上升，长期经济损失被低估了 - 21财经
+- **world**（出现 2 次）
+  - 上下文：Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil
+  - 上下文：Facing extinction, the world’s largest sea turtle is making a surprising move
+
+---
+

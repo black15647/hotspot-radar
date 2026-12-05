@@ -1,0 +1,551 @@
+{
+  "report_date": "2026-12-05",
+  "site_name": "环境学子雷达",
+  "total_items": 31,
+  "snapshot_items": 10,
+  "category_stats": {
+    "生态环境": {
+      "count": 7,
+      "total_heat": 523.0
+    },
+    "科研学术": {
+      "count": 3,
+      "total_heat": 232.3
+    },
+    "环境政策": {
+      "count": 8,
+      "total_heat": 573.4
+    },
+    "水处理": {
+      "count": 2,
+      "total_heat": 152.0
+    },
+    "气候变化": {
+      "count": 7,
+      "total_heat": 501.4
+    },
+    "污染治理": {
+      "count": 3,
+      "total_heat": 212.5
+    },
+    "其他": {
+      "count": 1,
+      "total_heat": 64.7
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 25,
+  "failed_sources": 0,
+  "week_total_items": 211,
+  "week_new_keywords": 71,
+  "policy_ratio": 13.3,
+  "items": [
+    {
+      "title": "生态环境部党组召开会议 - 中华人民共和国生态环境部",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OaTZZSDgtYl9KV2liSnRKTFFCcE9WUURtWmlTSmcyYTFDa2VGaDQyUjhDSEdkM3h1eTd0Q3lkblFDQ0Ezcm40ay0yRGJlWnNKQUZuR2VsWHhFV0pVSG5NR2JsS3J5WWRXRXMwQnpLbldSTDVJdFE?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-05T02:59:49+00:00",
+      "hotness": 84.3,
+      "score_v1": 31.01,
+      "score_v2": 84.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.32,
+        "topic_score": 10.03,
+        "topic_burst_score": 5.7,
+        "topic_burst_count": 7,
+        "resonance_score": 8.76,
+        "info_score": 4.0,
+        "base": 30.83,
+        "base_max": 70.0,
+        "time_factor": 0.8704,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "中华人民共和国生态环境部",
+        "raw": 26.84,
+        "display_score": 84.3,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部党组召开会议，研究部署近期生态环境保护重点工作。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境部"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "Assessing the risk of fire-driven feedbacks in the Congo Basin",
+      "title_en": "Assessing the risk of fire-driven feedbacks in the Congo Basin",
+      "title_zh": "评估刚果盆地火灾驱动的反馈机制所带来的风险",
+      "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2535035123?af=R",
+      "source": "PNAS 环境科学",
+      "published": "2026-12-04T08:00:00+00:00",
+      "hotness": 82.9,
+      "score_v1": 23.91,
+      "score_v2": 82.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 8.56,
+        "topic_score": 10.92,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 35.92,
+        "base_max": 70.0,
+        "time_factor": 0.7003,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "PNAS 环境科学",
+        "raw": 25.15,
+        "display_score": 82.9,
+        "display_mode": "absolute"
+      },
+      "summary": "《美国国家科学院院刊》，，，2026年12月。亚马逊地区日益加剧的火灾活动已引起科学界和媒体的广泛关注，因为这威胁到地球上生物多样性最丰富、碳储量最大的部分生态系统的韧性。 卫星数据也显示，火灾活动日益频繁……",
+      "analysis": "",
+      "topic_tags": [
+        "卫星数据"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [
+        "生态系统",
+        "生物多样性"
+      ]
+    },
+    {
+      "title": "Attributing global food security impacts to anthropogenic climate change and trade policy: the 2010 Russian wheat failure",
+      "title_en": "Attributing global food security impacts to anthropogenic climate change and trade policy: the 2010 Russian wheat failure",
+      "title_zh": "将全球粮食安全影响归因于人为气候变化和贸易政策：2010年俄罗斯小麦歉收",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec17c",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-04T00:00:00+00:00",
+      "hotness": 82.0,
+      "score_v1": 21.08,
+      "score_v2": 82.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 3.46,
+        "topic_score": 7.25,
+        "topic_burst_score": 3.79,
+        "topic_burst_count": 3,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 37.25,
+        "base_max": 70.0,
+        "time_factor": 0.6466,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 24.08,
+        "display_score": 82.0,
+        "display_mode": "absolute"
+      },
+      "summary": "气候变化加剧了极端天气事件的发生频率和严重程度，从而引发谷物供应冲击，并对全球粮食安全产生连锁影响。然而，那些将农业损失归因于人为气候变化的研究，却忽略了生产冲击如何通过贸易网络传播，以及如何与政策应对措施相互作用。 本文提出了一种新的影响归因框架，旨在评估在实际和反事实政策情景下，人为气候变化对当地歉收的影响，以及生产冲击如何通过贸易网络传导至全球小麦价格和各国小麦消费。 该框架将统计作物模型和气候影响归因方法与基于代理的农业贸易模型相结合，并应用于2010年俄罗斯的小麦减产事件——该事件之后，俄罗斯实施了小麦出口禁令。我们表明，气候变化导致2010年俄罗斯小麦产量减少了0.87百万吨 (Mt) [90%置信区间：0.33, 1.39]，并将此类减产的发生概率提高了1.87倍 [1.26, 2.76]，主要由春小麦（10.31 [6.34, 17.19]），而非冬小麦（0.82 [0.70, 0.95]）。 在实际政策情景下，在人为气候变化的情况下，2011年因俄罗斯2010年产量损失而导致全球价格飙升的可能性高出1.91倍[0.95, 4.16]，且消费损失主要集中在俄罗斯。 在排除气候变化和俄罗斯出口禁令的反事实政策情景下，全球价格中位数下降12.2%（36.54美元/吨 [36.40, 36.68]），除俄罗斯以外的所有地区均出现消费增长。 我们的研究结果凸显了在评估人为气候变化对全球粮食安全的影响时，将政策应对措施纳入考量的重要性。",
+      "analysis": "",
+      "topic_tags": [
+        "贸易政策"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "国际生态环境科学联合会在厦门揭牌成立 - Sohu",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ1dYZ0N3N2JOazl2Zk5DQ3FvMDhsMnBpcEZGcmNjLXBPX3BTRjZuc251NFNPODhTMHcwVndYa0hUS2cwSEhpeloyVDFGRkZLeVAyNkVpNmZpaWt5YmU2UEdLYmtOanFmRVJYcEp0SlQtMzNQTXZMYy1ScUo0OTdCS1Qyel9vRXBl?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-05T09:00:00+00:00",
+      "hotness": 80.6,
+      "score_v1": 36.83,
+      "score_v2": 80.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 10.31,
+        "topic_score": 16.01,
+        "topic_burst_score": 5.7,
+        "topic_burst_count": 7,
+        "resonance_score": 0.0,
+        "info_score": 0.0,
+        "base": 24.06,
+        "base_max": 70.0,
+        "time_factor": 0.9398,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Sohu",
+        "raw": 22.61,
+        "display_score": 80.6,
+        "display_mode": "absolute"
+      },
+      "summary": "国际生态环境科学联合会在厦门揭牌成立，联合国2030可持续发展目标大会开幕，近30位中外院士及500余专家学者参与。",
+      "analysis": "",
+      "topic_tags": [
+        "国际生态环境科学联合会",
+        "厦门大学"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境",
+        "环境科学"
+      ]
+    },
+    {
+      "title": "榆能化在全省生态环境法典宣传活动上作经验分享 - 新浪网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iTl94a2I5cVFkVXdpc21IdVdsYWk2QjF6Qlh6cnJnX3hUY3dUV0FPRFJ5Q2tVNVRVbjFJS2F2MjdtNWZzdTVqeHpVdnVKMXRRa05jd25KWURMYmp0Vzh5LW9Qd3U4M1BpNEdqTG5LZUswY1lRZXFNSTd4bXB5QzQ?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-05T10:06:55+00:00",
+      "hotness": 79.4,
+      "score_v1": 37.22,
+      "score_v2": 79.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 8.63,
+        "topic_score": 14.33,
+        "topic_burst_score": 5.7,
+        "topic_burst_count": 7,
+        "resonance_score": 0.0,
+        "info_score": 0.0,
+        "base": 22.38,
+        "base_max": 70.0,
+        "time_factor": 0.9536,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "新浪网",
+        "raw": 21.34,
+        "display_score": 79.4,
+        "display_mode": "absolute"
+      },
+      "summary": "榆能化在全省生态环境法典宣传活动上作经验分享，推动生态文明建设法治化进程。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境法典",
+        "全省生态环境法典宣传活动"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "生态环境",
+        "环境法典"
+      ]
+    },
+    {
+      "title": "Cross-sensor differences in Landsat Collection 2 spectral vegetation indices alter environmental inference",
+      "title_en": "Cross-sensor differences in Landsat Collection 2 spectral vegetation indices alter environmental inference",
+      "title_zh": "Landsat第2系列中不同传感器间的植被光谱指数差异会影响环境推断",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec6b3",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-04T00:00:00+00:00",
+      "hotness": 79.4,
+      "score_v1": 17.08,
+      "score_v2": 79.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 7.04,
+        "topic_score": 7.04,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 8.0,
+        "base": 33.04,
+        "base_max": 70.0,
+        "time_factor": 0.6466,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 21.36,
+        "display_score": 79.4,
+        "display_mode": "absolute"
+      },
+      "summary": "Landsat Collection 2 provides a consistently processed, radiometrically calibrated data record foundational to environmental monitoring, land management, and long-term change detection. However, vegetation indices derived from different Landsat sensor generations may +) and Landsat 8 Operational Land Imager (OLI) in Collection 2 Level-2 surface reflectance affect vegetation index time series and environmental inferences. Across 3.26 million paired training observations from the contermi–ETM+ differences were +0.0314 for the +0.0224 for enhanced vegetation index, and +0.0248 for modified soil-adjusted vegetation index, with higher OLI values for all three indices. Empirical harmonization reduced bias; for NDVI, a third-order poly–hydroclimate coupling, and introduced sensor-era structure into NDVI-driven evapotranspiration estimates. At Great Sand Dunes National Park and Preserve, harmonization reduced the mean Landsat NDVI trend from +0.020 to +0.003 per decade, closely matching the Moderate Resolution Imaging Spectroradiometer estimate (+0.004). Across the Great Basin and Snake River Plain, harmonization increased annual NDVI variance explained by hydroclimate from 37.4% to 73.6%. In a sensitivity analysis of the Satellite Irrigation Management Su+ scale produced median field-scale evapotranspiration estimates 46–57 mm yr−1 (5.5%–6.6%) lower than operational SIMS v2.1 during the 2022–2025 OLI-only era, with countywide −1 lower. Despite Collection 2 processing improvements, users merging multi-sensor Landsat time series should evaluate and, where necessary, a",
+      "analysis": "",
+      "topic_tags": [
+        "环境推断"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [
+        "环境监测"
+      ]
+    },
+    {
+      "title": "Controversial Permitting Reform Bill Becomes U.S. Law",
+      "title_en": "Controversial Permitting Reform Bill Becomes U.S. Law",
+      "title_zh": "备受争议的许可制度改革法案在美国成为法律",
+      "link": "https://e360.yale.edu/digest/permitting-reform-bill",
+      "source": "Yale Environment 360",
+      "published": "2026-12-04T16:14:00+00:00",
+      "hotness": 77.4,
+      "score_v1": 25.59,
+      "score_v2": 77.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 4.61,
+        "topic_score": 9.8,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 25.53,
+        "base_max": 70.0,
+        "time_factor": 0.7659,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Yale Environment 360",
+        "raw": 19.55,
+        "display_score": 77.4,
+        "display_mode": "absolute"
+      },
+      "summary": "特朗普总统周四签署了一项旨在全面改革联邦许可程序的广泛法案，使其正式生效。这些改革措施限制了公众参与，削弱了环境保护措施，旨在加快能源和基础设施项目的建设。在 E360 上阅读更多内容 →",
+      "analysis": "",
+      "topic_tags": [
+        "环境政策"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "环境保护"
+      ]
+    },
+    {
+      "title": "Anthropogenic warming intensified the July 2023 North China extreme rainfall event: roles of moisture transport and convective organization",
+      "title_en": "Anthropogenic warming intensified the July 2023 North China extreme rainfall event: roles of moisture transport and convective organization",
+      "title_zh": "人为导致的变暖加剧了2023年7月华北地区的极端降雨事件：水汽输送与对流组织的作用",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec4f5",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-04T00:00:00+00:00",
+      "hotness": 76.5,
+      "score_v1": 13.08,
+      "score_v2": 76.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 8.0,
+        "base": 29.0,
+        "base_max": 70.0,
+        "time_factor": 0.6466,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 18.75,
+        "display_score": 76.5,
+        "display_mode": "absolute"
+      },
+      "summary": "In late July 2023, % and amplified the risk for extreme precipitation at the 400 mm threshold by 9.6%. Anthropogenic warming enhanced water vapor transport to",
+      "analysis": "",
+      "topic_tags": [
+        "极端降水",
+        "人为气候变暖",
+        "水汽输送"
+      ],
+      "category": "水处理",
+      "matched_keywords": []
+    },
+    {
+      "title": "青海省第二轮第二批生态环境保护例行督察集中通报典型案例-政务公开 - 青海省人民政府",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uNnRUNGlNdFBXOE56RTRZaUhjdkFVaUpzZTJvOEw0OUZzeDQ3LWZDTkFYQW9hSTA4N2s2R3ZxUzBJNTJEbl9lMDRsZlc0T2RoY1BKcy1CWENoNTNMcGt0MXFLbW1xVkNhNGJUREpuUmJUQQ?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-04T15:30:00+00:00",
+      "hotness": 76.1,
+      "score_v1": 44.57,
+      "score_v2": 76.1,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 9.69,
+        "topic_score": 15.39,
+        "topic_burst_score": 5.7,
+        "topic_burst_count": 7,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 37.2,
+        "base_max": 70.0,
+        "time_factor": 0.7596,
+        "density_factor": 0.65,
+        "density_note": "地方政务通稿",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "青海省人民政府",
+        "raw": 18.37,
+        "display_score": 76.1,
+        "display_mode": "absolute"
+      },
+      "summary": "青海省第二轮第二批生态环境保护例行督察集中通报典型案例，聚焦突出问题推动生态环境治理。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境保护例行督察"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护",
+        "督察"
+      ]
+    },
+    {
+      "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "title_en": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "title_zh": "“令人振奋的时刻”：干细胞治疗心力衰竭前景可期",
+      "link": "https://www.nature.com/articles/d41586-026-03930-2",
+      "source": "Nature",
+      "published": "2026-12-04T00:00:00+00:00",
+      "hotness": 75.5,
+      "score_v1": 17.08,
+      "score_v2": 75.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 6.65,
+        "topic_score": 6.65,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 27.65,
+        "base_max": 70.0,
+        "time_factor": 0.6466,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Nature",
+        "raw": 17.88,
+        "display_score": 75.5,
+        "display_mode": "absolute"
+      },
+      "summary": "《自然》杂志， 开发用于修复受损心脏的工程化组织之竞赛日益白热化。",
+      "analysis": "",
+      "topic_tags": [
+        "水处理"
+      ],
+      "category": "水处理",
+      "matched_keywords": [
+        "竞赛"
+      ]
+    }
+  ]
+}

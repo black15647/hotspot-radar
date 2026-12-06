@@ -1,0 +1,544 @@
+{
+  "report_date": "2026-12-06",
+  "site_name": "环境学子雷达",
+  "total_items": 20,
+  "snapshot_items": 10,
+  "category_stats": {
+    "污染治理": {
+      "count": 5,
+      "total_heat": 364.5
+    },
+    "生态环境": {
+      "count": 5,
+      "total_heat": 361.4
+    },
+    "科研学术": {
+      "count": 1,
+      "total_heat": 79.0
+    },
+    "环境政策": {
+      "count": 2,
+      "total_heat": 154.3
+    },
+    "水处理": {
+      "count": 2,
+      "total_heat": 150.1
+    },
+    "气候变化": {
+      "count": 5,
+      "total_heat": 346.0
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 25,
+  "failed_sources": 0,
+  "week_total_items": 204,
+  "week_new_keywords": 76,
+  "policy_ratio": 13.2,
+  "items": [
+    {
+      "title": "刘文强：复杂污染治理、重点行业深度脱碳等需求越来越迫切 - 每日经济新闻",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HaHB5OV9RaDNZTnRHVGl3dDB5Z2JsTTNHS3pCUlBnWGJtcHVJUHZkM1ozUl9zdmdHalpjSElZWUV5NnAxNGp3R0xwYlp5eEJLUGJMbkY4dm5pX0dYN05Ya1B3RVNJdw?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-12-06T10:11:00+00:00",
+      "hotness": 82.0,
+      "score_v1": 21.18,
+      "score_v2": 82.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 8.51,
+        "topic_score": 8.51,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 0.0,
+        "base": 25.32,
+        "base_max": 70.0,
+        "time_factor": 0.952,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "每日经济新闻",
+        "raw": 24.11,
+        "display_score": 82.0,
+        "display_mode": "absolute"
+      },
+      "summary": "刘文强在会上强调，复杂污染治理和重点行业深度脱碳的需求日益迫切，需加大力度应对环境挑战。",
+      "analysis": "",
+      "topic_tags": [
+        "复杂污染治理"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "污染治理"
+      ]
+    },
+    {
+      "title": "赣州公布一批生态环境违法典型案例 最高罚款32.5万元 - 凤凰网江西",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZOFRSWFRGUmJobUNXYXhBRl9yaTYzc0dpUEV5TmZSVjAzVzdyMk5VMklpUWt3aHlYa1o1SnJNZFB6ZEhQWUNQTE5B?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-05T13:07:17+00:00",
+      "hotness": 80.7,
+      "score_v1": 22.17,
+      "score_v2": 80.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.31,
+        "topic_score": 8.98,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 30.78,
+        "base_max": 70.0,
+        "time_factor": 0.7382,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "凤凰网江西",
+        "raw": 22.72,
+        "display_score": 80.7,
+        "display_mode": "absolute"
+      },
+      "summary": "赣州通报一批生态环境违法典型案例，最高罚款金额达32.5万元，旨在通过典型案例警示和惩戒违法行为。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境违法"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "Assessing the risk of fire-driven feedbacks in the Congo Basin",
+      "title_en": "Assessing the risk of fire-driven feedbacks in the Congo Basin",
+      "title_zh": "评估刚果盆地火灾驱动的反馈机制所带来的风险",
+      "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2535035123?af=R",
+      "source": "PNAS 环境科学",
+      "published": "2026-12-04T08:00:00+00:00",
+      "hotness": 79.0,
+      "score_v1": 24.06,
+      "score_v2": 79.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 8.53,
+        "topic_score": 12.32,
+        "topic_burst_score": 3.79,
+        "topic_burst_count": 3,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 37.32,
+        "base_max": 70.0,
+        "time_factor": 0.5616,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "PNAS 环境科学",
+        "raw": 20.96,
+        "display_score": 79.0,
+        "display_mode": "absolute"
+      },
+      "summary": "《美国国家科学院院刊》，，，2026年12月。亚马逊地区日益加剧的火灾活动已引起科学界和媒体的广泛关注，因为这威胁到地球上生物多样性最丰富、碳储量最大的部分生态系统的韧性。 卫星数据也显示，火灾活动日益频繁……",
+      "analysis": "",
+      "topic_tags": [
+        "卫星数据"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [
+        "生态系统",
+        "生物多样性"
+      ]
+    },
+    {
+      "title": "Attributing global food security impacts to anthropogenic climate change and trade policy: the 2010 Russian wheat failure",
+      "title_en": "Attributing global food security impacts to anthropogenic climate change and trade policy: the 2010 Russian wheat failure",
+      "title_zh": "将全球粮食安全影响归因于人为气候变化和贸易政策：2010年俄罗斯小麦歉收",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec17c",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-04T00:00:00+00:00",
+      "hotness": 78.1,
+      "score_v1": 21.76,
+      "score_v2": 78.1,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 3.46,
+        "topic_score": 8.12,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 38.12,
+        "base_max": 70.0,
+        "time_factor": 0.5291,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 20.17,
+        "display_score": 78.1,
+        "display_mode": "absolute"
+      },
+      "summary": "气候变化加剧了极端天气事件的发生频率和严重程度，从而引发谷物供应冲击，并对全球粮食安全产生连锁影响。然而，那些将农业损失归因于人为气候变化的研究，却忽略了生产冲击如何通过贸易网络传播，以及如何与政策应对措施相互作用。 本文提出了一种新的影响归因框架，旨在评估在实际和反事实政策情景下，人为气候变化对当地歉收的影响，以及生产冲击如何通过贸易网络传导至全球小麦价格和各国小麦消费。 该框架将统计作物模型和气候影响归因方法与基于代理的农业贸易模型相结合，并应用于2010年俄罗斯的小麦减产事件——该事件随后导致俄罗斯实施了小麦出口禁令。我们表明，气候变化使2010年俄罗斯小麦产量减少了0.87百万吨 (Mt) [90%置信区间：0.33, 1.39]，并将此类减产的发生概率提高了1.87倍 [1.26, 2.76]，主要由春小麦（10.31 [6.34, 17.19]），而非冬小麦（0.82 [0.70, 0.95]）。 在实际政策情景下，在人为气候变化的情况下，2011年因俄罗斯2010年产量损失而导致全球价格飙升的可能性高出1.91倍[0.95, 4.16]，且消费损失主要集中在俄罗斯。 在排除气候变化和俄罗斯出口禁令的反事实政策情景下，全球价格中位数下降12.2%（36.54美元/吨 [36.40, 36.68]），除俄罗斯以外的所有地区均出现消费增长。 我们的研究结果凸显了在评估人为气候变化对全球粮食安全的影响时，将政策应对措施纳入考量的重要性。",
+      "analysis": "",
+      "topic_tags": [
+        "贸易政策"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "青海省第二轮第二批生态环境保护例行督察集中通报典型案例 - Sohu",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qTUp1NmpLV09Yc1Z6UEQ4OHFEREFFTHFzV3ZKeTUzVlRtQ2E1Rk9vNk1UdTRldllGVFVIMUJtbWZfSTdHLWlNbXVaQ0lwa2I2X25xMWlB?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-06T01:48:00+00:00",
+      "hotness": 78.0,
+      "score_v1": 34.65,
+      "score_v2": 78.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 9.67,
+        "topic_score": 14.33,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 36.14,
+        "base_max": 70.0,
+        "time_factor": 0.8555,
+        "density_factor": 0.65,
+        "density_note": "地方政务通稿",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "Sohu",
+        "raw": 20.09,
+        "display_score": 78.0,
+        "display_mode": "absolute"
+      },
+      "summary": "青海省第二轮第二批生态环境保护例行督察集中通报典型案例，聚焦主城区小区化粪池淤堵溢出及商户倾倒餐厨泔水等问题。",
+      "analysis": "",
+      "topic_tags": [
+        "倾倒餐厨泔水",
+        "雨水箅子"
+      ],
+      "category": "水处理",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护",
+        "督察"
+      ]
+    },
+    {
+      "title": "《澳门环境保护规划（2026—2030）》公布--大湾区频道 - 人民网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84dE15bk8wZ3BHUVpQNTVzakttaEh4bE54OENmN2l5d091ZThMZDhzcTk0X240Tmg5eFNMXzd0aGRnYzZ0RE91a19PMGVZLWpPMldiZ0lmZWZQUXkzYmRiWWV2ZkR0WXVW?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-06T07:49:00+00:00",
+      "hotness": 76.2,
+      "score_v1": 22.37,
+      "score_v2": 76.2,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.6,
+        "topic_score": 6.96,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 5.0,
+        "base": 20.01,
+        "base_max": 70.0,
+        "time_factor": 0.923,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "人民网",
+        "raw": 18.47,
+        "display_score": 76.2,
+        "display_mode": "absolute"
+      },
+      "summary": "澳门发布2026至2030年环境保护规划，旨在明确未来五年大湾区环境治理的目标、重点和政策方向。",
+      "analysis": "",
+      "topic_tags": [
+        "澳门环境保护规划",
+        "大湾区环境治理"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "环境保护"
+      ]
+    },
+    {
+      "title": "央视曝光违规流转的工业废渣：掺入砂石料用于道路工程 - ThePaper.cn",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Jd3lUblJwWW5HU3hWTUJzempYa1BmRHJFT1dFQkYzaG9EWXFlM0JTTTRiN0poQmdKRWs3Ujk1Yks4RklBMi12c1ZLZDFlQm5ZT0dmQ1h1cFQ2TENtNEZjUA?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-12-06T13:31:30+00:00",
+      "hotness": 74.0,
+      "score_v1": 18.46,
+      "score_v2": 74.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 0.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 0.0,
+        "base": 16.81,
+        "base_max": 70.0,
+        "time_factor": 0.9954,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "ThePaper.cn",
+        "raw": 16.73,
+        "display_score": 74.0,
+        "display_mode": "absolute"
+      },
+      "summary": "央视报道曝光违规流转的工业废渣被掺入砂石料用于道路工程的行为，强调固体废物全链条监管的重要性。",
+      "analysis": "",
+      "topic_tags": [
+        "固体废物污染防治",
+        "生态环境部"
+      ],
+      "category": "污染治理",
+      "matched_keywords": []
+    },
+    {
+      "title": "City-level CO<sub>2</sub> emission inventories in China over 1997–2023",
+      "title_en": "City-level CO<sub>2</sub> emission inventories in China over 1997–2023",
+      "title_zh": "1997–2023年中国各城市一氧化碳<sub>二氧化碳</sub>排放清单",
+      "link": "https://www.nature.com/articles/s41893-026-02000-9",
+      "source": "Nature Sustainability",
+      "published": "2026-12-02T00:00:00+00:00",
+      "hotness": 72.9,
+      "score_v1": 19.1,
+      "score_v2": 72.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 8.27,
+        "topic_score": 8.27,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 38.27,
+        "base_max": 70.0,
+        "time_factor": 0.4159,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Nature Sustainability",
+        "raw": 15.92,
+        "display_score": 72.9,
+        "display_mode": "absolute"
+      },
+      "summary": "《自然·可持续性》（Nature Sustainability），。中国城市层面的二氧化碳排放情况仍缺乏充分记录，特别是在能源数据有限的地区。 一项最新研究采用IPCC基于活动的混合方法与机器学习方法，提供了1997年至2023年间325个城市的详细排放清单。",
+      "analysis": "",
+      "topic_tags": [
+        "城市碳排放",
+        "IPCC方法",
+        "机器学习"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "碳排放",
+        "可持续发展"
+      ]
+    },
+    {
+      "title": "成都将于12月7日零时解除重污染天气预警，恢复限行 - 川观新闻",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05TW5KTDJjYzNBUmJGcy1lSEptTlIxcEFQbVJLWVYwY2Mxd1Q3eXNlRi1MbW03VGlnLTJ3SE9Gd1hSMXJhRGxVZTJzQ2pGZw?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-12-06T11:11:00+00:00",
+      "hotness": 72.3,
+      "score_v1": 17.54,
+      "score_v2": 72.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 5.0,
+        "base": 16.05,
+        "base_max": 70.0,
+        "time_factor": 0.9646,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "川观新闻",
+        "raw": 15.48,
+        "display_score": 72.3,
+        "display_mode": "absolute"
+      },
+      "summary": "成都12月7日零时解除重污染天气预警，恢复限行政策，标志污染天气结束。",
+      "analysis": "",
+      "topic_tags": [
+        "重污染天气预警"
+      ],
+      "category": "污染治理",
+      "matched_keywords": []
+    },
+    {
+      "title": "Anthropogenic warming intensified the July 2023 North China extreme rainfall event: roles of moisture transport and convective organization",
+      "title_en": "Anthropogenic warming intensified the July 2023 North China extreme rainfall event: roles of moisture transport and convective organization",
+      "title_zh": "人为导致的变暖加剧了2023年7月华北地区的极端降雨事件：水汽输送与对流组织的作用",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec4f5",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-04T00:00:00+00:00",
+      "hotness": 72.1,
+      "score_v1": 11.76,
+      "score_v2": 72.1,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 8.0,
+        "base": 29.0,
+        "base_max": 70.0,
+        "time_factor": 0.5291,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 15.34,
+        "display_score": 72.1,
+        "display_mode": "absolute"
+      },
+      "summary": "In late July 2023, % and amplified the risk for extreme precipitation at the 400 mm threshold by 9.6%. Anthropogenic warming enhanced water vapor transport to",
+      "analysis": "",
+      "topic_tags": [
+        "水汽输送",
+        "人为变暖"
+      ],
+      "category": "水处理",
+      "matched_keywords": []
+    }
+  ]
+}

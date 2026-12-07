@@ -1,0 +1,541 @@
+{
+  "report_date": "2026-12-07",
+  "site_name": "环境学子雷达",
+  "total_items": 29,
+  "snapshot_items": 10,
+  "category_stats": {
+    "气候变化": {
+      "count": 8,
+      "total_heat": 614.0
+    },
+    "水处理": {
+      "count": 1,
+      "total_heat": 84.2
+    },
+    "环境政策": {
+      "count": 4,
+      "total_heat": 311.4
+    },
+    "其他": {
+      "count": 5,
+      "total_heat": 333.9
+    },
+    "生态环境": {
+      "count": 7,
+      "total_heat": 511.6
+    },
+    "科研学术": {
+      "count": 1,
+      "total_heat": 74.6
+    },
+    "污染治理": {
+      "count": 3,
+      "total_heat": 206.9
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 26,
+  "failed_sources": 0,
+  "week_total_items": 209,
+  "week_new_keywords": 72,
+  "policy_ratio": 12.9,
+  "items": [
+    {
+      "title": "Climate Change Has Loaded the Dice for a Record El Niño",
+      "title_en": "Climate Change Has Loaded the Dice for a Record El Niño",
+      "title_zh": "气候变化为创纪录的“厄尔尼诺”现象创造了条件",
+      "link": "https://e360.yale.edu/digest/record-2026-el-nino",
+      "source": "Yale Environment 360",
+      "published": "2026-12-07T13:32:00+00:00",
+      "hotness": 90.0,
+      "score_v1": 30.51,
+      "score_v2": 90.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 3.46,
+        "topic_score": 8.64,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 8.76,
+        "info_score": 7.0,
+        "base": 37.13,
+        "base_max": 70.0,
+        "time_factor": 0.9669,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "Yale Environment 360",
+        "raw": 35.9,
+        "display_score": 90.0,
+        "display_mode": "absolute"
+      },
+      "summary": "据联合国气象机构称，目前正在发生的这场强劲的“厄尔尼诺”现象是有记录以来最强的一次。科学家发现，全球变暖使这一气候现象的强度显著增强。在E360上阅读更多内容 →",
+      "analysis": "",
+      "topic_tags": [
+        "气候现象"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "Otters make 'remarkable' return to rivers after 50 years",
+      "title_en": "Otters make 'remarkable' return to rivers after 50 years",
+      "title_zh": "50年后，水獭“令人惊叹”地重返河流",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学与环境",
+      "published": "2026-12-07T06:30:24+00:00",
+      "hotness": 84.2,
+      "score_v1": 16.22,
+      "score_v2": 84.2,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 5.75,
+        "base": 30.24,
+        "base_max": 70.0,
+        "time_factor": 0.8829,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "BBC 科学与环境",
+        "raw": 26.7,
+        "display_score": 84.2,
+        "display_mode": "absolute"
+      },
+      "summary": "一家环保组织表示，生态恢复得益于法律保护、污染减少以及更广泛的保护措施。",
+      "analysis": "",
+      "topic_tags": [
+        "水獭",
+        "生物多样性"
+      ],
+      "category": "水处理",
+      "matched_keywords": []
+    },
+    {
+      "title": "2018年以来云南共启动生态环境损害赔偿案件1520件 - 中国新闻网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xOGhSbmlyR3FiZlhWenlNRW1Ra2NVT1hlTHI3UldPT3lXLWJWMHJWbHpQSkhjaDBweHRBVVBMdlc1dDBGdGNtQTZha1BDM2lubWxOUDJVZ3VsaWlPNGRRQVNFZVZIQVNp?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-07T08:10:43+00:00",
+      "hotness": 83.4,
+      "score_v1": 21.81,
+      "score_v2": 83.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.3,
+        "topic_score": 6.67,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 28.47,
+        "base_max": 70.0,
+        "time_factor": 0.9018,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "中国新闻网",
+        "raw": 25.68,
+        "display_score": 83.4,
+        "display_mode": "absolute"
+      },
+      "summary": "云南省自2018年以来累计启动生态环境损害赔偿案件1520件，旨在通过法律手段修复生态环境损害并维护生态安全。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境损害赔偿"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "广东省政府发布生态环保表彰，40个集体、80名个人获评 - 21财经",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1ctMTRDd0VidVpPbGJ6TnNlR0FWaFV3TV83TFpsTjh6UlNwWTdPRzdUTzFMYTdRZTlSRkdBRllMUmpkX2IxamlHa2YzR1RSVmx5UDh0b0IwVmd0YXFhY2JUanFMVl9rd1h5WERWMFJiYTA4WFQxd3Q5akVFT1IwQ2hsY1lxbWoyMzJjOHlDTQ?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-07T11:53:00+00:00",
+      "hotness": 81.4,
+      "score_v1": 17.01,
+      "score_v2": 81.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 24.81,
+        "base_max": 70.0,
+        "time_factor": 0.9461,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "21财经",
+        "raw": 23.47,
+        "display_score": 81.4,
+        "display_mode": "absolute"
+      },
+      "summary": "广东省政府发布生态环保表彰，共评选出40个集体和80名个人，表彰其在生态文明建设和环境保护工作中做出的突出贡献。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环保表彰"
+      ],
+      "category": "环境政策",
+      "matched_keywords": []
+    },
+    {
+      "title": "气候变化风险与全球通胀预测绩效——基于混合新凯恩斯菲利普斯曲线（HNKPC）与监督机器学习的经验证据（1970–2022） - 生物通",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wSDJJcHlJUkdwMDlQZnBsWGk1MXFobDcyczRmUjVxRkJKcWctZXAwT3FNZTd2Ql9oN2ZWQ1pZR2E5ZEk5YWVhQmZISjdzTHpFNW5nVnBCZ0pZRXNuTmxCRVVBZmFxejA3N2M4QXB3?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-12-07T15:10:41+00:00",
+      "hotness": 79.5,
+      "score_v1": 30.25,
+      "score_v2": 79.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 3.46,
+        "topic_score": 8.64,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 0.0,
+        "info_score": 5.0,
+        "base": 21.69,
+        "base_max": 70.0,
+        "time_factor": 0.9885,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "生物通",
+        "raw": 21.44,
+        "display_score": 79.5,
+        "display_mode": "absolute"
+      },
+      "summary": "气候变化风险与全球通胀预测绩效——基于混合新凯恩斯菲利普斯曲线（HNKPC）与监督机器学习的经验证据…",
+      "analysis": "",
+      "topic_tags": [
+        "气候变化风险",
+        "监督机器学习"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "Otters returning to Welsh rivers after 50 years",
+      "title_en": "Otters returning to Welsh rivers after 50 years",
+      "title_zh": "50年后，水獭重返威尔士河流",
+      "link": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学与环境",
+      "published": "2026-12-07T10:51:08+00:00",
+      "hotness": 78.0,
+      "score_v1": 17.56,
+      "score_v2": 78.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 5.75,
+        "base": 21.48,
+        "base_max": 70.0,
+        "time_factor": 0.9334,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "BBC 科学与环境",
+        "raw": 20.05,
+        "display_score": 78.0,
+        "display_mode": "absolute"
+      },
+      "summary": "一家环保组织表示，生态恢复得益于法律保护、污染减少以及更广泛的保护措施。",
+      "analysis": "",
+      "topic_tags": [
+        "环境资讯"
+      ],
+      "category": "水处理",
+      "matched_keywords": []
+    },
+    {
+      "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+      "title_en": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+      "title_zh": "这些科学家不希望看到一个没有鲑鱼的美国。“河畔酒店”或许是解决之道",
+      "link": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
+      "source": "The Guardian Environment",
+      "published": "2026-12-06T15:00:57+00:00",
+      "hotness": 77.9,
+      "score_v1": 17.03,
+      "score_v2": 77.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 7.42,
+        "topic_score": 7.42,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 27.15,
+        "base_max": 70.0,
+        "time_factor": 0.7359,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "The Guardian Environment",
+        "raw": 19.98,
+        "display_score": 77.9,
+        "display_mode": "absolute"
+      },
+      "summary": "在人类彻底改变了萨克拉门托河的水流状况后，新一代生态学家正致力于管理鲑鱼的回归。鲑鱼曾在这条加利福尼亚河流中自由自在地游弋——随后数量急剧减少。一个创新的生态修复项目能否让它们重返故里？“它们正在逆流而上，挑战不可能。” 继续阅读……",
+      "analysis": "",
+      "topic_tags": [
+        "水生生态系统"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态修复"
+      ]
+    },
+    {
+      "title": "《澳门环境保护规划（2026—2030）》公布--大湾区频道 - 人民网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84dE15bk8wZ3BHUVpQNTVzakttaEh4bE54OENmN2l5d091ZThMZDhzcTk0X240Tmg5eFNMXzd0aGRnYzZ0RE91a19PMGVZLWpPMldiZ0lmZWZQUXkzYmRiWWV2ZkR0WXVW?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-06T07:49:00+00:00",
+      "hotness": 77.5,
+      "score_v1": 17.21,
+      "score_v2": 77.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.58,
+        "topic_score": 6.95,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 28.75,
+        "base_max": 70.0,
+        "time_factor": 0.6822,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "人民网",
+        "raw": 19.62,
+        "display_score": 77.5,
+        "display_mode": "absolute"
+      },
+      "summary": "人民网大湾区频道发布《澳门环境保护规划（2026—2030）》，旨在未来五年指导澳门环境保护工作的发展方向与重点任务。",
+      "analysis": "",
+      "topic_tags": [
+        "澳门环境保护规划"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "环境保护"
+      ]
+    },
+    {
+      "title": "吉利控股出席第31届联合国气候变化大会 面向全球发起EVSA倡议 共筑可持续汽车价值链 - 半月谈",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQkhIM0hOVFFabVpqVUl4eUpRbGo0MWN4Z2UwS1ZxbHNQOGtzd015RUVmQTJ1UWotVVNleVdiLV9GOE04NzZ1dHhENXBEVXBnT19YZ21LSUZhX0xKS2lzMzY0YWYzWkkzVWRBMFBsQU55MXVDOWpWWW1jcGdnMU45cDVZUGhFaWJmWVMtLXg5VTc?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-12-07T08:11:45+00:00",
+      "hotness": 77.4,
+      "score_v1": 27.81,
+      "score_v2": 77.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 3.46,
+        "topic_score": 8.64,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 0.0,
+        "info_score": 5.0,
+        "base": 21.69,
+        "base_max": 70.0,
+        "time_factor": 0.902,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "半月谈",
+        "raw": 19.57,
+        "display_score": 77.4,
+        "display_mode": "absolute"
+      },
+      "summary": "吉利控股集团出席第31届联合国气候变化大会，面向全球发起EVSA倡议，旨在通过合作共筑可持续汽车价值链，推动行业绿色转型。",
+      "analysis": "",
+      "topic_tags": [
+        "第31届联合国气候变化大会",
+        "可持续汽车价值链"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "枣庄：生态环境部门从 “监督员” 变 “护航员” - 鲁网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1Rk1GUFlnMUMzTTNLbHhZR2IyQ21BS0Z5VkhvQ0c4WWVUZ25mc0lyR2tzTTZtc0luLVJ0MWZlZ3lxS0VQRl90eENneE9XQnFCOVBId1FqbE5zbW9jUG93ZkJIWi02NXZGYXBoMmJxRl9HQQ?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-07T14:05:43+00:00",
+      "hotness": 75.9,
+      "score_v1": 23.82,
+      "score_v2": 75.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.3,
+        "topic_score": 6.67,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 18.71,
+        "base_max": 70.0,
+        "time_factor": 0.9742,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "鲁网",
+        "raw": 18.23,
+        "display_score": 75.9,
+        "display_mode": "absolute"
+      },
+      "summary": "枣庄生态环境部门转变工作作风，从单纯监督转变为护航服务，助力企业环保合规与绿色发展。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境部门"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    }
+  ]
+}

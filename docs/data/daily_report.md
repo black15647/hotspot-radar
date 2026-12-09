@@ -1,135 +1,135 @@
 # 环境学子雷达 - 每日热点报告
 
-**日期**：2026-12-08
-**总条目数**：30
+**日期**：2026-12-09
+**总条目数**：26
 
-**近7天见解**：近7天环境热点呈现“气候变化、生态环境、环境政策”三大类集中，合计141条，占据近70%的热度，显示出公众对宏观议题的高度关注。污染治理与水处理等具体治理领域虽数量相对分散，但呈现出务实推进的态势。整体来看，热点趋势呈现宏观关注与微观治理并行，生态治理热度明显上升。
+**近7天见解**：近7天环境热点呈现“气候变化、生态环境、污染治理”三大类集中，总计134条，占据近七成热度，显示公众关注度向核心治理领域回归。水处理与科研学术热度相对平稳，环境政策虽条目不多，但关联度正在上升，整体格局呈现出治理导向明显、关注面相对聚焦的特征。
 
 ---
 
 ## 今日热点 TOP 10
 
-### 1. [江西生态环境监测技术专项大练兵启动 20支队伍参赛 - 凤凰网江西](https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tQjRUU29IaFJfR0ZPVnpuMm0xQkd5eHdjMHNBOENVZzFWQTNtTlp3U1RuUFhXWnVDX3dlbWpIYWNSTTVjdmJaQ3V3?oc=5)
+### 1. [聚焦土壤、地下水和农业农村生态环境，四川7部门编制“十五五”专项规划 - 川观新闻](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT29EaE16WU5mQnF1SVZaOFQ0OG9sRWdSMUUxUUpodThZRUY5Y1pQdG5kWVBJYVlvY3UyRXlBOUhvb19UQkkzZ1FjNHlnUQ?oc=5)
 
-- **来源**：Google News 生态环境
-- **热度**：85.8
-- **发布时间**：2026-12-07T23:52:24+00:00
-- **关键词**：生态环境, 环境监测
+- **来源**：Google News 环境保护
+- **热度**：90.6
+- **发布时间**：2026-12-09T11:25:00+00:00
+- **关键词**：地下水, 生态环境
 
-> 江西启动生态环境监测技术专项大练兵，20支队伍参赛，旨在提升监测技术水平，保障生态环境安全。
+> 四川七部门联合编制“十五五”专项规划，聚焦土壤、地下水及农业农村生态环境保护，旨在划定未来五年治理方向。
 
-**分析**：该条目涉及【江西生态环境监测技术专项大练兵】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 2. [人民网：国际生态环境科学联合会启动暨生态、环境与可持续星球大会在厦门大学举行 - 厦门大学新闻网](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRdnBPZEVyWnlLWDRNTWVpYURuYU53UVhFdFg0ZExaMXBLR29CWDRzaEpNYWI2VE1pQUhXdy01Qk1DUG5GLTd4WjZzN1pTMFRTNHFWc3llRQ?oc=5)
-
-- **来源**：Google News 生态环境
-- **热度**：83.5
-- **发布时间**：2026-12-08T01:20:20+00:00
-- **关键词**：生态环境, 环境科学
-
-> 国际生态环境科学联合会在厦门大学启动，举办生态、环境与可持续星球大会，汇聚全球共识。
-
-**分析**：该条目涉及【国际生态环境科学联合会】话题，因来源较权威且发布时间较新，热度上升。
+**分析**：该条目涉及【土壤】话题，因来源较权威且发布时间较新，热度上升。
 
 ---
 
-### 3. [Climate Change Has Loaded the Dice for a Record El Niño](https://e360.yale.edu/digest/record-2026-el-nino)
+### 2. [图解-《常州市“十五五”生态环境保护规划》 - 常州市人民政府](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWRDVWbE1aU3BYQlNrb29SdTdOcXY4VE1EOTZaazJfV0hDOEVaY0hnbXdnQW1VMlY3Q1BWUGhWM1BSNklTemUxajhZSGVJYk9PNlZ0VGtybWw3OGwtc0hyTkVR?oc=5)
+
+- **来源**：Google News 环境保护
+- **热度**：89.0
+- **发布时间**：2026-12-09T07:27:35+00:00
+- **关键词**：生态环境, 环境保护
+
+> 图解常州市“十五五”生态环境保护规划，聚焦污染防治、生态修复及绿色发展路径，助力城市环境质量提升。
+
+**分析**：该条目涉及【生态环境保护规划】话题，因来源较权威且发布时间较新，热度上升。
+
+---
+
+### 3. [Less Ice, More Fire: Report Details Stark Changes in Warming Arctic](https://e360.yale.edu/digest/2026-arctic-report-card)
 
 - **来源**：Yale Environment 360
-- **热度**：81.7
-- **发布时间**：2026-12-07T13:32:00+00:00
+- **热度**：87.9
+- **发布时间**：2026-12-09T13:08:00+00:00
+
+> 今年8月，当特朗普政府突然切断了一份关于北极现状的、颇具影响力的年度报告的资金时，代表全球数千名地球科学家的组织——美国地球物理联合会——挺身而出，完成了这项工作。 该组织本周发布的最终报告，生动地展现了这一正在迅速变暖的地区所发生的剧烈变化。在E360上阅读更多内容 →
+
+**分析**：该条目涉及【funding cut】话题，因来源权威性高且发布时间较新，热度上升。
+
+---
+
+### 4. [气候变化驱动的分布位移改变生物多样性与生态系统稳定性关系 - 生物通](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FbjdNZHRVNUFGdHB2N3k2aC00RllnaVVKa0tSU0t6UEpiRkFDZDg3YTh1Wko4NkV2VmJkcEJxc2pkQ1hEakdCOE9XSkx2SURSYnh2bGpmOWh0WXQ0a3pGRG1kcUcxYW44R25Gc3RR?oc=5)
+
+- **来源**：Google News 气候变化
+- **热度**：85.5
+- **发布时间**：2026-12-08T21:14:10+00:00
+- **关键词**：气候变化, 生态系统, 生物多样性
+
+**分析**：该条目涉及【生物多样性】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+---
+
+### 5. [严查监测造假：生态环境部部长赴川晋陕，走访多家检测机构 - 京报网](https://news.google.com/rss/articles/CBMickFVX3lxTE5Eb2x0WDdXaEZZS00wSElGaWFDS3dqWmZZZzNjOTdPQW0ySFhibjRwRGFCSkdRNk5Ddmc5RDBIZmR2OVlzT0JxSXZBcGsyVHNWQ21qS2FDd2RaN0ZLMm5SVlNYRHN3SEQ0OFNKQzBySjR2QQ?oc=5)
+
+- **来源**：Google News 生态环境
+- **热度**：83.7
+- **发布时间**：2026-12-09T05:54:00+00:00
+- **关键词**：生态环境
+
+> 生态环境部部长赴川、晋、陕三省走访检测机构，严查监测数据造假，打击弄虚作假行为，堵塞环境治理隐患。
+
+**分析**：该条目涉及【生态环境部】话题，因来源较权威且发布时间较新，热度上升。
+
+---
+
+### 6. [墨尔本大学：气候变化使强厄尔尼诺发生可能性提高了约6倍 - 碳道app](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1OGNVTW9weUt0SzJka0J0U2V1aXFtTjdnUm95dkhkMEdFUFFndFlIZE1maW1yWDFvV0Q1bWZEU2FGcHk3b0lqSUhFT2lMcWNyeDcwQllkbjBfOGdtWHc?oc=5)
+
+- **来源**：Google News 气候变化
+- **热度**：82.6
+- **发布时间**：2026-12-08T00:12:00+00:00
 - **关键词**：气候变化
 
-> 据联合国气象机构称，目前正在发生的这场强劲的“厄尔尼诺”现象是有记录以来最强的一次。科学家发现，全球变暖使这一气候现象的强度显著增强。在E360上阅读更多内容 →
+> 墨尔本大学研究显示，气候变化使强厄尔尼诺事件发生概率提高约6倍，预警全球气候极端天气频发风险。
 
-**分析**：该条目涉及【气候现象】话题，因来源权威性高且发布时间较新，热度上升。
-
----
-
-### 4. [Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River](https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana)
-
-- **来源**：The Guardian Environment
-- **热度**：80.6
-- **发布时间**：2026-12-07T12:00:24+00:00
-- **关键词**：饮用水
-
-> 调查发现，大量用于制造塑料的化学物质被排放到了约100万路易斯安那州居民饮用水源的上游。据《Floodlight》新闻编辑部调查发现，新奥尔良市郊的一家陶氏化学工厂于2024年非法向空气和密西西比河排放了超过40吨名为1,4-二氧六环）的毒性化学物质，违反了《清洁空气法》。陶氏化学两年前就已向当局报告了此次泄漏事件，但监管机构未采取任何措施评估其影响，该事件也一直未被公众知晓，直至今日。 继续阅读...
-
-**分析**：该条目涉及【排放】话题，因来源权威性高，热度上升。
+**分析**：该条目涉及【厄尔尼诺】话题，因来源较权威且多家媒体同题报道，热度上升。
 
 ---
 
-### 5. [Cracked — researchers solve the paradox of egg shells](https://www.nature.com/articles/d41586-026-03990-4)
+### 7. [市政府召开常务会议 研究污染防治工作进展等事项 市长殷勇主持会议 - 北京市人民政府门户网站](https://news.google.com/rss/articles/CBMiekFVX3lxTFA0VlhGUWw0aTZvU0R0bU82MUQ2T2Q5V25ac05aMjMtWVFNT3BTck9ONm53M2JSXzVpQ2FCVDJXOUxKbF9TRXhiVTFVeENHSU82XzRwQ2lYQ3RSTmc3VnJNNkotem83ZGFmdW9UWldFRWJpNGZqZmtoREl3?oc=5)
 
-- **来源**：Nature
-- **热度**：78.4
-- **发布时间**：2026-12-07T00:00:00+00:00
+- **来源**：Google News 环境污染
+- **热度**：80.3
+- **发布时间**：2026-12-09T00:17:00+00:00
+- **关键词**：污染防治
 
-> 《自然》杂志， 坚固却易碎的鸟蛋揭示了其奥秘。
+> 北京市政府常务会议研究部署污染防治工作进展，市长殷勇主持会议，分析当前环保形势并明确后续任务。
 
-**分析**：该条目涉及【科研学术】话题，因来源权威性高，热度上升。
+**分析**：该条目涉及【污染防治】话题，因来源较权威且多家媒体同题报道，热度上升。
 
 ---
 
-### 6. [Antecedent drought exposure weakens vegetation decline without promoting recovery](https://iopscience.iop.org/article/10.1088/1748-9326/aec280)
+### 8. [Are observed high temperature extremes changing faster than in models?](https://iopscience.iop.org/article/10.1088/1748-9326/aec57a)
 
 - **来源**：Environmental Research Letters
-- **热度**：78.4
-- **发布时间**：2026-12-07T00:00:00+00:00
+- **热度**：80.3
+- **发布时间**：2026-12-09T00:00:00+00:00
 
-> 反复发生的干旱会改变植被对后续水分胁迫的响应，但冠层衰退程度的减轻是否伴随着恢复能力的提升，这一问题尚未得到解决。 我们采用基于事件的分析框架，对1982–2020年的全球叶面积指数（LAI）和气象干旱记录进行了分析，该框架分别量化了冠层叶面积的可检测下降、标准化叶面积损失以及恢复至干旱前状态的情况。 我们评估了跨越12至60个月的五个历史时间窗口内前期干旱的频率和累积严重程度，并结合了距上次干旱以来的间隔时间。 在对当前干旱特征和环境条件进行调整后，结果显示，在所有五个时间窗口内，前期干旱频率和严重程度越高，叶面积指数出现明显负向响应的概率越低，叶面积损失也越小。相比之下，与恢复相关的关联性较弱，且在不同暴露窗口中表现不一致。 就60个月的频率指标而言，经调整后的预测结果显示，前期事件数量从零到六次，响应概率降低3.7个百分点，叶面积损失减少0.15个标准差，而24个月内的模型预测恢复概率仅下降0.8个百分点。 不同植被群落和森林类型之间的关联存在差异：无论恢复速度快慢，伴随的叶面积损失均较小。 基线调整和恢复敏感性分析在很大程度上支持了这种衰退与恢复之间的区分。这些温和的观测关联并不能证明存在适应机制或特定的生态记忆机制。它们表明，仅凭轻微的冠层衰退尚不足以证明干旱韧性有所提高，并支持在评估植被对反复干旱的响应时，将影响与恢复分开评估。
+> 极端高温是一种日益加剧的重大气候风险。观测数据显示，“热浪热点”正在出现——在这些地区，极端高温的上升速度快于中等温度，导致日气温分布的右尾部分不断扩大。 近期研究指出，最先进的气候模型可能低估了热浪热点区域的规模和发生频率。我们利用再分析数据、多模型集合以及单模型初始条件大集合（SMILE），分析了日最高气温上尾部扩展的趋势（尾宽趋势）。 我们发现，再分析数据中的尾部宽度趋势幅度处于多模型分布范围内。SMILE分析揭示了显著的内部变异性，并表明在观测中看似极端的区域评估模型可能会导致结果产生偏差，并放大模型与观测之间的表面差异。 再分析数据之间的比较显示，在具有统计显著性的尾部宽度趋势分布位置上几乎没有一致性，这表明该指标的观测不确定性过大，无法用作模型的基准。综上所述，在考虑了内部变异性之后，我们未发现证据表明观测到的高温极端事件变化速度快于气候模型预测。
 
-**分析**：该条目涉及【干旱】话题，因来源权威性高，热度上升。
+**分析**：该条目涉及【热浪热点】话题，因来源权威性高，热度上升。
 
 ---
 
-### 7. [Why are data centres such a big deal in Scotland?](https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss)
+### 9. [Baby, it’s warm outside: El Niño brings weird weather to the US east coast](https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast)
+
+- **来源**：The Guardian Environment
+- **热度**：79.6
+- **发布时间**：2026-12-08T11:00:46+00:00
+
+> 专家表示，气候危机正助长一种出人意料的强劲天气模式——今年几乎不可能迎来“白色圣诞节”。近日，纽约市民以及美国东海岸的其他居民正享受着阳光明媚的温暖天气，穿着T恤和衬衫外出，坐在咖啡馆的露天座位上大口吃着冰淇淋……这可是在12月。与“厄尔尼诺”现象相关的天气模式正导致纽约及更广泛的美国东海岸地区出现反常的暖冬天气。继续阅读……
+
+**分析**：该条目涉及【环境资讯】话题，因来源权威性高且多家媒体同题报道，热度上升。
+
+---
+
+### 10. [Scotland's climate risk outpacing preparedness, advisors warn](https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss)
 
 - **来源**：BBC 科学与环境
-- **热度**：75.6
-- **发布时间**：2026-12-07T15:56:02+00:00
+- **热度**：79.1
+- **发布时间**：2026-12-09T06:04:41+00:00
+- **关键词**：气候变化
 
-> 苏格兰计划建设至少23座大型数据中心，这引起了活动人士的严重担忧。
+> 气候变化委员会表示，虽然正在取得进展，但速度还不够快，无法应对日益加剧的威胁。
 
-**分析**：该条目涉及【数据中心】话题，因来源权威性高且发布时间较新，热度上升。
-
----
-
-### 8. [Otters returning to Welsh rivers after 50 years](https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss)
-
-- **来源**：BBC 科学与环境
-- **热度**：75.3
-- **发布时间**：2026-12-07T10:51:08+00:00
-
-> 一家环保组织表示，生态恢复得益于法律保护、污染减少以及更广泛的保护措施。
-
-**分析**：该条目涉及【环境资讯】话题，因来源权威性高，热度上升。
-
----
-
-### 9. [Photochemical deconstruction of alkenes into alkylating reagents](https://www.nature.com/articles/s41586-026-11502-7)
-
-- **来源**：Nature
-- **热度**：75.0
-- **发布时间**：2026-12-07T00:00:00+00:00
-
-> 《自然》杂志， 烯烃的光化学解构生成烷基化试剂
-
-**分析**：该条目涉及【环境资讯】话题，因来源权威性高，热度上升。
-
----
-
-### 10. [Soil radioactivity and bedrock lithology enable spatial screening of groundwater radon hazard: a national-scale machine-learning assessment](https://www.sciencedirect.com/science/article/pii/S0043135426021196?dgcid=rss_sd_all)
-
-- **来源**：Water Research
-- **热度**：74.5
-- **发布时间**：2026-12-06T01:54:58.367068+00:00
-- **关键词**：地下水
-
-> 基于土壤放射性和岩石岩性，利用全国规模机器学习评估地下水氡危害，实现空间筛选。
-
-**分析**：该条目涉及【土壤放射性】话题，因来源权威性高，热度上升。
+**分析**：该条目涉及【climate risk】话题，因来源权威性高且发布时间较新，热度上升。
 
 ---

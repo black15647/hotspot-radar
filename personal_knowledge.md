@@ -14430,3 +14430,125 @@
 
 ---
 
+## 2026-12-10
+
+**今日高频关键词**：`#生态环境` `#环境保护` `#气候变化` `#饮用水` `#温室气体`
+
+**今日 Top10 热点**
+
+### 1. 聚焦土壤、地下水和农业农村生态环境，四川7部门编制“十五五”专项规划 - 川观新闻
+- **来源**：Google News 环境保护
+- **热度**：89.1
+- **链接**：https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT29EaE16WU5mQnF1SVZaOFQ0OG9sRWdSMUUxUUpodThZRUY5Y1pQdG5kWVBJYVlvY3UyRXlBOUhvb19UQkkzZ1FjNHlnUQ?oc=5
+- **摘要**：四川七部门联合编制“十五五”土壤、地下水及农业农村生态环境专项规划，旨在系统治理土壤污染、保护地下水安全，推动农业农村生态文明建设，为全省生态环境保护提供长远规划。
+- **分析**：该条目涉及【土壤】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+### 2. 图解-《常州市“十五五”生态环境保护规划》 - 常州市人民政府
+- **来源**：Google News 环境保护
+- **热度**：87.4
+- **链接**：https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWRDVWbE1aU3BYQlNrb29SdTdOcXY4VE1EOTZaazJfV0hDOEVaY0hnbXdnQW1VMlY3Q1BWUGhWM1BSNklTemUxajhZSGVJYk9PNlZ0VGtybWw3OGwtc0hyTkVR?oc=5
+- **摘要**：图解常州市‘十五五’生态环境保护规划，聚焦大气、水、土壤三大污染防治，明确碳达峰碳中和目标，部署生态修复与环境监管重点，助力城市绿色低碳转型。
+- **分析**：该条目涉及【生态环境保护规划】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+### 3. 2027 'virtually certain' to be world's hottest on record, says Met Office
+- **来源**：BBC 科学与环境
+- **热度**：86.8
+- **链接**：https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss
+- **摘要**：据预测，厄尔尼诺现象带来的升温效应叠加在人为导致的气候变化之上，将使2027年的全球气温升至前所未有的水平。
+- **分析**：该条目涉及【气候变暖】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 4. Dow will pay for Louisiana tap water tests for likely cancer-causing toxin after investigation
+- **来源**：The Guardian Environment
+- **热度**：83.8
+- **链接**：https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin
+- **摘要**：此举源于《Floodlight》与《卫报》的联合调查揭露，新奥尔良附近的一处设施于2024年排放了40吨化学物质。本周，《Floodlight》与《卫报》的联合调查显示，道化学公司位于新奥尔良郊外的一处设施向空气和密西西比河排放了大量疑似致癌毒素，该公司将为此支付新的水质检测费用。周二，该公司的一位当地代表宣布了将进行新的水质检测，并表示公司正与圣查尔斯教区合作。继续阅读...
+- **分析**：该条目涉及【自来水】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 5. Global scenarios of agricultural consumer footprints for land, water, greenhouse gases, and labour
+- **来源**：Environmental Research Letters
+- **热度**：81.4
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aec781
+- **摘要**：基于消费的环境足迹将国际供应链中产生的环境压力和影响归因于最终消费。这些指标对于向消费者提供信息以及制定环境和贸易政策具有重要价值。然而，目前大多数方法仅反映了食品系统的现状，忽视了资源足迹在未来条件变化下可能发生的变化。 在此，我们利用一个土地与食品系统模型，计算了全球15个地区当前基于生产和消费的农业用地足迹、温室气体排放（土地利用变化、泥炭地及农业来源）、 农业淡水（灌溉）消耗以及劳动力（农业就业）的足迹，并针对五种情景将其推算至2050年。所有农产品以及对食品、饲料、生物能源和原材料的需求均以全球一致的方式进行表征。 我们发现，消费型生态足迹中最大份额来自同一地区的产品，而非贸易产品。根据我们区域汇总中的历史贸易模式，2015年，82%–88%的此类生态足迹源于对同一世界地区产品的消费。 即使在巴西这样的出口国，2015年77%的生产型土地足迹和83%的生产型排放也归因于国内消费（在2050年的各情景中，这一比例分别为71%–85%和74%–89%）。 我们发现，未来各情景下的生态足迹存在显著差异，特别是在实施可持续发展政策的情景中（在各情景下，同一地区2050年的基于消费的土地足迹差异倍数为1.1–3.8，排放足迹为2.5–4.9， 水资源为1.1–3.0，劳动力为1.5–3.0）。此外，在所有指标和情景下，畜产品始终占消费者生态足迹的相当大比例，这表明畜产品的资源消耗量很高。最后，在许多高收入地区
+- **分析**：该条目涉及【水资源】话题，因来源权威性高，热度上升。
+
+### 6. Quantifying U.S. food system regulations: aquaculture is subject to more regulations than any other food sector
+- **来源**：Environmental Research Letters
+- **热度**：79.8
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aec896
+- **摘要**：美国的食品体系受一套庞大的法规体系监管，这些法规在一定程度上决定了哪些食品能进入消费者手中以及通过何种途径进入。法规在保护公共利益（如环境福祉、公共卫生和食品安全）方面发挥着重要作用，但其复杂性和数量之多一直受到批评，认为这会延缓创新并增加企业成本。 我们探讨了美国各食品行业的监管环境存在哪些差异，并将其与这些行业相关的环境足迹进行了对比。我们分析了《联邦法规汇编》（CFR）中1970年至2025年间涉及五个食品生产领域、44个食品行业的数据。 我们发现，食品体系法规的总数随时间推移而增加，且各食品部门之间存在巨大差异。至少自1970年以来，水产养殖部门平均每年受到的直接监管数量均超过其他任何食品部门。 水产养殖业的监管规定源自更多《联邦法规汇编》的篇章和联邦机构，且在每个篇章和机构内，水产养殖业通常受到的监管规定数量也多于其他食品领域。 我们的分析发现，在若干案例中，环境足迹较小的食品行业（例如温室气体排放、用水量、土地使用量）——包括水产养殖业的行业——所受的法规总量与环境足迹较大的食品行业相当甚至更多。当仅将环境足迹与环境法规数量进行比较时，这一模式依然存在。 因此，美国的联邦监管格局可能使某些环境足迹较小的食品行业及其产品在美国市场上处于不利地位，尤其是水产养殖业。当然，监管条目数量并不能完美地反映监管负担，这意味着在解读我们的研究结果时应考虑到这一不确定性。 我们将探讨美国水产养殖监管体系的分散、复杂和多样化特征如何可能在
+- **分析**：该条目涉及【food system regulations】话题，因来源权威性高，热度上升。
+
+### 7. Water physiochemistry and tap-water lead concentrations: A 25-year study of lead control in a drinking water distribution system
+- **来源**：Water Research
+- **热度**：79.6
+- **链接**：https://www.sciencedirect.com/science/article/pii/S0043135426021561?dgcid=rss_sd_all
+- **摘要**：基于25年监测数据的研究分析饮用水配水系统铅控制效果，探讨水质化学特性与铅浓度变化规律，为长期铅污染治理提供科学依据与经验借鉴。
+- **分析**：该条目涉及【铅污染】话题，因来源权威性高，热度上升。
+
+### 8. Are observed high temperature extremes changing faster than in models?
+- **来源**：Environmental Research Letters
+- **热度**：78.6
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aec57a
+- **摘要**：极端高温是一种日益加剧的重大气候风险。观测数据显示，“热浪热点”正在出现——在这些地区，极端高温的上升速度快于中等温度，导致日气温分布的右尾部分不断扩大。 近期研究指出，最先进的气候模型可能低估了热浪热点地区的规模和发生频率。我们利用再分析数据、多模型集合以及单模型初始条件大集合（SMILE），分析了日最高气温上尾部扩展的趋势（尾宽趋势）。 我们发现，再分析数据中的尾部宽度趋势幅度处于多模型分布范围内。SMILE分析揭示了显著的内部变异性，并表明在观测中看似极端的区域评估模型可能会导致结果产生偏差，并放大模型与观测之间的表面差异。 再分析数据之间的比较显示，在具有统计显著性的尾部宽度趋势分布位置上几乎没有一致性，这表明该指标的观测不确定性过大，无法用作模型的基准。综上所述，在考虑了内部变异性之后，我们未发现证据表明观测到的高温极端事件变化速度快于气候模型预测。
+- **分析**：该条目涉及【热浪热点】话题，因来源权威性高，热度上升。
+
+### 9. 气候变化对生育偏好的影响：范围综述与专家访谈的混合方法研究 - 生物通
+- **来源**：Google News 气候变化
+- **热度**：75.1
+- **链接**：https://news.google.com/rss/articles/CBMibkFVX3lxTE1PUlhhdDNwNktSU2ZVeU9kZ0dySGhCcmRhenJzR3YtYjhBT0NkbG1RcnFlRm9ZLXNlXzA4dUtjS0t6M1VNNlVna0R1bUpkbVNJbU1UVnJMZGVYMGUzdDJ4YWhLejR1UENha3Vvazln?oc=5
+- **摘要**：通过范围综述与专家访谈混合方法，研究气候变化对生育意愿与行为的影响机制，揭示温度、降水等气候因素如何重塑生育偏好，为应对人口老龄化提供决策参考。
+- **分析**：该条目涉及【气候变化】话题，因来源较权威且发布时间较新，热度上升。
+
+### 10. 厦门大学举办国际生态环境科学联合会启动暨生态、环境与可持续星球大会 - 厦门大学新闻网
+- **来源**：Google News 生态环境
+- **热度**：74.8
+- **链接**：https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xQUswaGRKaFJPRjlIQjVsaVhiS0NBS01HRUR5TF9XY2NNdnduUG5jNUNBaklNNXIzbWNsOFpTeFZURzBDbDY3S0h2X3hxTVVqVVRDM0NhYw?oc=5
+- **摘要**：厦门大学启动国际生态环境科学联合会并举办生态环境可持续星球大会，汇聚全球科研力量就生态破局、绿色发展及可持续星球建设进行国际交流与合作。
+- **分析**：该条目涉及【厦门大学】话题，因来源较权威且话题稀缺度高，热度上升。
+
+**今日自动提取候选新词**
+
+- **生态**（出现 4 次）
+  - 上下文：图解-《常州市“十五五”生态环境保护规划》 - 常州市人民政府
+  - 上下文：厦门大学举办国际生态环境科学联合会启动暨生态、环境与可持续星球大会 - 厦门大学新闻网
+  - 上下文：生态环境部部长黄润秋赴四川省调研生态环境保护工作 - 中华人民共和国生态环境部
+- **water**（出现 3 次）
+  - 上下文：Dow will pay for Louisiana tap water tests for likely cancer-causing toxin after investigation
+  - 上下文：Global scenarios of agricultural consumer footprints for land, water, greenhouse gases, and labour
+  - 上下文：Water physiochemistry and tap-water lead concentrations: A 25-year study of lead control in a drinking water distribution system
+- **十五**（出现 2 次）
+  - 上下文：聚焦土壤、地下水和农业农村生态环境，四川7部门编制“十五五”专项规划 - 川观新闻
+  - 上下文：图解-《常州市“十五五”生态环境保护规划》 - 常州市人民政府
+- **tap**（出现 2 次）
+  - 上下文：Dow will pay for Louisiana tap water tests for likely cancer-causing toxin after investigation
+  - 上下文：Water physiochemistry and tap-water lead concentrations: A 25-year study of lead control in a drinking water distribution system
+- **system**（出现 2 次）
+  - 上下文：Quantifying U.S. food system regulations: aquaculture is subject to more regulations than any other food sector
+  - 上下文：Water physiochemistry and tap-water lead concentrations: A 25-year study of lead control in a drinking water distribution system
+- **生物通**（出现 2 次）
+  - 上下文：气候变化对生育偏好的影响：范围综述与专家访谈的混合方法研究 - 生物通
+  - 上下文：水生微污染物作为全球水挑战：环境归趋、生态风险、高级修复与智能管理 - 生物通
+- **sources**（出现 2 次）
+  - 上下文：Linking emerging contaminants to industrial sources: a pooled wastewater monitoring framework for source characterisation
+  - 上下文：Isolating the contributions of multiple nutrient sources to eutrophication in the Changjiang River Estuary and its adjacent waters
+- **第二十届**（出现 2 次）
+  - 上下文：2026（第二十届）固废战略论坛-会议议程 - 中国水网
+  - 上下文：2026（第二十届）固废战略论坛-在线报名 - 中国水网
+- **论坛**（出现 2 次）
+  - 上下文：2026（第二十届）固废战略论坛-会议议程 - 中国水网
+  - 上下文：2026（第二十届）固废战略论坛-在线报名 - 中国水网
+- **中国**（出现 2 次）
+  - 上下文：2026（第二十届）固废战略论坛-会议议程 - 中国水网
+  - 上下文：2026（第二十届）固废战略论坛-在线报名 - 中国水网
+- **水网**（出现 2 次）
+  - 上下文：2026（第二十届）固废战略论坛-会议议程 - 中国水网
+  - 上下文：2026（第二十届）固废战略论坛-在线报名 - 中国水网
+- **eutrophication**（出现 2 次）
+  - 上下文：Northward expansion of <em>Vibrio vulnificus</em> into temperate estuaries is facilitated by eutrophication
+  - 上下文：Isolating the contributions of multiple nutrient sources to eutrophication in the Changjiang River Estuary and its adjacent waters
+- **在线**（出现 2 次）
+  - 上下文：2026（第二十届）固废战略论坛-在线报名 - 中国水网
+  - 上下文：深圳市生态环境局关于公开征集碳普惠方法学开发建议的通知 - 深圳政府在线
+
+---
+

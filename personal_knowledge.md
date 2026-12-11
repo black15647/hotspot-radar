@@ -14552,3 +14552,131 @@
 
 ---
 
+## 2026-12-11
+
+**今日高频关键词**：`#气候变化` `#碳排放` `#生态环境` `#能源转型` `#温室气体`
+
+**今日 Top10 热点**
+
+### 1. 中央经济工作会议定调明年“碳排放双控”力度，对企业有何影响？ - 21财经
+- **来源**：Google News 环境污染
+- **热度**：90.4
+- **链接**：https://news.google.com/rss/articles/CBMijAFBVV95cUxPamxUYlpya1BaNzc4akpQMU4wcFZFZVBjSFpZaGpmNi1vWTlybVp4V0l3NkliU3NQN00xdWJjTW9zcEpTT1FXY212OEpZb3dlNmc4TEtHQ04xdUs3R21fVTIzZW9mdzdLN3FwVDBBMUdYZWFoOVIwX3ZnbUhWUmhTWEEyNTlNa0JqZUs2OA?oc=5
+- **摘要**：聚焦碳排放双控力度，分析对企业合规与转型的深远影响与应对策略
+- **分析**：该条目涉及【碳排放双控】话题，因来源较权威且发布时间较新，热度上升。
+
+### 2. 2027 'virtually certain' to be world's hottest on record, says Met Office
+- **来源**：BBC 科学与环境
+- **热度**：87.5
+- **链接**：https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss
+- **摘要**：据预测，厄尔尼诺现象带来的升温效应叠加在人为导致的气候变化之上，将使2027年的全球气温升至前所未有的水平。
+- **分析**：该条目涉及【气候变化】话题，因来源权威性高且多家媒体同题报道，热度上升。
+
+### 3. 德国极端森林干旱胁迫的气候变化归因及森林转换的适应效应 - 生物通
+- **来源**：Google News 气候变化
+- **热度**：86.4
+- **链接**：https://news.google.com/rss/articles/CBMibkFVX3lxTE16MlJJeW16b09BVXRveXg2aE5yZkJQcW80NXpGWmdpc1VhdUU3RVM4ck5zMjMyYUlycVZ1b3g0MkFkWTNtVXZUM3JIS3d6dU1YdXBjTUxFM1dvTVN1TnhkVjhFblA5eHo5MndCaHJ3?oc=5
+- **摘要**：深入剖析气候变化对森林生态的直接压力，探讨转型适应与恢复力提升的科学路径
+- **分析**：该条目涉及【森林干旱】话题，因来源较权威且发布时间较新，热度上升。
+
+### 4. Climate change exacerbated the record-breaking 2022 and 2025 fire weather episodes in Spain
+- **来源**：Environmental Research Letters
+- **热度**：85.6
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aec57c
+- **摘要**：气候变化（CC）通过改变平均气候状态和加剧极端天气条件，正在改变全球火灾活动。 在西班牙，2022年和2025年的火灾季节均呈现干旱且前所未有的高温状况，与近二十年来最大的过火面积（分别为306 555公顷和393 079公顷）相吻合。 这些火灾事件伴随着高压系统和极端的火灾天气危险。本研究采用流类比归因方法，评估了气候变化对2022年和2025年西班牙大陆及巴利阿里群岛火灾天气指数（FWI）的影响。 研究结果表明，气候变化存在清晰且具有统计学意义的信号，导致该地区平均火灾风险最高上升了23%。 如果近期过去（1961–1992年）曾出现过类似的大气环流，与当前条件相比，2022年和2025年事件中超过临界FWI阈值的区域将分别缩小20%和26%。 针对各气象要素作用开展的敏感性实验表明，FWI上的气候变化信号主要由热力学变量的变化驱动。然而，两次事件背后的驱动因素存在显著差异。2022年FWI的气候变化信号主要由副热带高压脊条件下空气含水量的长期下降所驱动。 相反，2025年的气候变化信号主要源于与阻塞高压脊系统相关的变暖趋势，该趋势既直接作用于FWI，也通过相对湿度间接影响FWI。因此，不同的大气环流模式和过程导致了FWI的类似增幅。这些发现凸显了在归因于多变量复合指标时，采用受气流条件影响的方法的重要性。
+- **分析**：该条目涉及【干旱】话题，因来源权威性高，热度上升。
+
+### 5. Electrification: The Next Frontier in the Clean Energy Transition
+- **来源**：Yale Environment 360
+- **热度**：84.9
+- **链接**：https://e360.yale.edu/features/electrification
+- **摘要**：在全球范围内，越来越多的汽车、取暖设备和工业设施开始使用电力驱动；若与可再生能源发电相结合，这一趋势有望大幅减少碳排放。但如果太阳能和风能的扩建进程受阻，不断增长的电力需求可能会促使老旧的燃煤和燃气电厂继续运转。在 E360 上阅读更多内容 →
+- **分析**：该条目涉及【清洁能源转型】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 6. 海内外专家学者在香港探讨气候变化与城市韧性 - 中国新闻网
+- **来源**：Google News 气候变化
+- **热度**：84.1
+- **链接**：https://news.google.com/rss/articles/CBMiakFVX3lxTE80dFp0bG82Ml9RekZuN2N0dHV1bmtzVE82eDRlQUR0V09TTDdtSnBVYUJyN01oNVVaUnBabGp3cDcyLWFqc2oyVDBtT2swQkFmcW9RSmhtbjMwSmpIc3ZTU19kejVTNmJSLUE?oc=5
+- **摘要**：聚焦气候变化挑战，共同研讨城市基础设施与社区应对机制的创新实践
+- **分析**：该条目涉及【气候变化】话题，因来源较权威且发布时间较新，热度上升。
+
+### 7. 川渝构筑“十五五”生态环境协同共治框架体系 让生态颜值与价值并存 - 中国新闻网
+- **来源**：Google News 生态环境
+- **热度**：83.7
+- **链接**：https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5R1dfcXJSR1pNU1RwZDBMWmx1em5UaDI1SDN1VVZFYlhoUVJ3LTRzYUpfSXV2My1YaDAyZHNXc3RTaS13Y1VYaEhid2lGVy1wYmg5SVppNTVRbTAzblBKeHFFZFAxWmc5?oc=5
+- **摘要**：聚焦两地生态协同机制，推动环境价值转化与治理效能的双重提升
+- **分析**：该条目涉及【川渝生态协同】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+### 8. Post-harvest stages account for more than half of seafood carbon footprint
+- **来源**：Environmental Research Letters
+- **热度**：83.2
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aebda9
+- **摘要**：在现代城市生活方式中，海产品对于健康饮食转型的重要性日益凸显。然而，人们对海产品相关的温室气体（GHG）排放仍了解甚少，这阻碍了各城市海产品供应链向低碳路径转型。为此，我们构建了一个细分化的供应链数据集，以量化中国313个城市中五大类海产品消费的温室气体足迹。 2023年，中国海鲜消费的温室气体足迹总量达到182.6百万吨二氧化碳当量（占全国总排放量的1.5%），其中贝类（65.7%）和鱼类（25.1%）占主导地位。 年人均排放量差异显著：沿海及旅游城市超过1000千克二氧化碳当量/人，而许多内陆城市则接近于零。从空间分布看，79.9%的排放量集中在沿海城市，其中排名前五的城市贡献了27.2%。 大部分海产品（58%–88%）的运输距离在200公里以内，表明其“食品里程”比其他食品类别更短。我们发现，占总排放量55%的农场外供应链环节，对于保持海产品相对于鸡肉和猪肉等陆生蛋白质来源的低碳优势至关重要。 我们强调需要制定协调一致的战略，以支持既可持续又健康的饮食方式，包括在沿海城市推行高效的海水养殖实践，以及在供应链中采用低碳冷链物流和饲料生产。
+- **分析**：该条目涉及【海产品温室气体足迹】话题，因来源权威性高且话题稀缺度高，热度上升。
+
+### 9. Brazil’s climate targets impaired by the potential cessation of the Amazon carbon sink
+- **来源**：Environmental Research Letters
+- **热度**：83.0
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aec466
+- **摘要**：根据政府间气候变化专门委员会的建议，各国在编制国家温室气体（GHG）排放清单时采用“受管理土地”这一替代指标。这意味着需从全国温室气体总排放量中扣除“被动”碳清除量。 长期森林监测数据表明，自20世纪90年代以来，结构完好的亚马逊森林中的碳汇能力已减弱约30%，因为二氧化碳驱动的森林生长正日益被全球变暖所抵消。 这对温室气体核算至关重要，因为巴西等国报告的大部分碳移除量，正是来自受管理土地上的被动吸收。而这一碳汇如今正受到其本应帮助限制的全球变暖的侵蚀。对该观测证据的统计外推表明，亚马逊碳汇可能在2030年代中期停止发挥作用。 本文在巴西《巴黎协定》“国家自主贡献”（NDC）的框架下，评估了亚马逊碳汇在2030年代中期可能停止运作对巴西未来排放量的影响。 为此，我们对巴西NDC目标中包含的森林碳移除项进行了重新量化，该目标是在综合评估模型情景的支持下确定的。 我们的研究结果表明，结构完好的亚马逊森林碳清除功能若停止，将导致巴西2035年的总（全经济范围）净排放量较其NDC承诺增加21%至26%。 这一发现对其他地区（例如非洲）可能同样具有参考意义，因为预计在接下来的几十年里，这些地区的森林碳汇也将出现类似程度的减少。 至关重要的是，巴西及其他依赖当前强大被动碳汇的森林国家必须调整其气候目标，例如提前实现净零排放承诺的时间（巴西目前定为2050年），并加大能源和交通等领域的温室气体减排力度。
+- **分析**：该条目涉及【亚马逊碳汇】话题，因来源权威性高且话题稀缺度高，热度上升。
+
+### 10. 中国科学院学部“气候变化与城市韧性国际论坛”于理大揭幕汇聚海内外院士专家共探城市韧性前沿方案 - 紫荆网
+- **来源**：Google News 气候变化
+- **热度**：82.4
+- **链接**：https://news.google.com/rss/articles/CBMilAFBVV95cUxORlV4UWZORFRud2Q2SWpaX1N3N2piZ0xOTVFTc2szVHBxa3NUS1ZVZ3FuYmY2WW5Mbm1uTkI4UDVROWhYd2xad1lGR28yNWNnQmgwcE5nNGtCWHYyZXJXaFZ4bjcwNkVxZVB1NlFCdFczcFRwemVSM2FUODI5cHVmVERUZ1JQZmpRemRqS2Q5Sl94ZzFq?oc=5
+- **摘要**：汇聚海内外院士专家，聚焦城市韧性前沿方案的国际化探索与实证路径
+- **分析**：该条目涉及【气候变化】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+**今日自动提取候选新词**
+
+- **中国**（出现 4 次）
+  - 上下文：海内外专家学者在香港探讨气候变化与城市韧性 - 中国新闻网
+  - 上下文：川渝构筑“十五五”生态环境协同共治框架体系 让生态颜值与价值并存 - 中国新闻网
+  - 上下文：环境空气污染累积暴露与多基因风险对自杀未遂的联合影响：来自中国和英国两个大型队列的跨国互补证据 - 生物通
+- **carbon**（出现 3 次）
+  - 上下文：Post-harvest stages account for more than half of seafood carbon footprint
+  - 上下文：Brazil’s climate targets impaired by the potential cessation of the Amazon carbon sink
+  - 上下文：In-situ sludge fermentation drives a carbon-sulfur-nitrogen metabolic relay for simultaneous sulfate and nitrate removal
+- **影响**（出现 2 次）
+  - 上下文：中央经济工作会议定调明年“碳排放双控”力度，对企业有何影响？ - 21财经
+  - 上下文：环境空气污染累积暴露与多基因风险对自杀未遂的联合影响：来自中国和英国两个大型队列的跨国互补证据 - 生物通
+- **record**（出现 2 次）
+  - 上下文：2027 'virtually certain' to be world's hottest on record, says Met Office
+  - 上下文：Climate change exacerbated the record-breaking 2022 and 2025 fire weather episodes in Spain
+- **生物通**（出现 2 次）
+  - 上下文：德国极端森林干旱胁迫的气候变化归因及森林转换的适应效应 - 生物通
+  - 上下文：环境空气污染累积暴露与多基因风险对自杀未遂的联合影响：来自中国和英国两个大型队列的跨国互补证据 - 生物通
+- **fire**（出现 2 次）
+  - 上下文：Climate change exacerbated the record-breaking 2022 and 2025 fire weather episodes in Spain
+  - 上下文：Assessing the risk of fire-driven feedbacks in the Congo Basin
+- **海内外**（出现 2 次）
+  - 上下文：海内外专家学者在香港探讨气候变化与城市韧性 - 中国新闻网
+  - 上下文：中国科学院学部“气候变化与城市韧性国际论坛”于理大揭幕汇聚海内外院士专家共探城市韧性前沿方案 - 紫荆网
+- **城市**（出现 2 次）
+  - 上下文：海内外专家学者在香港探讨气候变化与城市韧性 - 中国新闻网
+  - 上下文：中国科学院学部“气候变化与城市韧性国际论坛”于理大揭幕汇聚海内外院士专家共探城市韧性前沿方案 - 紫荆网
+- **韧性**（出现 2 次）
+  - 上下文：海内外专家学者在香港探讨气候变化与城市韧性 - 中国新闻网
+  - 上下文：中国科学院学部“气候变化与城市韧性国际论坛”于理大揭幕汇聚海内外院士专家共探城市韧性前沿方案 - 紫荆网
+- **新闻网**（出现 2 次）
+  - 上下文：海内外专家学者在香港探讨气候变化与城市韧性 - 中国新闻网
+  - 上下文：川渝构筑“十五五”生态环境协同共治框架体系 让生态颜值与价值并存 - 中国新闻网
+- **十五**（出现 2 次）
+  - 上下文：川渝构筑“十五五”生态环境协同共治框架体系 让生态颜值与价值并存 - 中国新闻网
+  - 上下文：图解-《常州市“十五五”生态环境保护规划》 - 常州市人民政府
+- **生态**（出现 2 次）
+  - 上下文：川渝构筑“十五五”生态环境协同共治框架体系 让生态颜值与价值并存 - 中国新闻网
+  - 上下文：图解-《常州市“十五五”生态环境保护规划》 - 常州市人民政府
+- **waste**（出现 2 次）
+  - 上下文：Tax rebates to help councils clear up illegal waste sites
+  - 上下文：Fresh leachate as an overlooked organic micropollutant pathway amid China’s waste-to-energy transition: nationwide occurrence, heterogeneity drivers, and downstream implications
+- **美丽**（出现 2 次）
+  - 上下文：湖北以履约示范守护美丽中国- 湖北日报新闻客户端 - 湖北日报传媒集团
+  - 上下文：渝论场｜蓝图绘新绿 川渝共赴2030“美丽之约” - 华龙网
+- **removal**（出现 2 次）
+  - 上下文：In-situ sludge fermentation drives a carbon-sulfur-nitrogen metabolic relay for simultaneous sulfate and nitrate removal
+  - 上下文：Enhanced fluoride removal in constructed wetlands through valorization of red mud by layered double oxide modification
+
+---
+

@@ -1,0 +1,557 @@
+{
+  "report_date": "2026-12-12",
+  "site_name": "环境学子雷达",
+  "total_items": 26,
+  "snapshot_items": 10,
+  "category_stats": {
+    "科研学术": {
+      "count": 4,
+      "total_heat": 323.9
+    },
+    "生态环境": {
+      "count": 4,
+      "total_heat": 306.5
+    },
+    "气候变化": {
+      "count": 9,
+      "total_heat": 698.8
+    },
+    "水处理": {
+      "count": 4,
+      "total_heat": 314.4
+    },
+    "环境政策": {
+      "count": 1,
+      "total_heat": 79.3
+    },
+    "能源与碳中和": {
+      "count": 2,
+      "total_heat": 150.8
+    },
+    "污染治理": {
+      "count": 2,
+      "total_heat": 126.6
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 26,
+  "failed_sources": 0,
+  "week_total_items": 183,
+  "week_new_keywords": 72,
+  "policy_ratio": 7.1,
+  "items": [
+    {
+      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+      "title_en": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+      "title_zh": "埃隆·马斯克位于田纳西州的数据中心排放出可从太空观测到的污染羽流",
+      "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+      "source": "The Guardian Environment",
+      "published": "2026-12-11T16:07:57+00:00",
+      "hotness": 87.5,
+      "score_v1": 20.31,
+      "score_v2": 87.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 6.84,
+        "topic_score": 6.84,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 7.0,
+        "base": 35.33,
+        "base_max": 70.0,
+        "time_factor": 0.8865,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "The Guardian Environment",
+        "raw": 31.32,
+        "display_score": 87.5,
+        "display_mode": "absolute"
+      },
+      "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollutionElon Musk’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large e",
+      "analysis": "",
+      "topic_tags": [
+        "数据中心",
+        "天然气轮机",
+        "空气污染"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [
+        "大气污染"
+      ]
+    },
+    {
+      "title": "《呼和浩特市“十五五”生态环境保护规划》正式印发 - 中国水网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0UkRSUEJnanJoVmJoSU9MWXd4NDA3NzhSRlU2ZURvZGRBTXZKeVBMRFBqaXJ1ZnFSb09yVXNIR2JRUHljWGdCMVMtTzlZeW5SelF1Xw?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-11T07:37:52+00:00",
+      "hotness": 87.2,
+      "score_v1": 31.38,
+      "score_v2": 87.2,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 7.18,
+        "topic_score": 12.36,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 13.26,
+        "info_score": 5.0,
+        "base": 38.67,
+        "base_max": 70.0,
+        "time_factor": 0.7994,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 3,
+        "event_media_count": 3,
+        "event_cluster_source": "ai",
+        "origin_source": "中国水网",
+        "raw": 30.91,
+        "display_score": 87.2,
+        "display_mode": "absolute"
+      },
+      "summary": "呼和浩特市正式印发《十五五》生态环境保护规划，明确了未来五年全市生态环境保护的目标、重点任务和空间布局，旨在推动生态文明建设和高质量发展。",
+      "analysis": "",
+      "topic_tags": [
+        "十五五生态环境保护规划"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护"
+      ]
+    },
+    {
+      "title": "Next Year Will Be Hottest on Record, U.K. Weather Officials Say",
+      "title_en": "Next Year Will Be Hottest on Record, U.K. Weather Officials Say",
+      "title_zh": "英国气象官员称，明年将成为有记录以来最热的一年",
+      "link": "https://e360.yale.edu/digest/2027-hottest-year",
+      "source": "Yale Environment 360",
+      "published": "2026-12-11T13:10:00+00:00",
+      "hotness": 84.4,
+      "score_v1": 15.52,
+      "score_v2": 84.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 7.0,
+        "base": 31.49,
+        "base_max": 70.0,
+        "time_factor": 0.8544,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "Yale Environment 360",
+        "raw": 26.9,
+        "display_score": 84.4,
+        "display_mode": "absolute"
+      },
+      "summary": "英国气象局表示，预计明年将成为有记录以来最热的一年，全球气温预计将比工业革命前水平高出1.7摄氏度。在E360上阅读更多内容 →",
+      "analysis": "",
+      "topic_tags": [
+        "气候变暖",
+        "气候记录",
+        "气候预测"
+      ],
+      "category": "气候变化",
+      "matched_keywords": []
+    },
+    {
+      "title": "环境科学与工程系发放暖心物资慰问2027届考研学子 - 华北电力大学",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fYnBleHVKelBXSm5FYlViWDVRSGgtUnlDcTJ5OWhlWWNXanhtd0JxUkgzU2U4dl9RMkRIWVEwQ0FpSzFDSE41RVM5LVR2X0ZfTXBYbklGMmR3MHVVRGJXRS1LSWktV3RVZXpsLWZySEJOYWNvV2c?oc=5",
+      "source": "Google News 环境考研",
+      "published": "2026-12-11T10:57:57+00:00",
+      "hotness": 83.8,
+      "score_v1": 22.69,
+      "score_v2": 83.8,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 11.38,
+        "keyword_idf_score": 11.07,
+        "topic_score": 11.07,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 9.0,
+        "base": 31.46,
+        "base_max": 70.0,
+        "time_factor": 0.8318,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "华北电力大学",
+        "raw": 26.16,
+        "display_score": 83.8,
+        "display_mode": "absolute"
+      },
+      "summary": "华北电力大学环境科学与工程系向2027届考研学子发放慰问物资，表达了对考研学子的关怀与支持，助力其顺利备考和考试。",
+      "analysis": "",
+      "topic_tags": [
+        "华北电力大学",
+        "环境科学与工程系"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [
+        "考研",
+        "环境科学"
+      ]
+    },
+    {
+      "title": "小时尺度 ParFlow-CLM 集成水文模拟揭示气候变化重组中欧源头集水区地下水补给的季节时序 - 生物通",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fSEtieUhZLURabVk5UjZ3aTBBWENfNmRWb2JYOGVDMG45MWlraVR2M3I2UkdQemM4eUt4Q2czb2NWdnYxZjJIUjlvSmJUUW1aVkdkSkdsSEx3VkhWSUdoN2ZRMlVBenk5cGdwaW1R?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-12-12T00:10:06+00:00",
+      "hotness": 83.2,
+      "score_v1": 38.12,
+      "score_v2": 83.2,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 8.32,
+        "topic_score": 13.83,
+        "topic_burst_score": 5.51,
+        "topic_burst_count": 6,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 25.88,
+        "base_max": 70.0,
+        "time_factor": 0.9843,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "生物通",
+        "raw": 25.48,
+        "display_score": 83.2,
+        "display_mode": "absolute"
+      },
+      "summary": "研究利用小时尺度 ParFlow-CLM 模型，揭示了气候变化重组下中欧源头集水区地下水补给的季节时序特征，为水资源管理提供科学依据。",
+      "analysis": "",
+      "topic_tags": [
+        "地下水补给",
+        "中欧源头集水区"
+      ],
+      "category": "水处理",
+      "matched_keywords": [
+        "气候变化",
+        "地下水"
+      ]
+    },
+    {
+      "title": "Climate change exacerbated the record-breaking 2022 and 2025 fire weather episodes in Spain",
+      "title_en": "Climate change exacerbated the record-breaking 2022 and 2025 fire weather episodes in Spain",
+      "title_zh": "气候变化加剧了2022年和2025年西班牙创纪录的火灾天气事件",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec57c",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-10T00:00:00+00:00",
+      "hotness": 80.7,
+      "score_v1": 26.28,
+      "score_v2": 80.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 3.45,
+        "topic_score": 8.96,
+        "topic_burst_score": 5.51,
+        "topic_burst_count": 6,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 38.96,
+        "base_max": 70.0,
+        "time_factor": 0.5825,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 22.7,
+        "display_score": 80.7,
+        "display_mode": "absolute"
+      },
+      "summary": "气候变化（CC）通过改变平均气候状态和加剧极端天气条件，正在改变全球火灾活动。 在西班牙，2022年和2025年的火灾季节均呈现干旱且前所未有的高温状况，期间的过火面积创下近二十年之最（分别为306 555公顷和393 079公顷）。 这些火灾事件伴随着高压系统和极端的火灾天气危险。本研究采用流类比归因方法，评估了气候变化对2022年和2025年西班牙大陆及巴利阿里群岛火灾天气指数（FWI）的影响。 研究结果表明，气候变化存在清晰且具有统计学意义的信号，导致该地区平均火灾风险最高上升了23%。 如果近期过去（1961–1992年）曾出现类似的大气环流，与当前条件相比，2022年和2025年事件中超过临界FWI阈值的区域将分别缩小20%和26%。 针对各气象要素作用开展的敏感性实验表明，FWI上的气候变化信号主要由热力学变量的变化驱动。然而，两次事件背后的驱动因素存在显著差异。2022年FWI的气候变化信号主要由副热带高压脊条件下空气含水量的长期下降所驱动。 相反，2025年的气候变化信号主要源于与阻塞高压脊系统相关的变暖趋势，该趋势既直接作用于FWI，也通过相对湿度间接影响FWI。因此，不同的大气环流模式和过程导致了FWI的类似增幅。这些发现凸显了在归因于多变量复合指标时，采用受气流条件影响的方法的重要性。",
+      "analysis": "",
+      "topic_tags": [
+        "干旱",
+        "极端天气"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "第二轮第二批省生态环境保护督察全面完成督察进驻阶段工作-政务公开 - 青海省人民政府",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wMVpGM3RSajJWUzVxY3ZtVWRqZHVibGd2NlZRVUVUZmctWDVxenlMcTliZDBfWWxMc2NTcTF4endncjNjd1p3Vm5rT0czNXVmanlaRWE1UkxYUzYzbDQ3OEZydG9qY0l5QXV1dTBwODJDdw?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-11T07:27:00+00:00",
+      "hotness": 79.3,
+      "score_v1": 35.34,
+      "score_v2": 79.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 9.65,
+        "topic_score": 14.84,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 13.26,
+        "info_score": 5.0,
+        "base": 41.14,
+        "base_max": 70.0,
+        "time_factor": 0.7977,
+        "density_factor": 0.65,
+        "density_note": "地方政务通稿",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 3,
+        "event_media_count": 3,
+        "event_cluster_source": "ai",
+        "origin_source": "青海省人民政府",
+        "raw": 21.33,
+        "display_score": 79.3,
+        "display_mode": "absolute"
+      },
+      "summary": "青海省第二轮第二批生态环境保护督察完成进驻阶段工作，重点督察了生态环境突出问题，进一步压实环保责任，推动生态环境治理效能提升。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境保护督察"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护",
+        "督察"
+      ]
+    },
+    {
+      "title": "Water-related conflicts: trends and drivers, 2010-2024",
+      "title_en": "Water-related conflicts: trends and drivers, 2010-2024",
+      "title_zh": "与水资源相关的冲突：趋势与驱动因素（2010-2024年）",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec973",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-11T00:00:00+00:00",
+      "hotness": 79.3,
+      "score_v1": 14.48,
+      "score_v2": 79.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 8.0,
+        "base": 29.0,
+        "base_max": 70.0,
+        "time_factor": 0.7334,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 21.27,
+        "display_score": 79.3,
+        "display_mode": "absolute"
+      },
+      "summary": "围绕淡水资源的冲突日益增多，记录在案的事件中，水或水利基础设施作为暴力冲突的导火索、受害者或武器的情况有所增加。追踪和理解这些事件，是制定策略以降低水资源冲突风险的关键一步。 本文详细考察了2010年至2024年期间的冲突动态，这一时期的报告一致性有所提高，且有记录的事件数量有所增加。本文重点关注2010年至2024年的15年间——这一时期全球数据和信息来源的获取最为稳定， 记录在案的事件数量（1,990起）增长了二十倍，从2010年的21起增至2024年的420起，其中2020年后的增幅尤为显著。 在此期间，约20%的事件与俄乌战争和以巴冲突有关，但这些战争以外的事件数量仍增长了近十倍。数据还显示，国内冲突的数量超过了国家间冲突。在分析的全部事件中，有18%涉及为生产粮食、纤维和能源所需的水资源而发生的冲突。 约4%的事件涉及与取水相关的暴力行为；14%是针对长期水资源不安全与分配不公的抗议活动；约5%的事件涉及对水坝的袭击。 针对供水设施或基础设施的网络攻击报告在记录事件中所占比例虽小（约1%），但呈上升趋势。这些发现为深入探究与水资源相关的冲突驱动因素提供了起点，最终有助于制定有效的冲突解决和预防策略。",
+      "analysis": "",
+      "topic_tags": [
+        "水资源冲突",
+        "淡水资源",
+        "水利基础设施"
+      ],
+      "category": "水处理",
+      "matched_keywords": []
+    },
+    {
+      "title": "“环境监测数据造假”靠AI揪出，扬州生态环境执法“不进企业门，却知企业事” - 紫牛新闻",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrX0tNYnUwTmFjaGNZY3k1T2Vkc3U2eXZZSVgyakZSbnFILWdUb0NWX1AwR28yYXN5eWNDZl9IbWtwNkFqQnR0YXM0VURKa1NpM3c1OVJoc1lZUnhiNkpBM2ZBdUs1djV0TFFtdDRQSQ?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-11T08:57:00+00:00",
+      "hotness": 79.1,
+      "score_v1": 29.65,
+      "score_v2": 79.1,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 8.77,
+        "topic_score": 13.95,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 26.0,
+        "base_max": 70.0,
+        "time_factor": 0.812,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "紫牛新闻",
+        "raw": 21.11,
+        "display_score": 79.1,
+        "display_mode": "absolute"
+      },
+      "summary": "",
+      "analysis": "",
+      "topic_tags": [
+        "环境监测数据造假",
+        "AI揪出",
+        "扬州生态环境执法"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [
+        "生态环境",
+        "环境监测"
+      ]
+    },
+    {
+      "title": "受厄尔尼诺等因素影响 全球遭遇最暖11月 - 中国日报网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2NUd3TTdYVzVpc3g0amNQOGU1SlNVdTFfTk5NSUNkMzFaN0lMdms1cnJ5cFpkMDVzNnNwZkRQLURNcDd5S0dodWh6bTMxTERNcjAyQkNlVEVlVlljS2lES1lVRnJnUTVlcFpHZ21qRlNNdnJ3S2F1Rk1QWFQ?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-12-11T11:34:44+00:00",
+      "hotness": 78.8,
+      "score_v1": 14.24,
+      "score_v2": 78.8,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 24.81,
+        "base_max": 70.0,
+        "time_factor": 0.838,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "中国日报网",
+        "raw": 20.79,
+        "display_score": 78.8,
+        "display_mode": "absolute"
+      },
+      "summary": "全球11月气温创历史新高，厄尔尼诺现象是主要驱动因素，标志着近期气候异常趋势严峻。",
+      "analysis": "",
+      "topic_tags": [
+        "厄尔尼诺",
+        "气温创历史新高",
+        "全球气温"
+      ],
+      "category": "气候变化",
+      "matched_keywords": []
+    }
+  ]
+}

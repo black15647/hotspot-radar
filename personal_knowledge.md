@@ -14680,3 +14680,119 @@
 
 ---
 
+## 2026-12-12
+
+**今日高频关键词**：`#气候变化` `#生态环境` `#环境保护` `#地下水` `#碳排放`
+
+**今日 Top10 热点**
+
+### 1. Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space
+- **来源**：The Guardian Environment
+- **热度**：87.5
+- **链接**：https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution
+- **摘要**：SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollutionElon Musk’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large e
+- **分析**：该条目涉及【数据中心】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 2. 《呼和浩特市“十五五”生态环境保护规划》正式印发 - 中国水网
+- **来源**：Google News 环境保护
+- **热度**：87.2
+- **链接**：https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0UkRSUEJnanJoVmJoSU9MWXd4NDA3NzhSRlU2ZURvZGRBTXZKeVBMRFBqaXJ1ZnFSb09yVXNIR2JRUHljWGdCMVMtTzlZeW5SelF1Xw?oc=5
+- **摘要**：呼和浩特市正式印发《十五五》生态环境保护规划，明确了未来五年全市生态环境保护的目标、重点任务和空间布局，旨在推动生态文明建设和高质量发展。
+- **分析**：该条目涉及【十五五生态环境保护规划】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+### 3. Next Year Will Be Hottest on Record, U.K. Weather Officials Say
+- **来源**：Yale Environment 360
+- **热度**：84.4
+- **链接**：https://e360.yale.edu/digest/2027-hottest-year
+- **摘要**：英国气象局表示，预计明年将成为有记录以来最热的一年，全球气温预计将比工业革命前水平高出1.7摄氏度。在E360上阅读更多内容 →
+- **分析**：该条目涉及【气候变暖】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 4. 环境科学与工程系发放暖心物资慰问2027届考研学子 - 华北电力大学
+- **来源**：Google News 环境考研
+- **热度**：83.8
+- **链接**：https://news.google.com/rss/articles/CBMidkFVX3lxTE1fYnBleHVKelBXSm5FYlViWDVRSGgtUnlDcTJ5OWhlWWNXanhtd0JxUkgzU2U4dl9RMkRIWVEwQ0FpSzFDSE41RVM5LVR2X0ZfTXBYbklGMmR3MHVVRGJXRS1LSWktV3RVZXpsLWZySEJOYWNvV2c?oc=5
+- **摘要**：华北电力大学环境科学与工程系向2027届考研学子发放慰问物资，表达了对考研学子的关怀与支持，助力其顺利备考和考试。
+- **分析**：该条目涉及【华北电力大学】话题，因来源较权威，热度上升。
+
+### 5. 小时尺度 ParFlow-CLM 集成水文模拟揭示气候变化重组中欧源头集水区地下水补给的季节时序 - 生物通
+- **来源**：Google News 气候变化
+- **热度**：83.2
+- **链接**：https://news.google.com/rss/articles/CBMibkFVX3lxTE5fSEtieUhZLURabVk5UjZ3aTBBWENfNmRWb2JYOGVDMG45MWlraVR2M3I2UkdQemM4eUt4Q2czb2NWdnYxZjJIUjlvSmJUUW1aVkdkSkdsSEx3VkhWSUdoN2ZRMlVBenk5cGdwaW1R?oc=5
+- **摘要**：研究利用小时尺度 ParFlow-CLM 模型，揭示了气候变化重组下中欧源头集水区地下水补给的季节时序特征，为水资源管理提供科学依据。
+- **分析**：该条目涉及【地下水补给】话题，因来源较权威且发布时间较新，热度上升。
+
+### 6. Climate change exacerbated the record-breaking 2022 and 2025 fire weather episodes in Spain
+- **来源**：Environmental Research Letters
+- **热度**：80.7
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aec57c
+- **摘要**：气候变化（CC）通过改变平均气候状态和加剧极端天气条件，正在改变全球火灾活动。 在西班牙，2022年和2025年的火灾季节均呈现干旱且前所未有的高温状况，期间的过火面积创下近二十年之最（分别为306 555公顷和393 079公顷）。 这些火灾事件伴随着高压系统和极端的火灾天气危险。本研究采用流类比归因方法，评估了气候变化对2022年和2025年西班牙大陆及巴利阿里群岛火灾天气指数（FWI）的影响。 研究结果表明，气候变化存在清晰且具有统计学意义的信号，导致该地区平均火灾风险最高上升了23%。 如果近期过去（1961–1992年）曾出现类似的大气环流，与当前条件相比，2022年和2025年事件中超过临界FWI阈值的区域将分别缩小20%和26%。 针对各气象要素作用开展的敏感性实验表明，FWI上的气候变化信号主要由热力学变量的变化驱动。然而，两次事件背后的驱动因素存在显著差异。2022年FWI的气候变化信号主要由副热带高压脊条件下空气含水量的长期下降所驱动。 相反，2025年的气候变化信号主要源于与阻塞高压脊系统相关的变暖趋势，该趋势既直接作用于FWI，也通过相对湿度间接影响FWI。因此，不同的大气环流模式和过程导致了FWI的类似增幅。这些发现凸显了在归因于多变量复合指标时，采用受气流条件影响的方法的重要性。
+- **分析**：该条目涉及【干旱】话题，因来源权威性高，热度上升。
+
+### 7. 第二轮第二批省生态环境保护督察全面完成督察进驻阶段工作-政务公开 - 青海省人民政府
+- **来源**：Google News 环境保护
+- **热度**：79.3
+- **链接**：https://news.google.com/rss/articles/CBMickFVX3lxTE8wMVpGM3RSajJWUzVxY3ZtVWRqZHVibGd2NlZRVUVUZmctWDVxenlMcTliZDBfWWxMc2NTcTF4endncjNjd1p3Vm5rT0czNXVmanlaRWE1UkxYUzYzbDQ3OEZydG9qY0l5QXV1dTBwODJDdw?oc=5
+- **摘要**：青海省第二轮第二批生态环境保护督察完成进驻阶段工作，重点督察了生态环境突出问题，进一步压实环保责任，推动生态环境治理效能提升。
+- **分析**：该条目涉及【生态环境保护督察】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+### 8. Water-related conflicts: trends and drivers, 2010-2024
+- **来源**：Environmental Research Letters
+- **热度**：79.3
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aec973
+- **摘要**：围绕淡水资源的冲突日益增多，记录在案的事件中，水或水利基础设施作为暴力冲突的导火索、受害者或武器的情况有所增加。追踪和理解这些事件，是制定策略以降低水资源冲突风险的关键一步。 本文详细考察了2010年至2024年期间的冲突动态，这一时期的报告一致性有所提高，且有记录的事件数量有所增加。本文重点关注2010年至2024年的15年间——这一时期全球数据和信息来源的获取最为稳定， 记录在案的事件数量（1,990起）增长了二十倍，从2010年的21起增至2024年的420起，其中2020年后的增幅尤为显著。 在此期间，约20%的事件与俄乌战争和以巴冲突有关，但这些战争以外的事件数量仍增长了近十倍。数据还显示，国内冲突的数量超过了国家间冲突。在分析的全部事件中，有18%涉及为生产粮食、纤维和能源所需的水资源而发生的冲突。 约4%的事件涉及与取水相关的暴力行为；14%是针对长期水资源不安全与分配不公的抗议活动；约5%的事件涉及对水坝的袭击。 针对供水设施或基础设施的网络攻击报告在记录事件中所占比例虽小（约1%），但呈上升趋势。这些发现为深入探究与水资源相关的冲突驱动因素提供了起点，最终有助于制定有效的冲突解决和预防策略。
+- **分析**：该条目涉及【水资源冲突】话题，因来源权威性高，热度上升。
+
+### 9. “环境监测数据造假”靠AI揪出，扬州生态环境执法“不进企业门，却知企业事” - 紫牛新闻
+- **来源**：Google News 生态环境
+- **热度**：79.1
+- **链接**：https://news.google.com/rss/articles/CBMib0FVX3lxTFBrX0tNYnUwTmFjaGNZY3k1T2Vkc3U2eXZZSVgyakZSbnFILWdUb0NWX1AwR28yYXN5eWNDZl9IbWtwNkFqQnR0YXM0VURKa1NpM3c1OVJoc1lZUnhiNkpBM2ZBdUs1djV0TFFtdDRQSQ?oc=5
+- **分析**：该条目涉及【环境监测数据造假】话题，因来源较权威且话题稀缺度高，热度上升。
+
+### 10. 受厄尔尼诺等因素影响 全球遭遇最暖11月 - 中国日报网
+- **来源**：Google News 气候变化
+- **热度**：78.8
+- **链接**：https://news.google.com/rss/articles/CBMifEFVX3lxTFB2NUd3TTdYVzVpc3g0amNQOGU1SlNVdTFfTk5NSUNkMzFaN0lMdms1cnJ5cFpkMDVzNnNwZkRQLURNcDd5S0dodWh6bTMxTERNcjAyQkNlVEVlVlljS2lES1lVRnJnUTVlcFpHZ21qRlNNdnJ3S2F1Rk1QWFQ?oc=5
+- **摘要**：全球11月气温创历史新高，厄尔尼诺现象是主要驱动因素，标志着近期气候异常趋势严峻。
+- **分析**：该条目涉及【厄尔尼诺】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+**今日自动提取候选新词**
+
+- **生态**（出现 3 次）
+  - 上下文：《呼和浩特市“十五五”生态环境保护规划》正式印发 - 中国水网
+  - 上下文：第二轮第二批省生态环境保护督察全面完成督察进驻阶段工作-政务公开 - 青海省人民政府
+  - 上下文：孙志洋调研长江大保护和水生态环境治理工作：不断改善生态环境质量，加快建设人与自然和谐共生的美丽武汉 - 武汉市人民政府
+- **中国**（出现 3 次）
+  - 上下文：《呼和浩特市“十五五”生态环境保护规划》正式印发 - 中国水网
+  - 上下文：海内外专家学者在香港探讨气候变化与城市韧性 - 中国新闻网
+  - 上下文：食品中污染物和真菌毒素为何只能限量，不能要求“零检出”？ - 中国新闻网
+- **新闻网**（出现 3 次）
+  - 上下文：兰州大学极端天气与气候变化研究团队揭示海洋热浪通过大气阻塞“助燃”北欧热浪的机制 - 兰州大学新闻网
+  - 上下文：海内外专家学者在香港探讨气候变化与城市韧性 - 中国新闻网
+  - 上下文：食品中污染物和真菌毒素为何只能限量，不能要求“零检出”？ - 中国新闻网
+- **Next**（出现 2 次）
+  - 上下文：Next Year Will Be Hottest on Record, U.K. Weather Officials Say
+  - 上下文：Electrification: The Next Frontier in the Clean Energy Transition
+- **揭示**（出现 2 次）
+  - 上下文：小时尺度 ParFlow-CLM 集成水文模拟揭示气候变化重组中欧源头集水区地下水补给的季节时序 - 生物通
+  - 上下文：兰州大学极端天气与气候变化研究团队揭示海洋热浪通过大气阻塞“助燃”北欧热浪的机制 - 兰州大学新闻网
+- **record**（出现 2 次）
+  - 上下文：Climate change exacerbated the record-breaking 2022 and 2025 fire weather episodes in Spain
+  - 上下文：Why Met office scientists 'truly shocked' by record 2027 heat forecast
+- **第二批**（出现 2 次）
+  - 上下文：第二轮第二批省生态环境保护督察全面完成督察进驻阶段工作-政务公开 - 青海省人民政府
+  - 上下文：深圳市生态环境局关于深圳市深化近零碳排放区第二批试点项目名单的公示 - 深圳政府在线
+- **drivers**（出现 2 次）
+  - 上下文：Water-related conflicts: trends and drivers, 2010-2024
+  - 上下文：Fresh leachate as an overlooked organic micropollutant pathway amid China’s waste-to-energy transition: nationwide occurrence, heterogeneity drivers, and downstream implications
+- **heat**（出现 2 次）
+  - 上下文：Why Met office scientists 'truly shocked' by record 2027 heat forecast
+  - 上下文：How humpback whales beat the heat in tropical waters
+- **carbon**（出现 2 次）
+  - 上下文：Brazil’s climate targets impaired by the potential cessation of the Amazon carbon sink
+  - 上下文：In-situ sludge fermentation drives a carbon-sulfur-nitrogen metabolic relay for simultaneous sulfate and nitrate removal
+- **在线**（出现 2 次）
+  - 上下文：深圳市生态环境局关于深圳市深化近零碳排放区第二批试点项目名单的公示 - 深圳政府在线
+  - 上下文：溶洞天坑山谷污染问题，湖南整治得怎么样了 - 华声在线
+
+---
+

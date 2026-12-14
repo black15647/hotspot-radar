@@ -1,0 +1,541 @@
+{
+  "report_date": "2026-12-14",
+  "site_name": "环境学子雷达",
+  "total_items": 20,
+  "snapshot_items": 10,
+  "category_stats": {
+    "气候变化": {
+      "count": 5,
+      "total_heat": 375.3
+    },
+    "环境政策": {
+      "count": 1,
+      "total_heat": 80.5
+    },
+    "生态环境": {
+      "count": 6,
+      "total_heat": 428.4
+    },
+    "水处理": {
+      "count": 5,
+      "total_heat": 355.7
+    },
+    "污染治理": {
+      "count": 2,
+      "total_heat": 141.8
+    },
+    "其他": {
+      "count": 1,
+      "total_heat": 56.5
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 25,
+  "failed_sources": 0,
+  "week_total_items": 175,
+  "week_new_keywords": 71,
+  "policy_ratio": 4.6,
+  "items": [
+    {
+      "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
+      "title_en": "Global fossil fuel emissions are finally falling, but there’s a catch",
+      "title_zh": "全球化石燃料排放量终于开始下降，但有一个问题",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+      "source": "ScienceDaily 环境科学",
+      "published": "2026-12-13T13:10:55+00:00",
+      "hotness": 81.7,
+      "score_v1": 19.34,
+      "score_v2": 81.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 8.3,
+        "topic_score": 8.3,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 28.03,
+        "base_max": 70.0,
+        "time_factor": 0.8467,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "ScienceDaily 环境科学",
+        "raw": 23.73,
+        "display_score": 81.7,
+        "display_mode": "absolute"
+      },
+      "summary": "预计2026年全球化石燃料排放量将下降，但土地利用变化导致的排放量上升正使二氧化碳总排放量进一步攀升。科学家表示，迅速发展的清洁能源技术有望扭转这一趋势，使世界更接近一个关键的气候转折点。",
+      "analysis": "",
+      "topic_tags": [
+        "化石燃料排放",
+        "全球排放",
+        "温室气体减排"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "清洁能源"
+      ]
+    },
+    {
+      "title": "青海省第二轮第三批生态环境保护例行督察全面启动-政务公开 - 青海省人民政府",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xSHVoSk90a3lacG5UTXFYdjY4T2ZGTVFtQzlOV3VwSndlc1hkR0lvb3ZyMGNnYjJqTkJEeHhUd3JQRERYTDRvMkVILWIweFk1ekliX3czVk1sZ1dTVkNZdmt6M0lmWTktSjlGRXR1NERodw?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-14T00:45:00+00:00",
+      "hotness": 80.5,
+      "score_v1": 34.06,
+      "score_v2": 80.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 9.61,
+        "topic_score": 13.4,
+        "topic_burst_score": 3.79,
+        "topic_burst_count": 3,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 35.21,
+        "base_max": 70.0,
+        "time_factor": 0.9821,
+        "density_factor": 0.65,
+        "density_note": "地方政务通稿",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "青海省人民政府",
+        "raw": 22.47,
+        "display_score": 80.5,
+        "display_mode": "absolute"
+      },
+      "summary": "青海省启动第二轮第三批生态环境保护例行督察，旨在深入排查环境问题，强化督察力度，推动生态环境保护工作取得新进展。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境保护例行督察"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护",
+        "督察"
+      ]
+    },
+    {
+      "title": "生态环境部应对气候变化司原一级巡视员孙桢：坚持多边主义，保护地球气候 - Sohu",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzNVMTFDRFN3OXRlSVo0OVpYNGxiVXkxMmw5aHlZUkVaUFZ5dlNiUlhCMzRweTllX2MxaGRMY3gxQm5HemNNbnN3cXJqRlR5amozdXNXX3JMWXVJYzdLdGRfX0txMGhjbkxfQ0trTkNWV2lfOVlvV0FCcjN3QnFKYTh6WVhGcHdjWDNONQ?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-12-13T14:40:14+00:00",
+      "hotness": 77.9,
+      "score_v1": 32.81,
+      "score_v2": 77.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 6.47,
+        "topic_score": 11.14,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 23.19,
+        "base_max": 70.0,
+        "time_factor": 0.8624,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Sohu",
+        "raw": 19.99,
+        "display_score": 77.9,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部原一级巡视员孙桢强调坚持多边主义应对气候变化，阐述了保护地球气候的国际合作重要性与具体路径。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境部"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "气候变化",
+        "生态环境"
+      ]
+    },
+    {
+      "title": "Restoring Britain’s lost rainforests could slash flood peaks by 40%",
+      "title_en": "Restoring Britain’s lost rainforests could slash flood peaks by 40%",
+      "title_zh": "恢复英国已消失的雨林，可将洪峰水位降低40%",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
+      "source": "ScienceDaily 环境科学",
+      "published": "2026-12-13T11:59:39+00:00",
+      "hotness": 77.7,
+      "score_v1": 15.06,
+      "score_v2": 77.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 8.0,
+        "base": 23.73,
+        "base_max": 70.0,
+        "time_factor": 0.8346,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "ScienceDaily 环境科学",
+        "raw": 19.8,
+        "display_score": 77.7,
+        "display_mode": "absolute"
+      },
+      "summary": "据利兹大学的一项开创性研究显示，恢复温带雨林可将下游洪峰水位降低多达40%。雨林中茂密的苔藓、蕨类和地衣层宛如巨大的天然海绵，能有效抵御极端降雨。",
+      "analysis": "",
+      "topic_tags": [
+        "洪水峰值"
+      ],
+      "category": "水处理",
+      "matched_keywords": []
+    },
+    {
+      "title": "气候变化下伊朗蒺藜生境分布与药用品质的集成评估：化学型多样性、环境驱动与生态位建模 - 生物通",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HeGRCZllyQUdzV1JtOXJ0LW5nZDd0QVpub05qTVlEbDhiZk9rZng2TDRKZ2xPS0l4TnpCTW13bTc2SHdMZldFd0RoSm51OWNlTkFOM05CRjloY0h4OHd4d2t2N2YyczFaV0xzcmNn?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-12-13T23:59:55+00:00",
+      "hotness": 77.5,
+      "score_v1": 27.76,
+      "score_v2": 77.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 3.45,
+        "topic_score": 8.11,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 20.16,
+        "base_max": 70.0,
+        "time_factor": 0.9723,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "生物通",
+        "raw": 19.6,
+        "display_score": 77.5,
+        "display_mode": "absolute"
+      },
+      "summary": "研究基于气候变化情景，评估伊朗蒺藜生境分布变化与药用品质关联，揭示化学成分多样性、环境驱动因子及生态位模型的空间规律。",
+      "analysis": "",
+      "topic_tags": [
+        "气候变化情景"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "贯彻落实省党代会精神丨持续擦亮生态底色 厚植绿色发展新优势 - 苏州新闻",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sZi1CblM1WmU3RE9IT180bjFsaHZYY1kxdTRMWGFGbFBkQjl3elM3SUZOTFJ6SDZiNFZEeGNNSlVycmZPSHRpTHJ0RTZCaUhXWFc5NU5DTXg3Xzk0Y3kxd1l3?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-14T01:01:32+00:00",
+      "hotness": 77.4,
+      "score_v1": 18.17,
+      "score_v2": 77.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 0.0,
+        "base": 19.81,
+        "base_max": 70.0,
+        "time_factor": 0.9857,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "苏州新闻",
+        "raw": 19.53,
+        "display_score": 77.4,
+        "display_mode": "absolute"
+      },
+      "summary": "苏州围绕省党代会精神，持续擦亮生态底色，通过生态保护与绿色发展举措，厚植经济社会高质量发展的绿色优势。",
+      "analysis": "",
+      "topic_tags": [
+        "生态保护",
+        "绿色发展"
+      ],
+      "category": "生态环境",
+      "matched_keywords": []
+    },
+    {
+      "title": "多种持久性有机污染物（POPs）共暴露与类风湿关节炎（RA）风险的关联及机制：PCB209与PBB153的优先贡献及氧化应激-炎症介导 - 生物通",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HY0duQUQwLTdWQnNoZ1hGUW14RG52RF9ScEt0S3BhVk5xbEVNU1FzaGx2ZlJyZUdMR2gzRi1LWHNhU1RzZDdsZUV1ekV6MERmQ0R2bEpHLVo3VWR6Z0dxLTZtbFVGaUdkTnNDUi13?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-12-13T23:57:12+00:00",
+      "hotness": 77.3,
+      "score_v1": 17.75,
+      "score_v2": 77.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 9.0,
+        "base": 20.05,
+        "base_max": 70.0,
+        "time_factor": 0.9717,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "生物通",
+        "raw": 19.48,
+        "display_score": 77.3,
+        "display_mode": "absolute"
+      },
+      "summary": "研究揭示多种持久性有机污染物共同暴露与类风湿关节炎风险的正相关关系，重点分析PCB209与PBB153的优先贡献及其通过氧化应激-炎症介导的潜在机制。",
+      "analysis": "",
+      "topic_tags": [
+        "持久性有机污染物"
+      ],
+      "category": "污染治理",
+      "matched_keywords": []
+    },
+    {
+      "title": "Climate change exacerbated the record-breaking 2022 and 2025 fire weather episodes in Spain",
+      "title_en": "Climate change exacerbated the record-breaking 2022 and 2025 fire weather episodes in Spain",
+      "title_zh": "气候变化加剧了2022年和2025年西班牙创纪录的火灾天气事件",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec57c",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-10T00:00:00+00:00",
+      "hotness": 73.8,
+      "score_v1": 21.17,
+      "score_v2": 73.8,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 3.45,
+        "topic_score": 8.11,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 38.11,
+        "base_max": 70.0,
+        "time_factor": 0.4342,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 16.55,
+        "display_score": 73.8,
+        "display_mode": "absolute"
+      },
+      "summary": "气候变化（CC）通过改变平均气候状态和加剧极端天气条件，正在改变全球火灾活动。 在西班牙，2022年和2025年的火灾季节均呈现干旱且前所未有的高温状况，与近二十年来最大的过火面积（分别为306 555公顷和393 079公顷）相吻合。 这些火灾事件伴随着高压系统和极端的火灾天气危险。本研究采用流类比归因方法，评估了气候变化对2022年和2025年西班牙大陆及巴利阿里群岛火灾天气指数（FWI）的影响。 研究结果表明，气候变化存在清晰且具有统计学意义的信号，导致该地区平均火灾风险最高上升了23%。 如果近期过去（1961–1992年）曾出现过类似的大气环流，与当前条件相比，2022年和2025年事件中超过临界FWI阈值的区域将分别缩小20%和26%。 针对各气象要素作用开展的敏感性实验表明，FWI上的气候变化信号主要由热力学变量的变化驱动。然而，两次事件背后的驱动因素存在显著差异。2022年FWI的气候变化信号主要由副热带高压脊条件下空气含水量的长期下降所驱动。 相反，2025年的气候变化信号主要源于与阻塞高压脊系统相关的变暖趋势，该趋势既直接作用于FWI，也通过相对湿度间接影响FWI。因此，不同的大气环流模式和过程导致了FWI的类似增幅。这些发现凸显了在归因于多变量复合指标时，采用受气流条件影响的方法的重要性。",
+      "analysis": "",
+      "topic_tags": [
+        "干旱",
+        "极端天气"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "Polyethylene derived DOM enhances dimethyl phthalate oxidation on goethite through interfacial redox reactions in drinking water systems",
+      "title_en": "Polyethylene derived DOM enhances dimethyl phthalate oxidation on goethite through interfacial redox reactions in drinking water systems",
+      "title_zh": "源自聚乙烯的DOM通过饮用水系统中的界面氧化还原反应，增强了二甲基邻苯二甲酸酯在针铁矿上的氧化作用",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0043135426021962?dgcid=rss_sd_all",
+      "source": "Water Research",
+      "published": "2026-12-12T02:05:06.620837+00:00",
+      "hotness": 71.3,
+      "score_v1": 16.35,
+      "score_v2": 71.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 7.09,
+        "topic_score": 7.09,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 0.0,
+        "base": 25.09,
+        "base_max": 70.0,
+        "time_factor": 0.5891,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Water Research",
+        "raw": 14.78,
+        "display_score": 71.3,
+        "display_mode": "absolute"
+      },
+      "summary": "研究揭示聚乙烯来源DOM在饮用水系统中通过界面氧化还原反应增强二甲基邻苯二甲酸酸氧化，影响有机污染物转化过程。",
+      "analysis": "",
+      "topic_tags": [
+        "饮用水系统"
+      ],
+      "category": "水处理",
+      "matched_keywords": [
+        "饮用水"
+      ]
+    },
+    {
+      "title": "Potentially toxic elements in food webs of China's coastal seas: machine learning reveals governing factors of bioaccumulation and trophodynamics",
+      "title_en": "Potentially toxic elements in food webs of China's coastal seas: machine learning reveals governing factors of bioaccumulation and trophodynamics",
+      "title_zh": "中国近海食物网中的潜在有毒元素：机器学习揭示生物富集与营养动力学的关键影响因素",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0043135426021949?dgcid=rss_sd_all",
+      "source": "Water Research",
+      "published": "2026-12-12T02:05:06.620837+00:00",
+      "hotness": 71.3,
+      "score_v1": 12.35,
+      "score_v2": 71.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 25.0,
+        "base_max": 70.0,
+        "time_factor": 0.5891,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Water Research",
+        "raw": 14.73,
+        "display_score": 71.3,
+        "display_mode": "absolute"
+      },
+      "summary": "机器学习分析揭示潜在有毒元素在中国沿海海洋食物网中的生物富集与营养级动力学规律，阐明生物累积关键因子。",
+      "analysis": "",
+      "topic_tags": [
+        "沿海海洋食物网",
+        "生物富集",
+        "机器学习"
+      ],
+      "category": "生态环境",
+      "matched_keywords": []
+    }
+  ]
+}

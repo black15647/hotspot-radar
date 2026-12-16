@@ -1,0 +1,553 @@
+{
+  "report_date": "2026-12-16",
+  "site_name": "环境学子雷达",
+  "total_items": 37,
+  "snapshot_items": 10,
+  "category_stats": {
+    "环境政策": {
+      "count": 1,
+      "total_heat": 90.2
+    },
+    "气候变化": {
+      "count": 14,
+      "total_heat": 1056.0
+    },
+    "污染治理": {
+      "count": 6,
+      "total_heat": 429.6
+    },
+    "生态环境": {
+      "count": 8,
+      "total_heat": 574.4
+    },
+    "科研学术": {
+      "count": 3,
+      "total_heat": 218.6
+    },
+    "水处理": {
+      "count": 3,
+      "total_heat": 224.8
+    },
+    "其他": {
+      "count": 2,
+      "total_heat": 138.9
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 26,
+  "failed_sources": 0,
+  "week_total_items": 185,
+  "week_new_keywords": 78,
+  "policy_ratio": 3.8,
+  "items": [
+    {
+      "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
+      "title_en": "US environment agency shutting down key tool to fight climate crisis and pollution",
+      "title_zh": "美国环保署将停用应对气候危机和污染的关键工具",
+      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
+      "source": "The Guardian Environment",
+      "published": "2026-12-15T16:00:01+00:00",
+      "hotness": 90.2,
+      "score_v1": 44.47,
+      "score_v2": 90.2,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 10.37,
+        "topic_score": 16.07,
+        "topic_burst_score": 5.7,
+        "topic_burst_count": 7,
+        "resonance_score": 8.76,
+        "info_score": 3.0,
+        "base": 40.56,
+        "base_max": 70.0,
+        "time_factor": 0.8926,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "The Guardian Environment",
+        "raw": 36.2,
+        "display_score": 90.2,
+        "display_mode": "absolute"
+      },
+      "summary": "研究人员、历史学家和活动人士呼吁美国环保署（EPA）撤销其“封存”庞大公共档案库的决定。美国环保署计划关闭一个庞大的公共档案库，该档案库记录了该机构数十年来制定的政策以及对环境灾害的应对措施。 这个可检索的数据库收录了1990年代至2010年代发布的超过11.6万份文件，将于12月31日从美国环保署网站上被清除。这些记录中许多在其他地方都无法找到，其中包括EPA的旧网页、关于气候危机区域影响的研究、全国各地“超级基金”污染场地（Superfund sites）的土壤采样记录、对3M公司在阿拉巴马州造成地下水污染事件的调查，以及该机构对英国石油公司（BP）漏油事件的应对措施。继续阅读……",
+      "analysis": "",
+      "topic_tags": [
+        "EPA",
+        "美国环保局",
+        "气候危机"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "气候变化",
+        "水污染",
+        "地下水"
+      ]
+    },
+    {
+      "title": "“We Are Now Living in Climate Change”: local solutions, record demand, and impact in 2026",
+      "title_en": "“We Are Now Living in Climate Change”: local solutions, record demand, and impact in 2026",
+      "title_zh": "“我们正身处气候变化之中”：地方解决方案、创纪录的需求以及2026年的影响",
+      "link": "https://www.adaptation-fund.org/we-are-now-living-in-climate-change-local-solutions-record-demand-and-impact-in-2026/",
+      "source": "Adaptation Fund",
+      "published": "2026-12-15T17:25:12+00:00",
+      "hotness": 86.6,
+      "score_v1": 39.99,
+      "score_v2": 86.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 7.18,
+        "topic_score": 12.88,
+        "topic_burst_score": 5.7,
+        "topic_burst_count": 7,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 32.93,
+        "base_max": 70.0,
+        "time_factor": 0.9089,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Adaptation Fund",
+        "raw": 29.93,
+        "display_score": 86.6,
+        "display_mode": "absolute"
+      },
+      "summary": "2026 is the year the world recognized that we will likely overshoot 1.5°C global warming. With people’s lives, livelihoods and the ecosystems and infrastructure they rely on threatened, investing in adaptation is increasingly vital. For nearly 20 years, the Adaptation Fund has pioneered direct access and locally led adaptation. These a[…] The post “We Are ”: local solutions, record demand, and impact in 2026 a",
+      "analysis": "",
+      "topic_tags": [
+        "1.5°C全球变暖"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化",
+        "生态系统"
+      ]
+    },
+    {
+      "title": "我校举办“适应气候变化战略中的地理学问题”专题研讨会 - 南京信息工程大学",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GZHZWck9KWjVFVllXVTM3Sklnd2Y0bVJuVUhjY3dsS2tEbXFYUWdkSEF1cV80dEFUNm82YVo1V2trTWQwWVEtZllhdl9ZMjAtLUpMVHNwSzFtdw?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-12-15T07:10:48+00:00",
+      "hotness": 81.9,
+      "score_v1": 29.43,
+      "score_v2": 81.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 3.45,
+        "topic_score": 9.15,
+        "topic_burst_score": 5.7,
+        "topic_burst_count": 7,
+        "resonance_score": 8.76,
+        "info_score": 4.0,
+        "base": 29.96,
+        "base_max": 70.0,
+        "time_factor": 0.8015,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "南京信息工程大学",
+        "raw": 24.01,
+        "display_score": 81.9,
+        "display_mode": "absolute"
+      },
+      "summary": "南京信息工程大学举办专题研讨会，聚焦气候变化战略下的地理学问题探讨。",
+      "analysis": "",
+      "topic_tags": [
+        "气候变化战略"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "A Notorious Pennsylvania Plastics Plant May Soon Be Allowed to Pollute Even More",
+      "title_en": "A Notorious Pennsylvania Plastics Plant May Soon Be Allowed to Pollute Even More",
+      "title_zh": "宾夕法尼亚州一家臭名昭著的塑料厂可能很快会被允许排放更多污染物",
+      "link": "https://e360.yale.edu/digest/monaca-ethane-plant",
+      "source": "Yale Environment 360",
+      "published": "2026-12-15T11:57:00+00:00",
+      "hotness": 81.3,
+      "score_v1": 15.39,
+      "score_v2": 81.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 3.0,
+        "base": 27.49,
+        "base_max": 70.0,
+        "time_factor": 0.8487,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "Yale Environment 360",
+        "raw": 23.33,
+        "display_score": 81.3,
+        "display_mode": "absolute"
+      },
+      "summary": "四年来，壳牌公司一直在宾夕法尼亚州西南部的一家大型工厂利用页岩气生产塑料颗粒，该工厂因空气污染问题已累计被处以数十次处罚。目前，州监管机构正考虑向该工厂颁发一份新许可证，这将实际上提高其排放限值。在 E360 上阅读更多内容 →",
+      "analysis": "",
+      "topic_tags": [
+        "废气排放"
+      ],
+      "category": "污染治理",
+      "matched_keywords": []
+    },
+    {
+      "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+      "title_en": "Testing finds microplastics in every water sample from Chesapeake Bay",
+      "title_zh": "检测发现切萨皮克湾的所有水样中均含有微塑料",
+      "link": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+      "source": "The Guardian Environment",
+      "published": "2026-12-14T13:00:52+00:00",
+      "hotness": 80.9,
+      "score_v1": 31.76,
+      "score_v2": 80.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 11.27,
+        "topic_score": 15.07,
+        "topic_burst_score": 3.79,
+        "topic_burst_count": 3,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 34.79,
+        "base_max": 70.0,
+        "time_factor": 0.6593,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "The Guardian Environment",
+        "raw": 22.94,
+        "display_score": 80.9,
+        "display_mode": "absolute"
+      },
+      "summary": "研究团队进行了检测，发现整个海湾及其河流和溪流中均存在微塑料污染。最新检测结果显示，过去两年从切萨皮克湾采集的每一份水样中都检测出了微塑料。切萨皮克湾流域居住着1800万人，他们从该湾及其河流、溪流中取水。 该地区拥有多样化的生态系统，从马里兰州北部延伸至弗吉尼亚州南部，全长约200英里（320公里），是世界上生产力最高的河口之一。 其咸淡水环境以牡蛎和蓝蟹等贝类而闻名，其中蓝蟹是推动当地6亿美元海产品产业的主要动力，该产业将捕捞的海产品销往世界各地。继续阅读...",
+      "analysis": "",
+      "topic_tags": [
+        "微塑料",
+        "水样"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "流域",
+        "微塑料",
+        "塑料污染",
+        "生态系统"
+      ]
+    },
+    {
+      "title": "Communicating links between extreme weather events and climate change: a scoping review",
+      "title_en": "Communicating links between extreme weather events and climate change: a scoping review",
+      "title_zh": "阐明极端天气事件与气候变化之间的联系：一项范围性综述",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aecaec",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-15T00:00:00+00:00",
+      "hotness": 80.3,
+      "score_v1": 30.58,
+      "score_v2": 80.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 3.45,
+        "topic_score": 9.15,
+        "topic_burst_score": 5.7,
+        "topic_burst_count": 7,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 30.15,
+        "base_max": 70.0,
+        "time_factor": 0.7388,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 22.28,
+        "display_score": 80.3,
+        "display_mode": "absolute"
+      },
+      "summary": "传播研究者和从业者正越来越多地探讨如何有效传达气候变化与极端天气事件之间的关联。本范围性综述综合了79篇相关文献的证据，其中包括58篇经同行评审的文献和21篇未经同行评审的文献。 最常被推荐的策略包括：信息表述清晰简明、运用可视化手段、使信息具体化并具有个人相关性，以及借助气象播报员等值得信赖的信息传播者。现有研究详细阐明了可视化、措辞和框架如何影响公众理解，同时也日益关注极端事件归因的传播。然而，仍存在关键研究空白。 大多数研究是在美国、加拿大和西欧开展的，而来自其他更易受影响地区的证据则十分有限。很少有研究考察行为结果、将决策者作为目标受众，或测试更广泛的信息传递者，例如应急救援人员、卫生专业人员或受极端天气影响的个人。 弥合这些空白对于改进沟通至关重要，这种沟通不仅要传递信息，更要推动行动。我们在结尾提出了一些战略规划问题，以帮助在就气候变化和极端天气进行沟通时最大限度地提高效果。",
+      "analysis": "",
+      "topic_tags": [
+        "极端天气事件"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "气候变化适应机制中的物种迁移：美国《濒危物种法案》（ESA）所列物种的迁移绩效与潜力评估 - 生物通",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZS0ppVmszQm94VzhTRjdJNVNaNGkzSl8zWHcxN3FHVzlOblhETVg5c2FfVkNSOW0tOE5VMDZqNFUtQmdnNC1tYmJtelQ0U2xYRW1Lc2hzOS00anYzb3hHMXRjdmhJQy1abWhyWG93?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-12-15T23:57:26+00:00",
+      "hotness": 79.0,
+      "score_v1": 34.31,
+      "score_v2": 79.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 3.45,
+        "topic_score": 9.15,
+        "topic_burst_score": 5.7,
+        "topic_burst_count": 7,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 21.2,
+        "base_max": 70.0,
+        "time_factor": 0.9904,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "生物通",
+        "raw": 21.0,
+        "display_score": 79.0,
+        "display_mode": "absolute"
+      },
+      "summary": "评估美国《濒危物种法案》所列物种在气候变化适应机制中的迁移绩效与潜力。",
+      "analysis": "",
+      "topic_tags": [
+        "美国濒危物种法案",
+        "物种迁移",
+        "气候变化适应"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "利用渗坑排放水污染物等多项环境违法，淮北昌农农牧食品有限公司被罚91.61万元 - 半岛网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WaENLb2VmV2g3OGxjekVxQWJWbWZyanRMTVVsSXp0azdvc3l6TkVKT21jODdKTnlqYk5hVTBWaGs0X2tVNWhMUGNGQi1kV3RQOW9qc2JINEVZcmVf?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-12-15T06:32:00+00:00",
+      "hotness": 78.9,
+      "score_v1": 19.3,
+      "score_v2": 78.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 6.83,
+        "topic_score": 9.19,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 9.0,
+        "base": 26.24,
+        "base_max": 70.0,
+        "time_factor": 0.7955,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "半岛网",
+        "raw": 20.87,
+        "display_score": 78.9,
+        "display_mode": "absolute"
+      },
+      "summary": "淮北昌农公司因利用渗坑排放水污染物等多项环境违法行为，被罚款91.61万元。",
+      "analysis": "",
+      "topic_tags": [
+        "渗坑排放水污染物",
+        "环境违法"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "水污染"
+      ]
+    },
+    {
+      "title": "AI data centres must account for seasonal water stress",
+      "title_en": "AI data centres must account for seasonal water stress",
+      "title_zh": "人工智能数据中心必须考虑季节性水资源短缺问题",
+      "link": "https://www.nature.com/articles/d41586-026-04087-8",
+      "source": "Nature",
+      "published": "2026-12-15T00:00:00+00:00",
+      "hotness": 78.7,
+      "score_v1": 14.58,
+      "score_v2": 78.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 28.0,
+        "base_max": 70.0,
+        "time_factor": 0.7388,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Nature",
+        "raw": 20.69,
+        "display_score": 78.7,
+        "display_mode": "absolute"
+      },
+      "summary": "《自然》杂志， 人工智能数据中心必须考虑季节性水资源压力",
+      "analysis": "",
+      "topic_tags": [
+        "人工智能数据中心",
+        "季节性水资源压力",
+        "水资源管理"
+      ],
+      "category": "科研学术",
+      "matched_keywords": []
+    },
+    {
+      "title": "Structuring decision-making for systemic climate-financial risk",
+      "title_en": "Structuring decision-making for systemic climate-financial risk",
+      "title_zh": "构建应对系统性气候金融风险的决策框架",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aebcfc",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-15T00:00:00+00:00",
+      "hotness": 78.7,
+      "score_v1": 14.58,
+      "score_v2": 78.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 28.0,
+        "base_max": 70.0,
+        "time_factor": 0.7388,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 20.69,
+        "display_score": 78.7,
+        "display_mode": "absolute"
+      },
+      "summary": "气候物理风险是金融体系中的一项脆弱性来源，但现有的风险计量方法难以将其转化为与决策相关的指标，这反映出气候风险的演变方式与金融风险的评估方式之间存在脱节。 基于研讨会以及对35位金融与风险专业人士（其中33位来自一家大型金融机构，2位来自一家全球性保险经纪公司）的访谈，我们识别出六个相互作用的风险领域，物理气候风险正是通过这些领域层层传递并最终导致信贷损失，从而在常规实践失效之处形成决策瓶颈。 通过整合故事线和动态适应路径，我们构建了一个定性-分析框架，使决策能够在这些瓶颈中继续推进。情景分析和压力测试仅估算特定未来情景下的损失，而本文构建的故事线则追踪了风险如何通过保险公司、家庭、监管机构以及金融机构自身的反应，最终波及投资组合。 这些路径指明了应监测哪些信号以及何时应重新考虑行动，并将风险偏好组织为一系列有条件的行动序列。 由于气候金融风险的影响既无历史先例，也与违约缺乏稳健的关联，且会在相互作用的领域中逐渐显现且往往难以察觉，并因其自身行动引发的反应而反作用于机构本身，因此，气候金融风险不仅是测量问题，同样也是决策结构和适应性治理的问题。",
+      "analysis": "",
+      "topic_tags": [
+        "气候风险",
+        "系统性风险"
+      ],
+      "category": "气候变化",
+      "matched_keywords": []
+    }
+  ]
+}

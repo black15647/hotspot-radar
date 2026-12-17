@@ -1,0 +1,556 @@
+{
+  "report_date": "2026-12-17",
+  "site_name": "环境学子雷达",
+  "total_items": 32,
+  "snapshot_items": 10,
+  "category_stats": {
+    "气候变化": {
+      "count": 10,
+      "total_heat": 741.1
+    },
+    "污染治理": {
+      "count": 2,
+      "total_heat": 151.8
+    },
+    "生态环境": {
+      "count": 7,
+      "total_heat": 520.9
+    },
+    "能源与碳中和": {
+      "count": 1,
+      "total_heat": 79.6
+    },
+    "科研学术": {
+      "count": 3,
+      "total_heat": 227.2
+    },
+    "环境政策": {
+      "count": 2,
+      "total_heat": 143.1
+    },
+    "水处理": {
+      "count": 3,
+      "total_heat": 213.0
+    },
+    "其他": {
+      "count": 4,
+      "total_heat": 259.8
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 26,
+  "failed_sources": 0,
+  "week_total_items": 194,
+  "week_new_keywords": 84,
+  "policy_ratio": 4.1,
+  "items": [
+    {
+      "title": "Urban methane emissions in the United States: observing 48 cities from 2020–2025 with a space-based approach",
+      "title_en": "Urban methane emissions in the United States: observing 48 cities from 2020–2025 with a space-based approach",
+      "title_zh": "美国城市甲烷排放：2020–2025年基于空间观测方法对48个城市的监测",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aecc5d",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-17T00:00:00+00:00",
+      "hotness": 91.5,
+      "score_v1": 41.27,
+      "score_v2": 91.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 10.09,
+        "topic_score": 15.28,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 45.28,
+        "base_max": 70.0,
+        "time_factor": 0.8646,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 39.15,
+        "display_score": 91.5,
+        "display_mode": "absolute"
+      },
+      "summary": "城市中心将全球大部分人口集中在较小的地理区域内，因此是甲烷减排工作的重点目标。尽管如此，许多城市对其甲烷排放量几乎没有或根本没有基于观测数据的评估。 在本研究中，我们量化了2020年至2025年间美国人口最多的48个城市中心的甲烷排放量，这些城市的人口规模从纽约市的1900多万到新奥尔良大都市区的不足100万不等。 观测到的城市甲烷排放率基于“对流层监测仪器”（TROPOspheric Monitoring Instrument）获取的卫星甲烷和一氧化碳反演数据，并采用示踪剂-示踪剂方法计算得出。 总体而言，本研究中的48个大都市区约占美国总人口的44%，约占美国年度人为甲烷排放总量的11%–12%。 我们发现，观测估计值与美国环境保护署的网格化温室气体清单之间吻合良好，但东部城市地区除外，该地区的报告排放量被低估了。 多线性分析进一步表明，各区域特有的参数可解释高达一半的观测到的区域排放变异性，这与东部和中西部以天然气为主要来源、西部以垃圾填埋场为主要来源的情况一致。 与以往关于城市二氧化碳排放的文献不同，我们发现城市甲烷排放量通常与人口成正比，且按人均计算时与人口密度呈恒定关系，但人均排放量在各地区之间存在差异。城市人口密度的增加似乎并不会降低人均甲烷排放量。",
+      "analysis": "",
+      "topic_tags": [
+        "甲烷排放"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "碳排放",
+        "温室气体",
+        "环境保护"
+      ]
+    },
+    {
+      "title": "生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国日报网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxcS1JN0dJZlVwX3ItRG9TdW9OMWp5XzRZZk9NeURvRVpkbkxtZ1ZjYUhWWm9kX3E0WUl4WmJCXzJ2NC0zMmY4X1ZlSXRfTGloUUl0cU5tVXp4Zkg3YmNCZFJSdThPblI1YnptUVM5cHpvZndqNUFtdkVIbFo?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-17T00:48:07+00:00",
+      "hotness": 87.5,
+      "score_v1": 33.08,
+      "score_v2": 87.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.22,
+        "topic_score": 10.04,
+        "topic_burst_score": 5.82,
+        "topic_burst_count": 8,
+        "resonance_score": 8.76,
+        "info_score": 9.0,
+        "base": 35.85,
+        "base_max": 70.0,
+        "time_factor": 0.8733,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "中国日报网",
+        "raw": 31.3,
+        "display_score": 87.5,
+        "display_mode": "absolute"
+      },
+      "summary": "",
+      "analysis": "",
+      "topic_tags": [
+        "移动源污染物",
+        "排放总量下降"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "Unpacking downward adjustments in emission and temperature projections in the decade after the Paris Agreement",
+      "title_en": "Unpacking downward adjustments in emission and temperature projections in the decade after the Paris Agreement",
+      "title_zh": "深入解析《巴黎协定》签署后十年间排放量和气温预测的下调情况",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aecb84",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-17T00:00:00+00:00",
+      "hotness": 85.7,
+      "score_v1": 23.27,
+      "score_v2": 85.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 5.78,
+        "topic_score": 8.14,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 33.14,
+        "base_max": 70.0,
+        "time_factor": 0.8646,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 28.65,
+        "display_score": 85.7,
+        "display_mode": "absolute"
+      },
+      "summary": "《巴黎协定》的自下而上架构引发了一系列研究，旨在追踪能源和气候政策的发展及其在实现全球目标方面的综合影响。 分析这些基于模型的场景在过去十年中的演变，可为改进定量评估提供宝贵见解，但庞大的场景数据库因构成变化、场景设置不一致以及更新频率较低，使得跨时期比较变得复杂。 在此，我们利用过去十年间一系列每年更新的基于模型的评估——即欧盟委员会发布的《全球能源与气候展望》（GECO）——该评估基于一致的方法论框架和法定现行政策情景的理论依据，以揭示各国及各行业排放预测结果及其驱动因素的关键趋势。 我们的分析表明，过去十年间，日益雄心勃勃的气候政策以及关键减排技术成本的降低，持续降低了预测排放量和本世纪末的温度。本世纪末的温度预测值已从3.5 °C（2015年的预测）降至2.6 °C （2024年），这主要归因于化石能源相关二氧化碳排放量的降低，在0.88 °C的温差中贡献了0.74 °C。此外，总温差中的0.56 °C源于自《GECO 2019》以来的预测变化。 化石能源相关二氧化碳排放量预测的下降，源于经济活动增速放缓以及能源供应碳强度的降低，这得益于电力行业更快的脱碳进程，以及交通和建筑行业更强劲的电气化进程。 中国是预计排放量绝对降幅最大的地区；然而，由于实施了更严格的气候政策，欧洲的相对降幅更大。这一演变反映了重要的进展，但距离实现《巴黎协定》的目标仍有差距。",
+      "analysis": "",
+      "topic_tags": [
+        "巴黎协定",
+        "温室气体排放",
+        "气候模型"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "碳排放"
+      ]
+    },
+    {
+      "title": "压实生态环境保护责任， 虹口区政府党组召开扩大会议2026-12-17 - 上海市人民政府",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXlXdVFPNEtVM1YyYjA4NDlzNFVaMldieldFV0RVeXNSOGRJZTVaSzlWUGFaV3JOR294ZE1sQmQyR0JwZGZraEp2a0I3OXRyUC1rUW05elhZVlY1TWdpaDdVVC1vcjFnZExsMy0tcDZDUld3U2czLVRyNHhXWlMzSW1NQmkwMVNHSGc?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-17T03:33:55+00:00",
+      "hotness": 81.5,
+      "score_v1": 45.87,
+      "score_v2": 81.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 7.11,
+        "topic_score": 12.93,
+        "topic_burst_score": 5.82,
+        "topic_burst_count": 8,
+        "resonance_score": 0.0,
+        "info_score": 5.0,
+        "base": 25.98,
+        "base_max": 70.0,
+        "time_factor": 0.9043,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "上海市人民政府",
+        "raw": 23.5,
+        "display_score": 81.5,
+        "display_mode": "absolute"
+      },
+      "summary": "",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境保护责任"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护"
+      ]
+    },
+    {
+      "title": "Have fire exclusion and land use shifted aboveground biomass outside historical ranges across a fire-prone forest region?",
+      "title_en": "Have fire exclusion and land use shifted aboveground biomass outside historical ranges across a fire-prone forest region?",
+      "title_zh": "在易发生火灾的森林区域内，防火措施和土地利用是否导致地上生物量超出了历史分布范围？",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aecd96",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-17T00:00:00+00:00",
+      "hotness": 80.8,
+      "score_v1": 21.27,
+      "score_v2": 80.8,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 5.34,
+        "topic_score": 5.34,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 26.34,
+        "base_max": 70.0,
+        "time_factor": 0.8646,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 22.77,
+        "display_score": 80.8,
+        "display_mode": "absolute"
+      },
+      "summary": "围绕易发生火灾的森林管理的一个主要问题是：一个世纪以来的防火措施及其他土地利用方式，究竟是增加了还是减少了相对于历史水平的碳储量。我们试图针对美国华盛顿州内陆针叶混交林对此问题提供答案。 我们采用状态-转换模拟模型，估算了历史自然扰动模式下森林状况类别的可能分布，并将由此得出的全景观地上活树生物量（以下简称“生物量”）与当代估算值进行了比较。 在干性森林和湿性森林类型中（代表华盛顿州东部约220万公顷的森林），当代生物量估计值分别位于模拟历史中位数的3%和6%范围内，这表明景观范围内的生物量与其历史范围相比，并未发生显著的净变化。 当代生物量与历史生物量之间的这种一致性，可归因于大径木数量的减少（推测是由于采伐和自然扰动所致）与小径木密度的增加（推测是由于防火措施所致）之间的平衡。 我们还证明，那些具有独特近期管理或扰动历史的小范围区域，其生物量水平可能与历史中位数水平存在显著差异，即使整体区域景观——其平滑了局部变异——仍保持在接近历史水平。 从大尺度来看，这些发现并不一定意味着历史与当前生物量水平之间存在长期或永久的平衡。相反，它们突显了在保持景观活树碳储量处于由活跃火灾制度驱动的历史范围内的同时，仍有余地去追求一系列目标，例如抗扰韧性、木材生产和/或生物多样性。 这种短期内的管理灵活性，通过将生物量转向低密度、大树种来促进韧性——同时将树木生物量/碳维持在与历史和当前情况相一致的可持续范围内——",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生物多样性"
+      ]
+    },
+    {
+      "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+      "title_en": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+      "title_zh": "2025年洛杉矶野火过后，检测出高浓度的“永久性化学物质”",
+      "link": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+      "source": "The Guardian Environment",
+      "published": "2026-12-16T14:42:15+00:00",
+      "hotness": 79.6,
+      "score_v1": 17.76,
+      "score_v2": 79.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 7.14,
+        "topic_score": 7.14,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 8.0,
+        "base": 27.86,
+        "base_max": 70.0,
+        "time_factor": 0.774,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "The Guardian Environment",
+        "raw": 21.57,
+        "display_score": 79.6,
+        "display_mode": "absolute"
+      },
+      "summary": "哈佛大学研究人员的一项研究发现，从居民家中采集的样本中“潜在有毒”的PFA含量偏高。哈佛大学研究人员主导的一项新研究发现，在2025年1月洛杉矶野火发生后的几周内，从受灾最严重地区内外居民家中采集的土壤和灰烬样本中，“潜在有毒”的 Pfas（通常被称为“永久性化学物质”）的浓度升高。这项于周二发表的新研究由哈佛大学陈曾熙公共卫生学院和哈佛大学约翰·A·保尔森工程与应用科学学院（哈佛SEAS）的研究人员牵头完成。 继续阅读...",
+      "analysis": "",
+      "topic_tags": [
+        "forever chemicals",
+        "Los Angeles wildfires",
+        "water contamination"
+      ],
+      "category": "能源与碳中和",
+      "matched_keywords": [
+        "新污染物"
+      ]
+    },
+    {
+      "title": "Gene-editing animal study retracted following death of child",
+      "title_en": "Gene-editing animal study retracted following death of child",
+      "title_zh": "因一名儿童死亡，一项基因编辑动物研究被撤回",
+      "link": "https://www.nature.com/articles/d41586-026-04134-4",
+      "source": "Nature",
+      "published": "2026-12-17T00:00:00+00:00",
+      "hotness": 79.6,
+      "score_v1": 17.27,
+      "score_v2": 79.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 25.0,
+        "base_max": 70.0,
+        "time_factor": 0.8646,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Nature",
+        "raw": 21.62,
+        "display_score": 79.6,
+        "display_mode": "absolute"
+      },
+      "summary": "因一名儿童死亡，一项基因编辑动物研究被撤回",
+      "analysis": "",
+      "topic_tags": [
+        "动物研究"
+      ],
+      "category": "科研学术",
+      "matched_keywords": []
+    },
+    {
+      "title": "Recent armed conflict disrupts atmospheric climate monitoring",
+      "title_en": "Recent armed conflict disrupts atmospheric climate monitoring",
+      "title_zh": "近期发生的武装冲突扰乱了大气气候监测工作",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aecd99",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-17T00:00:00+00:00",
+      "hotness": 79.6,
+      "score_v1": 17.27,
+      "score_v2": 79.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 25.0,
+        "base_max": 70.0,
+        "time_factor": 0.8646,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 21.62,
+        "display_score": 79.6,
+        "display_mode": "absolute"
+      },
+      "summary": "近期发生的武装冲突扰乱了大气气候监测工作",
+      "analysis": "",
+      "topic_tags": [
+        "大气气候监测"
+      ],
+      "category": "气候变化",
+      "matched_keywords": []
+    },
+    {
+      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "title_en": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "title_zh": "研究发现，美国新建的燃气动力数据中心产生的排放量可能相当于德国全年的排放总量",
+      "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "source": "The Guardian Environment",
+      "published": "2026-12-16T11:01:36+00:00",
+      "hotness": 79.0,
+      "score_v1": 19.15,
+      "score_v2": 79.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 6.13,
+        "topic_score": 8.49,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 28.21,
+        "base_max": 70.0,
+        "time_factor": 0.7427,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "The Guardian Environment",
+        "raw": 20.96,
+        "display_score": 79.0,
+        "display_mode": "absolute"
+      },
+      "summary": "为满足人工智能数据中心日益增长的能源需求，计划建设至少130座燃气电厂， 每年可能排放8.64亿吨温室气体。一项最新分析显示，美国数据中心建设速度飞快，将新增至少130座燃气发电厂，其排放的导致全球变暖的污染物总量将相当于加拿大或德国的排放量。根据“环境诚信项目”（EIP）对规划项目的统计，为服务人工智能行业而迅猛增长的数据中心将需要多达191吉瓦的新发电能力。继续阅读...",
+      "analysis": "",
+      "topic_tags": [
+        "美国数据中心",
+        "天然气发电厂",
+        "温室气体排放"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [
+        "温室气体"
+      ]
+    },
+    {
+      "title": "构建统一生态环境数据底座 培育高质量数据集——以数据与AI大模型双轮驱动生态环境智慧大脑建设 - 北京市人民政府门户网站",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iQkczXzctYU5pWVp6R1VfallOdGlIWWRvUC1LZF9IY1hLa1FSelBVcm9ubndzaTg5dHJ6eTMwNmRLRXo2T2tMNHNxTlVmaTJ0NWI0RFJ3ZW1CcHk4cUs4VkJ4azVzX1AtcHI2WkowUUVCY1RE?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-17T02:25:00+00:00",
+      "hotness": 77.6,
+      "score_v1": 33.53,
+      "score_v2": 77.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.22,
+        "topic_score": 10.04,
+        "topic_burst_score": 5.82,
+        "topic_burst_count": 8,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 22.09,
+        "base_max": 70.0,
+        "time_factor": 0.8912,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "北京市人民政府门户网站",
+        "raw": 19.68,
+        "display_score": 77.6,
+        "display_mode": "absolute"
+      },
+      "summary": "北京市构建统一生态环境数据底座，培育高质量数据集，以数据与AI大模型双轮驱动生态环境智慧大脑建设。",
+      "analysis": "",
+      "topic_tags": [
+        "统一生态环境数据底座",
+        "高质量数据集",
+        "AI大模型"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    }
+  ]
+}

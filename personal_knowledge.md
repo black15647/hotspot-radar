@@ -15249,3 +15249,147 @@
 
 ---
 
+## 2026-12-17
+
+**今日高频关键词**：`#水源病原菌监测` `#环境保护工作` `#生态环境` `#生态环境数据底座` `#环境保护`
+
+**今日 Top10 热点**
+
+### 1. Urban methane emissions in the United States: observing 48 cities from 2020–2025 with a space-based approach
+- **来源**：Environmental Research Letters
+- **热度**：91.5
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aecc5d
+- **摘要**：城市中心将全球大部分人口集中在较小的地理区域内，因此是甲烷减排工作的重点目标。尽管如此，许多城市对其甲烷排放量几乎没有或根本没有基于观测数据的评估。 在本研究中，我们量化了2020年至2025年间美国人口最多的48个城市中心的甲烷排放量，这些城市的人口规模从纽约市的1900多万到新奥尔良大都市区的不足100万不等。 观测到的城市甲烷排放率基于“对流层监测仪器”（TROPOspheric Monitoring Instrument）获取的卫星甲烷和一氧化碳反演数据，并采用示踪剂-示踪剂方法计算得出。 总体而言，本研究中的48个大都市区约占美国总人口的44%，约占美国年度人为甲烷排放总量的11%–12%。 我们发现，观测估计值与美国环境保护署的网格化温室气体清单之间吻合良好，但东部城市地区除外，该地区的报告排放量被低估了。 多线性分析进一步表明，各区域特有的参数可解释高达一半的观测到的区域排放变异性，这与东部和中西部以天然气为主要来源、西部以垃圾填埋场为主要来源的情况一致。 与以往关于城市二氧化碳排放的文献不同，我们发现城市甲烷排放量通常与人口成正比，且按人均计算时与人口密度呈恒定关系，但人均排放量在各地区之间存在差异。城市人口密度的增加似乎并不会降低人均甲烷排放量。
+- **分析**：该条目涉及【甲烷排放】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 2. 生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国日报网
+- **来源**：Google News 生态环境
+- **热度**：87.5
+- **链接**：https://news.google.com/rss/articles/CBMifEFVX3lxTFAxcS1JN0dJZlVwX3ItRG9TdW9OMWp5XzRZZk9NeURvRVpkbkxtZ1ZjYUhWWm9kX3E0WUl4WmJCXzJ2NC0zMmY4X1ZlSXRfTGloUUl0cU5tVXp4Zkg3YmNCZFJSdThPblI1YnptUVM5cHpvZndqNUFtdkVIbFo?oc=5
+- **分析**：该条目涉及【移动源污染物】话题，因来源较权威且发布时间较新，热度上升。
+
+### 3. Unpacking downward adjustments in emission and temperature projections in the decade after the Paris Agreement
+- **来源**：Environmental Research Letters
+- **热度**：85.7
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aecb84
+- **摘要**：《巴黎协定》的自下而上架构引发了一系列研究，旨在追踪能源和气候政策的发展及其在实现全球目标方面的综合影响。 分析这些基于模型的场景在过去十年中的演变，可为改进定量评估提供宝贵见解，但庞大的场景数据库因构成变化、场景设置不一致以及更新频率较低，使得跨时期比较变得复杂。 在此，我们利用过去十年间一系列每年更新的基于模型的评估——即欧盟委员会发布的《全球能源与气候展望》（GECO）——该评估基于一致的方法论框架和法定现行政策情景的理论依据，以揭示各国及各行业排放预测结果及其驱动因素的关键趋势。 我们的分析表明，过去十年间，日益雄心勃勃的气候政策以及关键减排技术成本的降低，持续降低了预测排放量和本世纪末的温度。本世纪末的温度预测值已从3.5 °C（2015年的预测）降至2.6 °C （2024年），这主要归因于化石能源相关二氧化碳排放量的降低，在0.88 °C的温差中贡献了0.74 °C。此外，总温差中的0.56 °C源于自《GECO 2019》以来的预测变化。 化石能源相关二氧化碳排放量预测的下降，源于经济活动增速放缓以及能源供应碳强度的降低，这得益于电力行业更快的脱碳进程，以及交通和建筑行业更强劲的电气化进程。 中国是预计排放量绝对降幅最大的地区；然而，由于实施了更严格的气候政策，欧洲的相对降幅更大。这一演变反映了重要的进展，但距离实现《巴黎协定》的目标仍有差距。
+- **分析**：该条目涉及【巴黎协定】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 4. 压实生态环境保护责任， 虹口区政府党组召开扩大会议2026-12-17 - 上海市人民政府
+- **来源**：Google News 环境保护
+- **热度**：81.5
+- **链接**：https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXlXdVFPNEtVM1YyYjA4NDlzNFVaMldieldFV0RVeXNSOGRJZTVaSzlWUGFaV3JOR294ZE1sQmQyR0JwZGZraEp2a0I3OXRyUC1rUW05elhZVlY1TWdpaDdVVC1vcjFnZExsMy0tcDZDUld3U2czLVRyNHhXWlMzSW1NQmkwMVNHSGc?oc=5
+- **分析**：该条目涉及【生态环境保护责任】话题，因来源较权威且发布时间较新，热度上升。
+
+### 5. Have fire exclusion and land use shifted aboveground biomass outside historical ranges across a fire-prone forest region?
+- **来源**：Environmental Research Letters
+- **热度**：80.8
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aecd96
+- **摘要**：围绕易发生火灾的森林管理的一个主要问题是：一个世纪以来的防火措施及其他土地利用方式，究竟是增加了还是减少了相对于历史水平的碳储量。我们试图针对美国华盛顿州内陆针叶混交林对此问题提供答案。 我们采用状态-转换模拟模型，估算了历史自然扰动模式下森林状况类别的可能分布，并将由此得出的全景观地上活树生物量（以下简称“生物量”）与当代估算值进行了比较。 在干性森林和湿性森林类型中（代表华盛顿州东部约220万公顷的森林），当代生物量估计值分别位于模拟历史中位数的3%和6%范围内，这表明景观范围内的生物量与其历史范围相比，并未发生显著的净变化。 当代生物量与历史生物量之间的这种一致性，可归因于大径木数量的减少（推测是由于采伐和自然扰动所致）与小径木密度的增加（推测是由于防火措施所致）之间的平衡。 我们还证明，那些具有独特近期管理或扰动历史的小范围区域，其生物量水平可能与历史中位数水平存在显著差异，即使整体区域景观——其平滑了局部变异——仍保持在接近历史水平。 从大尺度来看，这些发现并不一定意味着历史与当前生物量水平之间存在长期或永久的平衡。相反，它们突显了在保持景观活树碳储量处于由活跃火灾制度驱动的历史范围内的同时，仍有余地去追求一系列目标，例如抗扰韧性、木材生产和/或生物多样性。 这种短期内的管理灵活性，通过将生物量转向低密度、大树种来促进韧性——同时将树木生物量/碳维持在与历史和当前情况相一致的可持续范围内——
+- **分析**：该条目涉及【生态环境】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 6. High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires
+- **来源**：The Guardian Environment
+- **热度**：79.6
+- **链接**：https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study
+- **摘要**：哈佛大学研究人员的一项研究发现，从居民家中采集的样本中“潜在有毒”的PFA含量偏高。哈佛大学研究人员主导的一项新研究发现，在2025年1月洛杉矶野火发生后的几周内，从受灾最严重地区内外居民家中采集的土壤和灰烬样本中，“潜在有毒”的 Pfas（通常被称为“永久性化学物质”）的浓度升高。这项于周二发表的新研究由哈佛大学陈曾熙公共卫生学院和哈佛大学约翰·A·保尔森工程与应用科学学院（哈佛SEAS）的研究人员牵头完成。 继续阅读...
+- **分析**：该条目涉及【forever chemicals】话题，因来源权威性高，热度上升。
+
+### 7. Gene-editing animal study retracted following death of child
+- **来源**：Nature
+- **热度**：79.6
+- **链接**：https://www.nature.com/articles/d41586-026-04134-4
+- **摘要**：因一名儿童死亡，一项基因编辑动物研究被撤回
+- **分析**：该条目涉及【动物研究】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 8. Recent armed conflict disrupts atmospheric climate monitoring
+- **来源**：Environmental Research Letters
+- **热度**：79.6
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aecd99
+- **摘要**：近期发生的武装冲突扰乱了大气气候监测工作
+- **分析**：该条目涉及【大气气候监测】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 9. New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds
+- **来源**：The Guardian Environment
+- **热度**：79.0
+- **链接**：https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany
+- **摘要**：为满足人工智能数据中心日益增长的能源需求，计划建设至少130座燃气电厂， 每年可能排放8.64亿吨温室气体。一项最新分析显示，美国数据中心建设速度飞快，将新增至少130座燃气发电厂，其排放的导致全球变暖的污染物总量将相当于加拿大或德国的排放量。根据“环境诚信项目”（EIP）对规划项目的统计，为服务人工智能行业而迅猛增长的数据中心将需要多达191吉瓦的新发电能力。继续阅读...
+- **分析**：该条目涉及【美国数据中心】话题，因来源权威性高，热度上升。
+
+### 10. 构建统一生态环境数据底座 培育高质量数据集——以数据与AI大模型双轮驱动生态环境智慧大脑建设 - 北京市人民政府门户网站
+- **来源**：Google News 生态环境
+- **热度**：77.6
+- **链接**：https://news.google.com/rss/articles/CBMidEFVX3lxTE1iQkczXzctYU5pWVp6R1VfallOdGlIWWRvUC1LZF9IY1hLa1FSelBVcm9ubndzaTg5dHJ6eTMwNmRLRXo2T2tMNHNxTlVmaTJ0NWI0RFJ3ZW1CcHk4cUs4VkJ4azVzX1AtcHI2WkowUUVCY1RE?oc=5
+- **摘要**：北京市构建统一生态环境数据底座，培育高质量数据集，以数据与AI大模型双轮驱动生态环境智慧大脑建设。
+- **分析**：该条目涉及【统一生态环境数据底座】话题，因来源较权威且发布时间较新，热度上升。
+
+**今日自动提取候选新词**
+
+- **生态**（出现 3 次）
+  - 上下文：压实生态环境保护责任， 虹口区政府党组召开扩大会议2026-12-17 - 上海市人民政府
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 中华人民共和国生态环境部
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 证券之星
+- **中国**（出现 3 次）
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国新闻网
+  - 上下文：国家发展改革委资源节约和环境保护司环保处处长、一级调研员程慧强被查 - 中国新闻网
+  - 上下文：智能预测平台助力镉污染农田精准固碳 - 中国科技网
+- **emissions**（出现 2 次）
+  - 上下文：Urban methane emissions in the United States: observing 48 cities from 2020–2025 with a space-based approach
+  - 上下文：New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds
+- **十四五**（出现 2 次）
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国日报网
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国新闻网
+- **我国**（出现 2 次）
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国日报网
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国新闻网
+- **移动**（出现 2 次）
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国日报网
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国新闻网
+- **污染物**（出现 2 次）
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国日报网
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国新闻网
+- **排放**（出现 2 次）
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国日报网
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国新闻网
+- **总量**（出现 2 次）
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国日报网
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国新闻网
+- **下降**（出现 2 次）
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国日报网
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国新闻网
+- **High**（出现 2 次）
+  - 上下文：High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires
+  - 上下文：Berkeley Earth High-Resolution Daily Temperature Data
+- **study**（出现 2 次）
+  - 上下文：Gene-editing animal study retracted following death of child
+  - 上下文：New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds
+- **climate**（出现 2 次）
+  - 上下文：Recent armed conflict disrupts atmospheric climate monitoring
+  - 上下文：US environment agency shutting down key tool to fight climate crisis and pollution
+- **monitoring**（出现 2 次）
+  - 上下文：Recent armed conflict disrupts atmospheric climate monitoring
+  - 上下文：On-site monitoring of multiple pathogenic bacteria in drinking water sources with a portable colorimetric array
+- **新闻网**（出现 2 次）
+  - 上下文：生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国新闻网
+  - 上下文：国家发展改革委资源节约和环境保护司环保处处长、一级调研员程慧强被查 - 中国新闻网
+- **water**（出现 2 次）
+  - 上下文：On-site monitoring of multiple pathogenic bacteria in drinking water sources with a portable colorimetric array
+  - 上下文：Solar-driven floating interfacial system for synergistic algae removal and reclaimed water recovery
+- **部长**（出现 2 次）
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 中华人民共和国生态环境部
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 证券之星
+- **黄润**（出现 2 次）
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 中华人民共和国生态环境部
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 证券之星
+- **秋赴**（出现 2 次）
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 中华人民共和国生态环境部
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 证券之星
+- **山东省**（出现 2 次）
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 中华人民共和国生态环境部
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 证券之星
+- **调研**（出现 2 次）
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 中华人民共和国生态环境部
+  - 上下文：生态环境部部长黄润秋赴山东省调研生态环境保护工作 - 证券之星
+
+---
+

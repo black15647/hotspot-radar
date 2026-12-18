@@ -1,0 +1,554 @@
+{
+  "report_date": "2026-12-18",
+  "site_name": "环境学子雷达",
+  "total_items": 28,
+  "snapshot_items": 10,
+  "category_stats": {
+    "气候变化": {
+      "count": 7,
+      "total_heat": 521.6
+    },
+    "生态环境": {
+      "count": 8,
+      "total_heat": 604.4
+    },
+    "污染治理": {
+      "count": 3,
+      "total_heat": 239.8
+    },
+    "能源与碳中和": {
+      "count": 2,
+      "total_heat": 155.2
+    },
+    "其他": {
+      "count": 3,
+      "total_heat": 223.4
+    },
+    "水处理": {
+      "count": 1,
+      "total_heat": 75.2
+    },
+    "环境政策": {
+      "count": 3,
+      "total_heat": 206.7
+    },
+    "科研学术": {
+      "count": 1,
+      "total_heat": 59.4
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 26,
+  "failed_sources": 0,
+  "week_total_items": 193,
+  "week_new_keywords": 78,
+  "policy_ratio": 4.7,
+  "items": [
+    {
+      "title": "Urban methane emissions in the United States: observing 48 cities from 2020–2025 with a space-based approach",
+      "title_en": "Urban methane emissions in the United States: observing 48 cities from 2020–2025 with a space-based approach",
+      "title_zh": "美国城市甲烷排放：2020–2025年基于空间观测方法对48个城市的监测",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aecc5d",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-17T00:00:00+00:00",
+      "hotness": 86.4,
+      "score_v1": 33.35,
+      "score_v2": 86.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 10.06,
+        "topic_score": 14.73,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 44.73,
+        "base_max": 70.0,
+        "time_factor": 0.6651,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 29.75,
+        "display_score": 86.4,
+        "display_mode": "absolute"
+      },
+      "summary": "城市中心将全球大部分人口集中在较小的地理区域内，因此是甲烷减排工作的重点对象。尽管如此，许多城市对其甲烷排放量几乎没有或根本没有基于观测数据的评估。 在本研究中，我们量化了2020年至2025年间美国人口最多的48个城市中心的甲烷排放量，这些城市的人口规模从纽约市的1900多万到新奥尔良大都市区的不足100万不等。 观测到的城市甲烷排放率基于“对流层监测仪器”（TROPOspheric Monitoring Instrument）获取的卫星甲烷和一氧化碳反演数据，并采用示踪剂-示踪剂方法计算得出。 总体而言，本研究中的48个大都市区约占美国总人口的44%，约占美国年度人为甲烷排放总量的11%–12%。 我们发现，观测估计值与美国环境保护署的网格化温室气体清单之间吻合良好，但东部城市地区除外，该地区的报告排放量被低估了。 多线性分析进一步表明，各区域特有的参数可解释高达一半的观测到的区域排放变异性，这与东部和中西部以天然气为主要来源、西部以垃圾填埋场为主要来源的情况一致。 与以往关于城市二氧化碳排放的文献不同，我们发现城市甲烷排放量通常与人口成正比，且按人均计算时与人口密度呈恒定关系，但人均排放量在各地区之间存在差异。城市人口密度的增加似乎并不会降低人均甲烷排放量。",
+      "analysis": "",
+      "topic_tags": [
+        "甲烷排放"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "碳排放",
+        "温室气体",
+        "环境保护"
+      ]
+    },
+    {
+      "title": "山西公布5起涉生态环境监测机构弄虚作假典型案例 - 凤凰网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01NU1wZ1A1djJfQll2WnN2Q0ZPQ20zOHR1REtzMFBIRVZRb21UTWlGVl9JeU84QUNTVWFyeG5DZmlTZzNkblVYNFV2NUU?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-18T09:49:55+00:00",
+      "hotness": 84.7,
+      "score_v1": 40.22,
+      "score_v2": 84.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 8.75,
+        "topic_score": 14.57,
+        "topic_burst_score": 5.82,
+        "topic_burst_count": 8,
+        "resonance_score": 0.0,
+        "info_score": 5.0,
+        "base": 27.62,
+        "base_max": 70.0,
+        "time_factor": 0.9876,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "凤凰网",
+        "raw": 27.28,
+        "display_score": 84.7,
+        "display_mode": "absolute"
+      },
+      "summary": "山西省通报5起生态环境监测机构弄虚作假典型案例，曝光监测数据造假行为，严肃生态环境监管。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境监测机构",
+        "监测数据造假"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境",
+        "环境监测"
+      ]
+    },
+    {
+      "title": "压实生态环境保护责任， 虹口区政府党组召开扩大会议2026-12-17 - 上海市人民政府",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXlXdVFPNEtVM1YyYjA4NDlzNFVaMldieldFV0RVeXNSOGRJZTVaSzlWUGFaV3JOR294ZE1sQmQyR0JwZGZraEp2a0I3OXRyUC1rUW05elhZVlY1TWdpaDdVVC1vcjFnZExsMy0tcDZDUld3U2czLVRyNHhXWlMzSW1NQmkwMVNHSGc?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-17T03:33:55+00:00",
+      "hotness": 81.9,
+      "score_v1": 39.33,
+      "score_v2": 81.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 7.1,
+        "topic_score": 12.92,
+        "topic_burst_score": 5.82,
+        "topic_burst_count": 8,
+        "resonance_score": 8.76,
+        "info_score": 5.0,
+        "base": 34.73,
+        "base_max": 70.0,
+        "time_factor": 0.6894,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "上海市人民政府",
+        "raw": 23.94,
+        "display_score": 81.9,
+        "display_mode": "absolute"
+      },
+      "summary": "虹口区政府党组召开扩大会议，部署压实生态环境保护责任，推动辖区环境保护工作落实。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境保护责任"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护"
+      ]
+    },
+    {
+      "title": "生态环境部：“十四五”我国移动源污染物排放总量下降22% - 中国日报网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxcS1JN0dJZlVwX3ItRG9TdW9OMWp5XzRZZk9NeURvRVpkbkxtZ1ZjYUhWWm9kX3E0WUl4WmJCXzJ2NC0zMmY4X1ZlSXRfTGloUUl0cU5tVXp4Zkg3YmNCZFJSdThPblI1YnptUVM5cHpvZndqNUFtdkVIbFo?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-17T00:48:07+00:00",
+      "hotness": 81.9,
+      "score_v1": 29.03,
+      "score_v2": 81.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.21,
+        "topic_score": 10.03,
+        "topic_burst_score": 5.82,
+        "topic_burst_count": 8,
+        "resonance_score": 8.76,
+        "info_score": 9.0,
+        "base": 35.84,
+        "base_max": 70.0,
+        "time_factor": 0.6704,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "中国日报网",
+        "raw": 24.02,
+        "display_score": 81.9,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部发布数据显示，我国‘十四五’期间移动源污染物排放总量下降22%，环境质量持续改善。",
+      "analysis": "",
+      "topic_tags": [
+        "移动源污染物",
+        "排放总量下降",
+        "生态环境部"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "外排废水超标1.296倍 沂源强新塑料制品有限公司被罚10万元 - 半岛网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaMG5GLWo5ZGlNaEVzOUcyQW1MUGc0M09EMU5OXzlJOWpFOGhhZ2RTb3NlaUh6UVBWcnlhSVl6WGJidkVqUzNVbmxmRjhsMG8ydGFqemI3a2tKLWZi?oc=5",
+      "source": "Google News 生态环境局招聘",
+      "published": "2026-12-17T07:06:00+00:00",
+      "hotness": 81.0,
+      "score_v1": 12.36,
+      "score_v2": 81.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 11.38,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 9.0,
+        "base": 32.14,
+        "base_max": 70.0,
+        "time_factor": 0.7153,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "半岛网",
+        "raw": 22.99,
+        "display_score": 81.0,
+        "display_mode": "absolute"
+      },
+      "summary": "沂源强新塑料制品有限公司因外排废水超标1.296倍，被依法处以10万元罚款，打击非法排污行为。",
+      "analysis": "",
+      "topic_tags": [
+        "外排废水"
+      ],
+      "category": "污染治理",
+      "matched_keywords": []
+    },
+    {
+      "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+      "title_en": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+      "title_zh": "2025年洛杉矶山火过后，检测出高浓度的“永久性化学物质”",
+      "link": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+      "source": "The Guardian Environment",
+      "published": "2026-12-16T14:42:15+00:00",
+      "hotness": 80.3,
+      "score_v1": 15.1,
+      "score_v2": 80.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 7.07,
+        "topic_score": 7.07,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 8.0,
+        "base": 36.56,
+        "base_max": 70.0,
+        "time_factor": 0.6096,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "The Guardian Environment",
+        "raw": 22.29,
+        "display_score": 80.3,
+        "display_mode": "absolute"
+      },
+      "summary": "哈佛大学研究人员的一项研究发现，从居民家中采集的样本中“潜在有毒”的PFA含量偏高。哈佛大学研究人员主导的一项新研究发现，在2025年1月洛杉矶野火发生后的几周内，从受灾最严重地区内外居民家中采集的土壤和灰烬样本中，“潜在有毒”的 Pfas（通常被称为“永久性化学物质”）的浓度升高。这项于周二发表的新研究由哈佛大学陈曾熙公共卫生学院和哈佛大学约翰·A·保尔森工程与应用科学学院（哈佛SEAS）的研究人员牵头。 继续阅读...",
+      "analysis": "",
+      "topic_tags": [
+        "forever chemicals",
+        "Los Angeles wildfires",
+        "water contamination"
+      ],
+      "category": "能源与碳中和",
+      "matched_keywords": [
+        "新污染物"
+      ]
+    },
+    {
+      "title": "专访生态环境部新闻发言人裴晓菲：做好生态环境法典的学习者、传播者、践行者 - 新浪网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDRZNG1fZXFfZ1NpWEFxRTY1WXFXS2lwblhuREpFSWtIUF80eXVyT2Jmd0RSSEFVT3diRkY2LW1iVHo0VFAxWERSSUktZzE5S0poaUxZM0pNTVQtRnVtRm41YlRRNXgtSC1OY25Xb1VDSzQ1aDZlTktnYzBfNzQ2RXJoNWJMczZUZ0RyckRn?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-17T20:52:00+00:00",
+      "hotness": 80.2,
+      "score_v1": 36.21,
+      "score_v2": 80.2,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 8.66,
+        "topic_score": 14.48,
+        "topic_burst_score": 5.82,
+        "topic_burst_count": 8,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 26.53,
+        "base_max": 70.0,
+        "time_factor": 0.8366,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "新浪网",
+        "raw": 22.2,
+        "display_score": 80.2,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部新闻发言人裴晓菲接受专访，阐述做好生态环境法典学习、传播和践行的重要性，推动法治建设。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境部",
+        "生态环境法典"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境",
+        "环境法典"
+      ]
+    },
+    {
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "title_en": "Five countries first to receive cash from UN loss and damage climate fund",
+      "title_zh": "五个国家率先从联合国气候变化损失与损害基金获得资金",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学与环境",
+      "published": "2026-12-17T16:38:34+00:00",
+      "hotness": 79.5,
+      "score_v1": 22.2,
+      "score_v2": 79.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 3.45,
+        "topic_score": 7.24,
+        "topic_burst_score": 3.79,
+        "topic_burst_count": 3,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 26.97,
+        "base_max": 70.0,
+        "time_factor": 0.7956,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "BBC 科学与环境",
+        "raw": 21.46,
+        "display_score": 79.5,
+        "display_mode": "absolute"
+      },
+      "summary": "亚美尼亚、科特迪瓦、牙买加、索马里和瓦努阿图是从119个国家中由联合国某基金选出的。",
+      "analysis": "",
+      "topic_tags": [
+        "loss and damage",
+        "climate fund"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "2026 will be UK's hottest year on record",
+      "title_en": "2026 will be UK's hottest year on record",
+      "title_zh": "2026年将成为英国有记录以来最热的一年",
+      "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学与环境",
+      "published": "2026-12-17T07:12:25+00:00",
+      "hotness": 77.8,
+      "score_v1": 12.67,
+      "score_v2": 77.8,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 12.0,
+        "base": 27.73,
+        "base_max": 70.0,
+        "time_factor": 0.7161,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "BBC 科学与环境",
+        "raw": 19.86,
+        "display_score": 77.8,
+        "display_mode": "absolute"
+      },
+      "summary": "英国气象局表示，未来几年，我们应做好准备，迎接更炎热的夏季、更频繁的热浪以及更多破纪录的高温。",
+      "analysis": "",
+      "topic_tags": [
+        "hottest year on record"
+      ],
+      "category": "其他",
+      "matched_keywords": []
+    },
+    {
+      "title": "Why it matters that 2026 will become UK's warmest year on record",
+      "title_en": "Why it matters that 2026 will become UK's warmest year on record",
+      "title_zh": "2026年将成为英国有记录以来最热的一年，这为何重要？",
+      "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学与环境",
+      "published": "2026-12-17T11:41:37+00:00",
+      "hotness": 77.0,
+      "score_v1": 13.32,
+      "score_v2": 77.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 9.75,
+        "base": 25.48,
+        "base_max": 70.0,
+        "time_factor": 0.752,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "BBC 科学与环境",
+        "raw": 19.16,
+        "display_score": 77.0,
+        "display_mode": "absolute"
+      },
+      "summary": "今年将成为英国有记录以来最暖的一年，但这为什么重要？对未来一年又意味着什么？",
+      "analysis": "",
+      "topic_tags": [
+        "环境资讯"
+      ],
+      "category": "其他",
+      "matched_keywords": []
+    }
+  ]
+}

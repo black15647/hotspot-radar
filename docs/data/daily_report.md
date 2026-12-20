@@ -1,57 +1,31 @@
 # 环境学子雷达 - 每日热点报告
 
-**日期**：2026-12-19
-**总条目数**：18
+**日期**：2026-12-20
+**总条目数**：22
 
-**近7天见解**：近7天环境热点呈现“气候变化、生态环境、污染治理”三大类集中，总计115条，占全量近六成，显示公众关注度高度聚焦于生态安全与治理成效。水处理与科研学术等专业领域虽有所关注，但热度相对分散，整体趋势呈现生态治理与应对气候挑战的双重主导态势。
+**近7天见解**：近7天环境热点呈现出“气候变化、生态环境、污染治理”三大类集中，其他类别分布相对分散。其中气候变化相关议题最为集中，生态环境与污染治理呈现明显上升态势，整体热点呈现出生态治理与应对挑战并存的特征。
 
 ---
 
 ## 今日热点 TOP 10
 
-### 1. [移动式超级站、黑灯实验室即将上岗，上海环境监测添新科技 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE16TktITzhLRllVT2p3VlZ1cVBSZ2txUzZUSmxuS083ZmMtT3JjYVA1ZTNGQ0RQZXFQQjVHb2IyZExRNEJrODdNZmpGdWpUdG90MmpweDQ2RDdhdmtjS2k3cA?oc=5)
-
-- **来源**：Google News 环境污染
-- **热度**：87.0
-- **发布时间**：2026-12-19T01:50:32+00:00
-- **关键词**：环境监测
-
-> 上海新增移动式超级站和黑灯实验室两大环境监测新科技，旨在提升监测效率与能力。
-
-**分析**：该条目涉及【黑灯实验室】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 2. [水质检测又快又好，上海首个生态环境监测“黑灯实验室”明年正式运行 - huacheng.gz-cmc.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSHhHUFh6c1NrZ2ZBVk9xU1RQVm9CRHR1LWJUMUoteVpPYmJOdVZRUU1BUkJWbTNLa0dtTmdqa3NhVUNkZ2JQZzRiM3k1U1lBS19Dd0NMQWd1NWJCY0l0UDVta1NxcUp1RjQ0UDdVdm4xUFlsaW11ajk1X05DY2RCalZOX3Jta2swLVE?oc=5)
+### 1. [以案促治，让生态环境法典落地生根 - 中国新闻网](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DVHZ2M2t5RlY3N2lLWWI4RkU1dHhrOW9rSlh6bmtQUnZKNzliN09Lb0h4UlBrZDRDT3ktMnZlLU9VejJaVW9KUHBfenVRWUhseUNjZjJEOHAzNGp4V2ZTRWp4c0o3Y1k1?oc=5)
 
 - **来源**：Google News 生态环境
-- **热度**：83.3
-- **发布时间**：2026-12-19T05:45:32+00:00
-- **关键词**：生态环境, 环境监测
+- **热度**：84.6
+- **发布时间**：2026-12-20T08:34:43+00:00
+- **关键词**：生态环境, 环境法典
 
-> 上海首个生态环境监测黑灯实验室将明年正式运行，将显著提升水质检测速度与质量。
+> 生态环境部召开会议部署以案促治工作，推动生态环境法律法规落实执行，强化案例引领作用，助力生态文明建设。
 
-**分析**：该条目涉及【生态环境监测】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 3. [文化遗产保护如何应对气候变化？段勇：需改变过去的思维定势|名人大讲堂 - 川观新闻](https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xaWtlcFVQa19zRzhJOHMwZmFFYUxtNVNxaTdNUldRX3Qwd2hGX3RtQ2RvZTZxcjhCdmFWTlA3dENURWhubjRtUXlRUXgxQQ?oc=5)
-
-- **来源**：Google News 气候变化
-- **热度**：82.2
-- **发布时间**：2026-12-19T08:20:00+00:00
-- **关键词**：气候变化
-
-> 文化遗产保护需应对气候变化，段勇指出需改变过去的思维定势与保护模式。
-
-**分析**：该条目涉及【气候变化】话题，因来源较权威且发布时间较新，热度上升。
+**分析**：该条目涉及【生态环境部】话题，因来源较权威且发布时间较新，热度上升。
 
 ---
 
-### 4. [Urban methane emissions in the United States: observing 48 cities from 2020–2025 with a space-based approach](https://iopscience.iop.org/article/10.1088/1748-9326/aecc5d)
+### 2. [Urban methane emissions in the United States: observing 48 cities from 2020–2025 with a space-based approach](https://iopscience.iop.org/article/10.1088/1748-9326/aecc5d)
 
 - **来源**：Environmental Research Letters
-- **热度**：81.0
+- **热度**：77.7
 - **发布时间**：2026-12-17T00:00:00+00:00
 - **关键词**：碳排放, 温室气体, 环境保护
 
@@ -61,79 +35,99 @@
 
 ---
 
-### 5. [动物医学与生物安全学院开展黄河河滩环境保护志愿服务活动 - 兰州大学新闻网](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mTDdndl9CR21fRlhzME1sUnJQd2FSSmFFcXl2dHlrS0tLa0ZMX2dEdDNvM01lVEdGRkR4SlRKQjNKZmQ3a0NWcGs5ZnZWY0ltOFJKZW8yMno?oc=5)
-
-- **来源**：Google News 环境保护
-- **热度**：78.6
-- **发布时间**：2026-12-18T10:35:27+00:00
-- **关键词**：环境保护
-
-> 兰州大学动物医学与生物安全学院志愿者开展黄河河滩环境保护志愿服务活动。
-
-**分析**：该条目涉及【环境政策】话题，因来源较权威且多家媒体同题报道，热度上升。
-
----
-
-### 6. [Unpacking downward adjustments in emission and temperature projections in the decade after the Paris Agreement](https://iopscience.iop.org/article/10.1088/1748-9326/aecb84)
-
-- **来源**：Environmental Research Letters
-- **热度**：75.6
-- **发布时间**：2026-12-17T00:00:00+00:00
-- **关键词**：碳排放
-
-> 《巴黎协定》的自下而上架构引发了一系列研究，旨在追踪能源和气候政策的发展及其在实现全球目标方面的综合影响。 分析这些基于模型的场景在过去十年中的演变，可为改进定量评估提供宝贵见解，但庞大的场景数据库因构成变化、场景设置不一致以及更新频率较低，使得跨时段比较变得复杂。 在此，我们利用过去十年间一系列每年更新的基于模型的评估——即欧盟委员会发布的《全球能源与气候展望》（GECO）——该评估基于一致的方法论框架和法定现行政策情景的理论依据，以揭示各国及各行业排放预测结果及其驱动因素的关键趋势。 我们的分析表明，过去十年间，日益雄心勃勃的气候政策以及关键减排技术成本的降低，持续降低了预测排放量和本世纪末的温度。本世纪末的温度预测值已从3.5 °C（2015年的预测）降至2.6 °C （2024年），这主要归因于化石能源相关二氧化碳排放量的降低，在0.88 °C的温差中贡献了0.74 °C。此外，总温差中的0.56 °C源于自《GECO 2019》以来的预测变化。 化石能源相关二氧化碳排放量预测的下降，源于经济活动增速放缓以及能源供应碳强度的降低，这得益于电力行业更快的脱碳进程，以及交通和建筑行业更强劲的电气化进程。 中国是预计排放量绝对降幅最大的地区；然而，由于实施了更严格的气候政策，欧洲的相对降幅更大。这一演变反映了重要的进展，但距离实现《巴黎协定》的目标仍有差距。
-
-**分析**：该条目涉及【巴黎协定】话题，因来源权威性高，热度上升。
-
----
-
-### 7. [Five countries first to receive cash from UN loss and damage climate fund](https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss)
-
-- **来源**：BBC 科学与环境
-- **热度**：74.8
-- **发布时间**：2026-12-17T16:38:34+00:00
-- **关键词**：气候变化
-
-> 亚美尼亚、科特迪瓦、牙买加、索马里和瓦努阿图是从119个国家中由联合国某基金选出的。
-
-**分析**：该条目涉及【loss and damage】话题，因来源权威性高，热度上升。
-
----
-
-### 8. [1900万元集装箱能“闻”出污染元凶……申城生态大脑盯住252万个对象 - 上观新闻](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sLXp1dVBLYVFtT2JZLXNWTklQZWU4N1pWbUR5NkZabFdmbzZaa3pMRWpVVnJGcEpuTExkTXV1MEJqTHJfZ0R1T2Y2aWpqZFo3TXI2YmRJWTR5dw?oc=5)
+### 3. [生态环境部党组召开会议 - 中华人民共和国生态环境部](https://news.google.com/rss/articles/CBMidkFVX3lxTE5JM1pIRi13TFMwUUtmWjBiSU40T21lSXZTZGl1MTg5RWo1M3BENWd6ZElFckdNZ3BvaHpRMDFWaTBIVklyN3d4eGpQNnF3Uk1QSUNuU2xRTUhZclFWZ2RpWC04WjdfODc4QkdiNzRQMnJtS3hoV1E?oc=5)
 
 - **来源**：Google News 生态环境
-- **热度**：72.0
-- **发布时间**：2026-12-19T06:27:00+00:00
+- **热度**：76.2
+- **发布时间**：2026-12-19T01:17:27+00:00
+- **关键词**：生态环境
 
-> 价值1900万元的集装箱可用于‘闻’出污染元凶，上海生态大脑监测252万个对象打击污染。
+> 生态环境部党组召开会议，研究部署近期生态环境保护重点工作，部署执法监管和政策落实情况，推动生态文明高质量发展。
 
-**分析**：该条目涉及【污染元凶】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 9. [“We Are Now Living in Climate Change”: local solutions, record demand, and impact in 2026](https://www.adaptation-fund.org/we-are-now-living-in-climate-change-local-solutions-record-demand-and-impact-in-2026/)
-
-- **来源**：Adaptation Fund
-- **热度**：70.8
-- **发布时间**：2026-12-15T17:25:12+00:00
-- **关键词**：气候变化, 生态系统
-
-> 2026 is the year the world recognized that we will likely overshoot 1.5°C global warming. With people’s lives, livelihoods and the ecosystems and infrastructure they rely on threatened, investing in adaptation is increasingly vital. For nearly 20 years, the Adaptation Fund has pioneered direct access and locally led adaptation. These a[…] The post “We Are ”: local solutions, record demand, and impact in 2026 a
-
-**分析**：该条目涉及【1.5°C全球变暖】话题，因来源较权威，热度上升。
+**分析**：该条目涉及【生态环境部】话题，因来源较权威且多家媒体同题报道，热度上升。
 
 ---
 
-### 10. [Offshore wind farms are quietly reshaping the ocean floor on a massive scale](https://www.sciencedaily.com/releases/2026/12/261213004712.htm)
+### 4. [Wales' longest drought in 20 years comes to an end](https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss)
+
+- **来源**：BBC 科学与环境
+- **热度**：75.2
+- **发布时间**：2026-12-19T19:17:14+00:00
+
+> 威尔士结束为期20年的最长干旱，部分地区水文状况恢复，相关部门启动应对措施，标志着干旱期的正式结束。
+
+**分析**：该条目涉及【干旱】话题，因来源权威性高，热度上升。
+
+---
+
+### 5. [100 Years of Attenborough: a festive song by <i>Nature</i>](https://www.nature.com/articles/d41586-026-04164-y)
+
+- **来源**：Nature
+- **热度**：74.8
+- **发布时间**：2026-12-19T00:00:00+00:00
+
+> 《自然》杂志， 为庆祝大卫·阿滕伯勒诞辰100周年，这首科学歌曲展示了以这位自然学家命名的众多事物。
+
+**分析**：该条目涉及【环境资讯】话题，因来源权威性高，热度上升。
+
+---
+
+### 6. [Towards optimized degradation of long- and short-chain PFAS in water by means of nanopulsed cold atmospheric plasma: gas-liquid DBD versus plasma bubble reactors and the transformation pathways of PFOS and PFPeA](https://www.sciencedirect.com/science/article/pii/S004313542602230X?dgcid=rss_sd_all)
+
+- **来源**：Water Research
+- **热度**：74.5
+- **发布时间**：2026-12-18T10:21:23.820240+00:00
+- **关键词**：新污染物
+
+> 研究探索利用纳秒脉冻等离子体优化水中长短链PFAS降解，对比气液DBD与等离子体气泡反应，分析PFOS和PFPeA转化路径，助力水体污染治理。
+
+**分析**：该条目涉及【PFAS】话题，因来源权威性高，热度上升。
+
+---
+
+### 7. [2022年气候变化如何塑造北极：北极报告卡解读 | World Economic Forum - World Economic Forum](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOXViUWl1dzFidmtrWTQxUHhxZUJBRU1KdXZ4QW44TmR4bzlYWEJxcEJQMzl6dFR3dTV3S3VUWkkzRks3Tm1NQktvX3hkUmd6aTdkcFlzcWUybG5sSGVwMXRvM1VJN292UDJVSFBYcWE3VUVMZDVHdkFRWVg0Zm1KYXRwSzR3VmYwZi1xcGY3OXhLb1NzemszS2hHY2c3cWtoM2w2LQ?oc=5)
+
+- **来源**：Google News 气候变化
+- **热度**：73.2
+- **发布时间**：2026-12-19T12:24:04+00:00
+- **关键词**：气候变化
+
+> 2022年气候变化显著影响北极地区，北极报告卡解读气候变化影响及生态变化，为全球气候治理和北极环境保护提供科学依据。
+
+**分析**：该条目涉及【气候变化影响】话题，因来源较权威，热度上升。
+
+---
+
+### 8. [Scientists discover a hidden threat to the Arctic’s elusive narwhals](https://www.sciencedaily.com/releases/2026/12/261215075921.htm)
 
 - **来源**：ScienceDaily 环境科学
-- **热度**：70.0
-- **发布时间**：2026-12-17T11:24:06+00:00
+- **热度**：72.9
+- **发布时间**：2026-12-18T02:54:17+00:00
 - **关键词**：生态系统
 
-> 海上风电场正在悄然重塑北海的面貌，每年重新分布多达150万吨的泥沙及其所含的碳。科学家警告称，随着风能产业的扩张，这些变化可能会对海洋生态系统、海岸稳定性以及海洋的碳储存能力产生日益显著的影响。
+> 随着海洋生态系统发生剧烈变化，北极水域变暖可能会加剧海豹与白鲸之间的食物竞争。白鲸可能尤其脆弱，因为它们高度特化的饮食结构可能会使它们更难适应这种变化。
 
-**分析**：该条目涉及【海上风电】话题，因来源权威性高，热度上升。
+**分析**：该条目涉及【heavy metals】话题，因来源权威性高，热度上升。
+
+---
+
+### 9. [气候变化下全球旱地脊椎动物多样性响应及潜在气候避难所格局 - 生物通](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKWGxMNUUxQ1htT3I1d2wyMXJ5a09nR1ZOT1F4NVBrbUtPRmItU3M2bUxsc1lBVFFqaHNfTHdYNHhrdlg0dl9EZmstWm10MHloZUx5RFkzdTNvaXVfTmtISXlINGJ6R3FodFNHY1hR?oc=5)
+
+- **来源**：Google News 气候变化
+- **热度**：70.4
+- **发布时间**：2026-12-19T23:55:31+00:00
+- **关键词**：气候变化
+
+**分析**：该条目涉及【气候避难所】话题，因来源较权威且发布时间较新，热度上升。
+
+---
+
+### 10. [何超欣：以青年为纽带，推动务实国际合作与绿色技术交流 - 新京报](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jSWtkbmY3Si1qLXZkdWhrbTlpYWFIRmJEa0xhTEg5QVA4aEtsOEo2aXc1N3JVRW9POUFkWGJGR2x3eTBaS2xxWUl0bTllMEcxNUJPZDhROTQ0eEJJZGdMTnRmUWo?oc=5)
+
+- **来源**：Google News 气候变化
+- **热度**：69.9
+- **发布时间**：2026-12-20T03:54:00+00:00
+
+**分析**：该条目涉及【绿色技术交流】话题，因来源较权威且发布时间较新，热度上升。
 
 ---

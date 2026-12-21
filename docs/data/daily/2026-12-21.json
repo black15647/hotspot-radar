@@ -1,0 +1,557 @@
+{
+  "report_date": "2026-12-21",
+  "site_name": "环境学子雷达",
+  "total_items": 27,
+  "snapshot_items": 10,
+  "category_stats": {
+    "能源与碳中和": {
+      "count": 5,
+      "total_heat": 390.0
+    },
+    "气候变化": {
+      "count": 8,
+      "total_heat": 567.1
+    },
+    "污染治理": {
+      "count": 4,
+      "total_heat": 309.1
+    },
+    "生态环境": {
+      "count": 6,
+      "total_heat": 422.8
+    },
+    "科研学术": {
+      "count": 1,
+      "total_heat": 77.6
+    },
+    "其他": {
+      "count": 2,
+      "total_heat": 131.4
+    },
+    "环境健康": {
+      "count": 1,
+      "total_heat": 67.7
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 26,
+  "failed_sources": 0,
+  "week_total_items": 193,
+  "week_new_keywords": 74,
+  "policy_ratio": 5.2,
+  "items": [
+    {
+      "title": "Economic co-benefits of labour productivity gains from PM2.5 reductions",
+      "title_en": "Economic co-benefits of labour productivity gains from PM2.5 reductions",
+      "title_zh": "降低PM2.5带来的劳动生产率提升所产生的经济协同效益",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aecd97",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-21T00:00:00+00:00",
+      "hotness": 89.1,
+      "score_v1": 35.0,
+      "score_v2": 89.1,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 8.52,
+        "topic_score": 14.03,
+        "topic_burst_score": 5.51,
+        "topic_burst_count": 6,
+        "resonance_score": 0.0,
+        "info_score": 8.0,
+        "base": 40.03,
+        "base_max": 70.0,
+        "time_factor": 0.8536,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 34.17,
+        "display_score": 89.1,
+        "display_mode": "absolute"
+      },
+      "summary": "严格的气候政策会带来直接的经济成本，而避免气候变化不利影响所带来的效益则主要体现在长期。 空气质量的改善可带来近期的经济协同效益。然而，这些效益仍存在不确定性，且尚未得到充分量化。本研究评估了通过减少化石燃料消耗并以可再生能源替代，从而降低PM2.5暴露水平所带来的劳动生产率提升所产生的全球经济效益。 具体而言，我们重点关注因“在岗缺勤”现象减少而带来的劳动生产率提升。首先，我们进行了一项荟萃分析，以估算新型PM2.5与劳动生产率之间的暴露-反应函数（ERFs）。 其次，利用这些ERFs，我们量化了在低排放和高排放情景（SSP1–2.6和SSP3–7.0）下劳动生产率的响应情况。随后，将这些未来的劳动生产率响应纳入一个全球多区域、多部门的可计算一般均衡模型，以评估相关的经济影响。 结果表明，降低PM2.5暴露水平可提高劳动生产率，从而使全球国内生产总值到2050年增长3.1%，其中东亚和南亚的增长率分别为5.8%和4.1%。 这些短期协同效益可抵消将全球变暖幅度控制在2℃以下所需减排成本的大约一半。劳动生产率提高带来的显著经济协同效益，有助于缓解人们对更严格气候政策所产生经济成本的担忧。",
+      "analysis": "",
+      "topic_tags": [
+        "可再生能源",
+        "化石燃料消耗"
+      ],
+      "category": "能源与碳中和",
+      "matched_keywords": [
+        "气候变化",
+        "可再生能源"
+      ]
+    },
+    {
+      "title": "A.I. Could Drive Up Global Emissions by 11 Percent Over Next 15 Years",
+      "title_en": "A.I. Could Drive Up Global Emissions by 11 Percent Over Next 15 Years",
+      "title_zh": "未来15年，人工智能可能导致全球排放量增加11%",
+      "link": "https://e360.yale.edu/digest/ai-emissions",
+      "source": "Yale Environment 360",
+      "published": "2026-12-21T06:07:00+00:00",
+      "hotness": 88.8,
+      "score_v1": 17.24,
+      "score_v2": 88.8,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 12.0,
+        "base": 36.49,
+        "base_max": 70.0,
+        "time_factor": 0.922,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "Yale Environment 360",
+        "raw": 33.64,
+        "display_score": 88.8,
+        "display_mode": "absolute"
+      },
+      "summary": "一项研究发现，如果放任不管，到2040年，人工智能的普及可能会使进入大气层的二氧化碳总量增加11%。但研究人员表示，如果能妥善利用人工智能，则可将排放量减少约1%。在E360上阅读更多内容 →",
+      "analysis": "",
+      "topic_tags": [
+        "碳排放",
+        "人工智能"
+      ],
+      "category": "气候变化",
+      "matched_keywords": []
+    },
+    {
+      "title": "Black-box and grey-box models for wastewater inflow time series forecasting",
+      "title_en": "Black-box and grey-box models for wastewater inflow time series forecasting",
+      "title_zh": "用于污水进水时间序列预测的黑箱和灰箱模型",
+      "link": "https://arxiv.org/abs/2612.30716",
+      "source": "arXiv Environmental Engineering",
+      "published": "2026-12-21T05:00:00+00:00",
+      "hotness": 85.0,
+      "score_v1": 19.99,
+      "score_v2": 85.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 6.71,
+        "topic_score": 6.71,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 7.0,
+        "base": 30.51,
+        "base_max": 70.0,
+        "time_factor": 0.9089,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "arXiv Environmental Engineering",
+        "raw": 27.73,
+        "display_score": 85.0,
+        "display_mode": "absolute"
+      },
+      "summary": "用于污水进水时间序列预测的黑箱和灰箱模型",
+      "analysis": "",
+      "topic_tags": [
+        "废水流量预测",
+        "灰盒模型",
+        "黑盒模型"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "水处理"
+      ]
+    },
+    {
+      "title": "An inclusive water–energy–food plus (WEF+) nexus framework for integrated planetary health outcomes that leaves no one behind",
+      "title_en": "An inclusive water–energy–food plus (WEF+) nexus framework for integrated planetary health outcomes that leaves no one behind",
+      "title_zh": "一个包容性的“水-能源-粮食及更多”（WEF+）关联框架，旨在实现让所有人受益的综合性地球健康成果",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aece22",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-21T00:00:00+00:00",
+      "hotness": 84.7,
+      "score_v1": 29.0,
+      "score_v2": 84.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 11.06,
+        "topic_score": 11.06,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 32.06,
+        "base_max": 70.0,
+        "time_factor": 0.8536,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 27.37,
+        "display_score": 84.7,
+        "display_mode": "absolute"
+      },
+      "summary": "水-能源-粮食（WEF）关联研究主要侧重于WEF投入资源的安全性和可持续性，而对人类和环境福祉的成果却鲜有考量。通过对现有WEF关联框架进行文献计量学分析与综述，本文阐明了如何将“行星健康”的维度纳入考量，从而将WEF关联研究转向以成果为导向的方法。 研究识别出25个主要的“水-能源-粮食”关联框架，这些框架主要侧重于展示资源（如水、能源和粮食）之间的联系，并强调采用关联方法可改善成果（主要是经济增长）的潜力。而环境和社会成果方面则发展不足。 在现有框架及基础概念的基础上，我们提出了一个以成果和“行星健康”为中心的“水-能源-粮食+”（WEF+）关联框架。为了实现有效的跨部门实施和社会影响，我们的扩展框架通过“人类过滤器” （全球议程与国家优先事项；制度；政策；治理；技术创新；能力建设；原住民知识体系；性别转型方法；生物多样性保护）以及“行星过滤器”（行星边界内的资源）将水、能源和粮食不安全的驱动因素（包括人类世因素和特定人群因素）加以区分，同时确保资源获取与使用的公平性。 我们着重强调那些能带来以下成果的产出：环境管理（生物多样性；清洁空气；健康土壤）、社会凝聚力（性别；公平；社会包容）以及人民繁荣（尊严；健康；生计）。 这些产出和成果界定了可持续发展框架内的人类发展（在此我们再次应用环境、社会和经济可持续性的筛选标准），从而在行星资源范围内实现行星健康（环境健康与人类福祉）。通过将行星健康置于我们概念框架的中心，对世界经济论坛（WEF）投入的相对关注度得以降低，同时",
+      "analysis": "",
+      "topic_tags": [
+        "水-能源-粮食关联",
+        "行星健康"
+      ],
+      "category": "能源与碳中和",
+      "matched_keywords": [
+        "生物多样性",
+        "可持续发展",
+        "环境健康"
+      ]
+    },
+    {
+      "title": "Untapped rooftops: disparities between residential solar photovoltaic suitability and installation in California",
+      "title_en": "Untapped rooftops: disparities between residential solar photovoltaic suitability and installation in California",
+      "title_zh": "未开发的屋顶资源：加利福尼亚州住宅太阳能光伏适用性与安装情况之间的差异",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aece24",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-21T00:00:00+00:00",
+      "hotness": 78.5,
+      "score_v1": 17.0,
+      "score_v2": 78.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 24.0,
+        "base_max": 70.0,
+        "time_factor": 0.8536,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 20.49,
+        "display_score": 78.5,
+        "display_mode": "absolute"
+      },
+      "summary": "住宅太阳能光伏（PV）的快速普及是脱碳战略的核心，但越来越多的证据表明，太阳能采用方面仍存在持续的不平等现象。 现有研究主要孤立地关注安装率或系统性能方面的差异，而对光伏部署与物理适宜性之间的空间关联性则探索不足。本研究考察了加利福尼亚州范围内光伏安装情况与适宜性之间的对应程度。 我们将2000年至2025年间超过200万条住宅光伏安装记录，与邮政编码统计区（ZIP Code Tabulation Area）层面的高分辨率屋顶太阳能适宜性估算数据相结合。我们构建了“光伏安装指数”，定义为已安装光伏组件面积与适宜屋顶面积之比，以此评估屋顶太阳能潜力的利用效率。 研究结果显示，光伏安装指数存在显著的空间和社会人口学差异，太阳能潜力利用不足的情况主要集中在郊区和中等收入社区。这些发现凸显了住宅太阳能部署中存在的空间低效和分配不公问题。需要建立既考虑技术潜力又兼顾社会背景的政策框架，以支持更公平且性能最优的太阳能转型。",
+      "analysis": "",
+      "topic_tags": [
+        "住宅太阳能光伏",
+        "光伏安装",
+        "光伏适宜性"
+      ],
+      "category": "能源与碳中和",
+      "matched_keywords": []
+    },
+    {
+      "title": "从“人盯机器”到“系统自治”：上海生态环境治理的数智化跃升 - 国际金融报",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tdDR5MzJJSjN5cGJMMHozckQ4UTR2SWo3VlZCSEFwVmhIcjFlWTBmSGFCM0l5amJYblNDY3dtbVppNVlIbDJybWpZbGloYzVHUXVTMEYzVWR5M0x1OVhLZkhOSQ?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-21T04:32:00+00:00",
+      "hotness": 77.7,
+      "score_v1": 29.85,
+      "score_v2": 77.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 9.2,
+        "topic_score": 13.86,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
+        "resonance_score": 0.0,
+        "info_score": 0.0,
+        "base": 21.91,
+        "base_max": 70.0,
+        "time_factor": 0.9035,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "国际金融报",
+        "raw": 19.8,
+        "display_score": 77.7,
+        "display_mode": "absolute"
+      },
+      "summary": "上海生态环境治理转向系统自治，数智化手段显著提升监管效率与治理水平。",
+      "analysis": "",
+      "topic_tags": [
+        "上海生态环境治理"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境",
+        "环境治理"
+      ]
+    },
+    {
+      "title": "资源与环境学院举办第八届青年教师教学竞赛 - 电子科技大学",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wNWtXYUltVVFDQURiNDhWZnBuSEkyZEdpTmYyWk5PVlhtMzlRMzlzVzBMMk9KbnNTdTNQcUt1ZDhwYlFWT3M2M0NuRTdEZkxSTnhlVUdZd2I?oc=5",
+      "source": "Google News 环境竞赛",
+      "published": "2026-12-21T03:11:05+00:00",
+      "hotness": 77.6,
+      "score_v1": 20.05,
+      "score_v2": 77.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 11.38,
+        "keyword_idf_score": 6.84,
+        "topic_score": 6.84,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 22.22,
+        "base_max": 70.0,
+        "time_factor": 0.8881,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "电子科技大学",
+        "raw": 19.73,
+        "display_score": 77.6,
+        "display_mode": "absolute"
+      },
+      "summary": "电子科技大学资源与环境学院成功举办第八届青年教师教学竞赛，展现教学风采与专业素养。",
+      "analysis": "",
+      "topic_tags": [
+        "资源与环境学院"
+      ],
+      "category": "科研学术",
+      "matched_keywords": [
+        "竞赛"
+      ]
+    },
+    {
+      "title": "从1小时缩至15分钟！泰州这套系统让大气污染溯源又快又准 - 紫牛新闻",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoQmd4dXF3NFVOTGZJYzNvWG5ibTh5MlBmOS1ZazhFUkxjNUs3OUtDWldnX3VRYk5JbjA1bUx2OFdiYk12UW1lSzIyM202T3J6UHFIcnZ4OTV1bnlfdjFiME5VV2doV0JvYXdMUzc3QQ?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-12-21T10:34:00+00:00",
+      "hotness": 77.3,
+      "score_v1": 21.92,
+      "score_v2": 77.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 6.84,
+        "topic_score": 6.84,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 5.0,
+        "base": 19.89,
+        "base_max": 70.0,
+        "time_factor": 0.9776,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "紫牛新闻",
+        "raw": 19.44,
+        "display_score": 77.3,
+        "display_mode": "absolute"
+      },
+      "summary": "泰州大气污染溯源系统优化升级，监测时间从1小时缩短至15分钟，精准度显著提升。",
+      "analysis": "",
+      "topic_tags": [
+        "大气污染溯源系统",
+        "监测时间缩短"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "大气污染"
+      ]
+    },
+    {
+      "title": "孙桢：以高水平生态环境保护推动经济社会高质量发展 - 21财经",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdzVvekd3VE90aGhtOGRzcmFCUkY0QS1FYXdPYXRfQlRoeXlTUHU4QlpSXy1KTE1ESE1PV21Tcl9yQUVxMWxuVmtsckZ4R1RfNHN2VFpoTDZtTE82T2VPcWotTy1sN0JWN2U1d1VxSjhtYmRxTEl1dmYya29lR0Z5aHlnWHAwRG1oQV9PZw?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-20T10:23:00+00:00",
+      "hotness": 75.7,
+      "score_v1": 26.0,
+      "score_v2": 75.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 7.07,
+        "topic_score": 11.73,
+        "topic_burst_score": 4.66,
+        "topic_burst_count": 4,
+        "resonance_score": 0.0,
+        "info_score": 5.0,
+        "base": 24.78,
+        "base_max": 70.0,
+        "time_factor": 0.7292,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "21财经",
+        "raw": 18.07,
+        "display_score": 75.7,
+        "display_mode": "absolute"
+      },
+      "summary": "孙桢提出以高水平生态环境保护引领经济社会高质量发展，强调绿色转型的重要性。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境保护",
+        "绿色转型"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护"
+      ]
+    },
+    {
+      "title": "朔州市统筹推进土壤地下水污染协同防治 - 山西新闻网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55blFJY2NPNWVVU25rSE1HQXV1Q0E4ZlpaZmFfa0dPUzA4NGE3RmduMGhQSVBTRUNSN1pRM1F6ZmR1bGVvbDBoNjdrYXREOFJjVnNaQTllUmtpT1lTbHVjbmx4N2dNbmNJ?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-12-21T08:30:00+00:00",
+      "hotness": 74.2,
+      "score_v1": 25.15,
+      "score_v2": 74.2,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 9.67,
+        "topic_score": 9.67,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 0.0,
+        "base": 17.72,
+        "base_max": 70.0,
+        "time_factor": 0.9511,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "山西新闻网",
+        "raw": 16.85,
+        "display_score": 74.2,
+        "display_mode": "absolute"
+      },
+      "summary": "朔州市统筹推进土壤与地下水污染协同防治，构建综合治理体系保护生态安全。",
+      "analysis": "",
+      "topic_tags": [
+        "土壤污染",
+        "地下水污染",
+        "综合治理体系"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "水污染",
+        "地下水"
+      ]
+    }
+  ]
+}

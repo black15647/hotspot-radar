@@ -15950,3 +15950,148 @@
 
 ---
 
+## 2026-12-23
+
+**今日高频关键词**：`#生态环境` `#环境保护` `#气候变化` `#生态环境保护` `#新污染物`
+
+**今日 Top10 热点**
+
+### 1. 新闻发布会预告｜湖北召开新闻发布会解读《湖北省生态环境保护“十五五”规划》 - 湖北省人民政府
+- **来源**：Google News 环境保护
+- **热度**：87.0
+- **链接**：https://news.google.com/rss/articles/CBMic0FVX3lxTE55Rk1EMHlQYU93OHQ5U05Va25paGVyUTBmdExNbFY2WGRRX09jdkVnR1BWcThUbmxBT0RTbmNpTE1nTlU4eDRod2ZZRVBJWGI2V0lJZ1lHR1dhbUZ2VzRmUEk0WkNBaDBmMjZxRGRlM05OdEU?oc=5
+- **摘要**：湖北省召开新闻发布会，重点解读《湖北省生态环境保护“十五五”规划》的相关内容。
+- **分析**：该条目涉及【湖北省生态环境保护】话题，因来源较权威且发布时间较新，热度上升。
+
+### 2. Adaptive sampling can transform citizen science for biodiversity monitoring
+- **来源**：Environmental Research Letters
+- **热度**：86.6
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aece1d
+- **摘要**：有效的环境政策和管理依赖于能够检测生态变化并为保护行动提供依据的生物多样性监测。然而，监测资源有限，且现有数据在空间、时间和分类群上的分布仍不均衡。公民科学正日益成为地方、国家和国际政策制定中越来越重要的生物多样性信息来源。 但要充分发挥其潜力，需要采取既能战略性地提升观测价值，又不牺牲参与者灵活性的方法。本文认为，自适应采样（即根据现有数据确定下一步在何处、何时或采样什么）提供了一个这样的框架，它能根据未来观测对特定生态或保护问题的预期价值，动态地确定优先级。 我们回顾了若干新兴案例，这些案例证明了将公民科学工作导向信息需求的可行性，并探讨了未来的自适应采样如何需要将科学问题与参与者的动机相结合，同时运用行为引导机制。通过将生物多样性信息需求与未来的数据采集相联系，自适应采样能够强化公民科学作为生物多样性监测中一个响应迅速的组成部分的作用，并最终改善环境政策与管理所依据的证据基础。
+- **分析**：该条目涉及【生物多样性监测】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 3. 我校师生参加“小青椒·共成长”成都市河湖水生态环境保护青年志愿服务主题示范活动 - 四川农业大学新闻网
+- **来源**：Google News 环境保护
+- **热度**：82.0
+- **链接**：https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ0dBSFNOTnhXOGMyc1ZzN2k1cTNxNGRXWjNCUmJvVC0wWVNuVE52b2NGTDE3N2Z1X2tnLWFRc3BaZDVaQWc3MkF4SjVXeC1CLVU5UWZ4NWFmZw?oc=5
+- **摘要**：四川农业大学师生参加“小青椒·共成长”主题活动，聚焦成都市河湖水生态环境保护的青年志愿服务。
+- **分析**：该条目涉及【河湖水生态环境保护】话题，因来源较权威且发布时间较新，热度上升。
+
+### 4. 青海省第二轮第三批生态环境保护例行督察通报典型案例-政务公开 - 青海省人民政府
+- **来源**：Google News 环境保护
+- **热度**：81.8
+- **链接**：https://news.google.com/rss/articles/CBMickFVX3lxTFBxSW1LQndQdXg2RDdwSldWWW9QYmR3VHo4WVp0cy1hVmdxX1V2MTE3UFJtR25HcEhQWDI3cFZ3d1JTU0F4VktjWnRSbWtmOGdZM2xJRkE1RHlxSFk1UUlvSF9lcmdWVE5uTG5veXdDVVFiZw?oc=5
+- **摘要**：青海省发布第二轮第三批生态环境保护例行督察通报，公布一批典型案例。
+- **分析**：该条目涉及【生态环境保护例行督察】话题，因来源较权威且发布时间较新，热度上升。
+
+### 5. 中国环境报社完成武汉市生态环境保护综合执法支队委托专项课题研究，可面向各地提供生态环境执法定制化研究服务 - ThePaper.cn
+- **来源**：Google News 环境保护
+- **热度**：81.5
+- **链接**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VVFVtbU83eVl1WS1FTjA3NmdxYWZlcjJiUDFMcllPem5jY2c4ZkNfQ09PSThMd3pNM19VMnhkTG9vU19qOXY0Mll6aG5iV0t4SmFDREE3dUhXQmZjV3NrZA?oc=5
+- **摘要**：中国环境报社完成武汉市生态环境保护综合执法支队委托的专项课题研究，提供可定制的生态环境执法研究服务。
+- **分析**：该条目涉及【生态环境保护综合执法支队】话题，因来源较权威且发布时间较新，热度上升。
+
+### 6. One of the biggest ozone holes in nearly 50 years has formed over Antarctica
+- **来源**：ScienceDaily 环境科学
+- **热度**：79.3
+- **链接**：https://www.sciencedaily.com/releases/2026/12/261220024128.htm
+- **摘要**：受一个异常强劲且持久的极地涡旋影响，南极臭氧层空洞已膨胀至近半个世纪以来最大规模之一。然而，卫星观测数据显示了一个令人欣慰的消息：臭氧层的长期恢复仍按计划进行。
+- **分析**：该条目涉及【臭氧层】话题，因来源权威性高且多家媒体同题报道，热度上升。
+
+### 7. 建管集团与中建生态环境集团签署战略合作框架协议 - 搜狐网
+- **来源**：Google News 生态环境
+- **热度**：79.0
+- **链接**：https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkJKaEtVSlg1YzJZRzcyMnpDdW9sRF9KYmZBc2Q1MTBUUjltd0FVYUhFZm1xUDVPbGdCc3h6WFM2TVlSbkN3WFRqaVgxQkxpYVJBcVV4NnJ1NndvZGxRb1BHRmdnZHFxZ2pOMGx3SFNVdkliVU9SQWtDcHVPN3dKSzd6dm5PR09Z?oc=5
+- **摘要**：建管集团与中建生态环境集团签署战略合作框架协议，双方将在生态环境领域开展深度合作。
+- **分析**：该条目涉及【中建生态环境集团】话题，因来源较权威且发布时间较新，热度上升。
+
+### 8. Divergent regimes of summer heatwaves over South Asia: drying in the west vs moistening in the east and asynchronous onset
+- **来源**：Environmental Research Letters
+- **热度**：78.6
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aeccfa
+- **摘要**：南亚的极端高温通常被视为一种单一灾害，但我们的研究结果表明，受区域水文气候和季风演变的影响，存在两种在物理机制上截然不同的干热浪和湿热浪模式。 通过利用ERA5（1979–2025）数据集和21个CMIP6模型，我们发现阿富汗–巴基斯坦及印度西北部地区的干热浪正在加剧，当地趋势值超过0.2天/年，且81.4%的干热浪天数集中在5月至6月。 南亚东部、沿海及半岛地区湿热浪事件频发，且持续至季风季节。上游波传播、高压脊增强以及约0.8 °C day−1的局部气温趋势与干热浪事件的变暖相关，其变暖幅度可达约3 K。 湿热浪事件伴随约1–2 g kg⁻¹的湿度异常、短波和潜热交换增强以及水蒸气协同放大。 到2100年，在SSP2–4.5情景下，热浪日数的集合平均年数将达到每年约45–50个干热浪日和约40–45个湿热浪日，而在SSP5–8.5情景下，这种增强趋势更为显著。 综合来看，这些发现揭示了南亚西北部干热极端事件与更东部的湿热极端事件之间存在受季风调制的空间和季节性差异，并伴随着截然不同的环流、大气湿度和地表能量响应。
+- **分析**：该条目涉及【干热浪】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 9. 山西公布2026年第二批涉生态环境监测机构弄虚作假典型案例 - 新浪财经
+- **来源**：Google News 生态环境
+- **热度**：78.2
+- **链接**：https://news.google.com/rss/articles/CBMifkFVX3lxTE9qeHVseGYtMTVBVGhLd2VCMXNRaUxIM3F6aXFJdXdsTHJvTk9KYms0VklscmNfOWI1bG5DZmloNVlpelN1WWFpYWdmNkEwelk0N3hDWnpGQ3JPMUJxNW8zQkNTLWdmcmRMenFjaGdrSjdVZ2lVbmdrQmdhSU9rZw?oc=5
+- **摘要**：山西省生态环境厅公布第二批涉生态环境监测机构弄虚作假典型案例，重点曝光监测数据造假行为，旨在严厉打击监测领域违法违规问题，保障生态环境监测数据真实性和权威性。
+- **分析**：该条目涉及【山西省生态环境厅】话题，因来源较权威且话题稀缺度高，热度上升。
+
+### 10. 新污染物就在我们身边——揭开它的“神秘面纱”①｜什么是新污染物？ - ThePaper.cn
+- **来源**：Google News 环境污染
+- **热度**：78.2
+- **链接**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MNGhWMEEycERTSmMzM0xkempJVlBSWFFxNE05YW1FVXgzdWRZYmVWNmRTY0xIM1BMeTE1YjZMb3l6azdfdEdFQmpFSTBFLWRYMnZDaUNLODdISE1lN1U4Vg?oc=5
+- **摘要**：文章揭示新污染物的定义、特征及其在环境中的分布与风险，重点介绍了新污染物的识别方法和对生态环境及人体健康的潜在威胁，旨在提高公众对新兴污染问题的认知。
+- **分析**：该条目涉及【新污染物】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+**今日自动提取候选新词**
+
+- **生态**（出现 7 次）
+  - 上下文：新闻发布会预告｜湖北召开新闻发布会解读《湖北省生态环境保护“十五五”规划》 - 湖北省人民政府
+  - 上下文：我校师生参加“小青椒·共成长”成都市河湖水生态环境保护青年志愿服务主题示范活动 - 四川农业大学新闻网
+  - 上下文：青海省第二轮第三批生态环境保护例行督察通报典型案例-政务公开 - 青海省人民政府
+- **十五**（出现 2 次）
+  - 上下文：新闻发布会预告｜湖北召开新闻发布会解读《湖北省生态环境保护“十五五”规划》 - 湖北省人民政府
+  - 上下文：【豫政〔2026〕17号】河南省人民政府关于印发美丽河南建设“十五五”规划的通知 - 中国碳排放交易网
+- **我校**（出现 2 次）
+  - 上下文：我校师生参加“小青椒·共成长”成都市河湖水生态环境保护青年志愿服务主题示范活动 - 四川农业大学新闻网
+  - 上下文：以气候变化视角解锁文化遗产 “名人大讲堂”走进我校 - 四川农业大学新闻网
+- **服务**（出现 2 次）
+  - 上下文：我校师生参加“小青椒·共成长”成都市河湖水生态环境保护青年志愿服务主题示范活动 - 四川农业大学新闻网
+  - 上下文：中国环境报社完成武汉市生态环境保护综合执法支队委托专项课题研究，可面向各地提供生态环境执法定制化研究服务 - ThePaper.cn
+- **四川**（出现 2 次）
+  - 上下文：我校师生参加“小青椒·共成长”成都市河湖水生态环境保护青年志愿服务主题示范活动 - 四川农业大学新闻网
+  - 上下文：以气候变化视角解锁文化遗产 “名人大讲堂”走进我校 - 四川农业大学新闻网
+- **农业大学**（出现 2 次）
+  - 上下文：我校师生参加“小青椒·共成长”成都市河湖水生态环境保护青年志愿服务主题示范活动 - 四川农业大学新闻网
+  - 上下文：以气候变化视角解锁文化遗产 “名人大讲堂”走进我校 - 四川农业大学新闻网
+- **新闻网**（出现 2 次）
+  - 上下文：我校师生参加“小青椒·共成长”成都市河湖水生态环境保护青年志愿服务主题示范活动 - 四川农业大学新闻网
+  - 上下文：以气候变化视角解锁文化遗产 “名人大讲堂”走进我校 - 四川农业大学新闻网
+- **典型**（出现 2 次）
+  - 上下文：青海省第二轮第三批生态环境保护例行督察通报典型案例-政务公开 - 青海省人民政府
+  - 上下文：山西公布2026年第二批涉生态环境监测机构弄虚作假典型案例 - 新浪财经
+- **案例**（出现 2 次）
+  - 上下文：青海省第二轮第三批生态环境保护例行督察通报典型案例-政务公开 - 青海省人民政府
+  - 上下文：山西公布2026年第二批涉生态环境监测机构弄虚作假典型案例 - 新浪财经
+- **中国**（出现 2 次）
+  - 上下文：中国环境报社完成武汉市生态环境保护综合执法支队委托专项课题研究，可面向各地提供生态环境执法定制化研究服务 - ThePaper.cn
+  - 上下文：【豫政〔2026〕17号】河南省人民政府关于印发美丽河南建设“十五五”规划的通知 - 中国碳排放交易网
+- **ThePaper**（出现 2 次）
+  - 上下文：中国环境报社完成武汉市生态环境保护综合执法支队委托专项课题研究，可面向各地提供生态环境执法定制化研究服务 - ThePaper.cn
+  - 上下文：新污染物就在我们身边——揭开它的“神秘面纱”①｜什么是新污染物？ - ThePaper.cn
+- **签署**（出现 2 次）
+  - 上下文：建管集团与中建生态环境集团签署战略合作框架协议 - 搜狐网
+  - 上下文：生态环境部与中国银行股份有限公司签署合作备忘录 - 中华人民共和国生态环境部
+- **California**（出现 2 次）
+  - 上下文：Millions in California brace for ‘king tides’ and flooding amid cold snap
+  - 上下文：California faces more destructive king tides, peaking over holiday weekend
+- **king**（出现 2 次）
+  - 上下文：Millions in California brace for ‘king tides’ and flooding amid cold snap
+  - 上下文：California faces more destructive king tides, peaking over holiday weekend
+- **tides**（出现 2 次）
+  - 上下文：Millions in California brace for ‘king tides’ and flooding amid cold snap
+  - 上下文：California faces more destructive king tides, peaking over holiday weekend
+- **agricultural**（出现 2 次）
+  - 上下文：Spatial organization processes of emerging contaminant assemblages across hierarchical agricultural ditch-river networks in China during the growing season
+  - 上下文：Elevated N<sub>2</sub>O after fertilization–irrigation followed by enhanced CH<sub>4</sub> and CO<sub>2</sub> after rainfall along an agricultural drainage network
+- **Severe**（出现 2 次）
+  - 上下文：Severe weather threatens busy US holiday travel
+  - 上下文：As El Niño Bears Down, Great Barrier Reef Faces Severe Coral Beaching
+- **holiday**（出现 2 次）
+  - 上下文：Severe weather threatens busy US holiday travel
+  - 上下文：California faces more destructive king tides, peaking over holiday weekend
+- **Komsomolets**（出现 2 次）
+  - 上下文：Reply to McPhee-Shaw and Nowell: The release of radionuclides from the sunken nuclear submarine Komsomolets
+  - 上下文：Bottom-boundary-layer dynamics and the fate of particle-borne releases from Komsomolets
+- **Scientists**（出现 2 次）
+  - 上下文：Scientists discover a hidden weakness in “forever chemicals”
+  - 上下文：Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant
+- **discover**（出现 2 次）
+  - 上下文：Scientists discover a hidden weakness in “forever chemicals”
+  - 上下文：Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant
+
+---
+

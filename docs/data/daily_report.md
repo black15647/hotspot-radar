@@ -1,139 +1,133 @@
 # 环境学子雷达 - 每日热点报告
 
-**日期**：2026-12-23
-**总条目数**：32
+**日期**：2026-12-24
+**总条目数**：25
 
-**近7天见解**：近7天环境热点显示，气候变化与生态环境持续保持最为集中，合计占据近6成以上的讨论焦点，显示出公众对长期生存挑战的高度关注。污染治理与能源碳中和话题虽数量相对较少，但近期均出现明显上升趋势，反映出治理压力与转型步伐的双重关注。环境政策与科研学术作为支撑性热点，稳定贡献着行动指引与技术支撑。总体来看，
+**近7天见解**：近7天环境热点呈现“气候变化与生态环境”双轮驱动的特征，两大类合计占据近60%的关注度，显示出公众对长期趋势与当下生态的高度关注。污染治理与政策法规虽规模相对集中，但整体热度有所回落；能源转型与碳中和话题虽数量有限，但关联度正在上升，成为连接气候与产业的关键节点。科研学术热度保持平稳，
 
 ---
 
 ## 今日热点 TOP 10
 
-### 1. [新闻发布会预告｜湖北召开新闻发布会解读《湖北省生态环境保护“十五五”规划》 - 湖北省人民政府](https://news.google.com/rss/articles/CBMic0FVX3lxTE55Rk1EMHlQYU93OHQ5U05Va25paGVyUTBmdExNbFY2WGRRX09jdkVnR1BWcThUbmxBT0RTbmNpTE1nTlU4eDRod2ZZRVBJWGI2V0lJZ1lHR1dhbUZ2VzRmUEk0WkNBaDBmMjZxRGRlM05OdEU?oc=5)
+### 1. [环科院组织师生集中观看学习中国生态文明大讲堂第三讲 - 南京信息工程大学](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tdXAwU19EU2l4LV9QMWdIaUNmeEd0cVQ0OGxNaVFxYnRNcTFnYUJ0M3VLQ2d5ZTZnR0VaN242ZFRZMUFyRXVYMWpwV1VjZ0djcE9jTkF3TUpKdw?oc=5)
 
 - **来源**：Google News 环境保护
-- **热度**：87.0
-- **发布时间**：2026-12-23T01:58:00+00:00
-- **关键词**：生态环境, 环境保护
+- **热度**：85.3
+- **发布时间**：2026-12-24T11:30:37+00:00
 
-> 湖北省召开新闻发布会，重点解读《湖北省生态环境保护“十五五”规划》的相关内容。
+> 南京信息工程大学师生集中观看学习中国生态文明大讲堂第三讲，深入探讨生态文明建设理论与实践。
 
-**分析**：该条目涉及【湖北省生态环境保护】话题，因来源较权威且发布时间较新，热度上升。
+**分析**：该条目涉及【中国生态文明大讲堂】话题，因来源较权威且发布时间较新，热度上升。
 
 ---
 
-### 2. [Adaptive sampling can transform citizen science for biodiversity monitoring](https://iopscience.iop.org/article/10.1088/1748-9326/aece1d)
+### 2. [湖北发布丨未来五年，湖北这样刷新“生态颜值” - 湖北日报传媒集团](https://news.google.com/rss/articles/CBMiWEFVX3lxTE43a1NseFJ5N0FfZ0FORG9kMExlU1ZUZFZmTWdzbm96RW1DdkhHeHJZa0tIbHpYZDN0aVM5andpUElRUGxIYzN3RFRueTExdGxjc0lCVWpNWXo?oc=5)
 
-- **来源**：Environmental Research Letters
-- **热度**：86.6
-- **发布时间**：2026-12-23T00:00:00+00:00
-- **关键词**：生物多样性, 环境政策
+- **来源**：Google News 环境保护
+- **热度**：84.7
+- **发布时间**：2026-12-24T09:19:34+00:00
 
-> 有效的环境政策和管理依赖于能够检测生态变化并为保护行动提供依据的生物多样性监测。然而，监测资源有限，且现有数据在空间、时间和分类群上的分布仍不均衡。公民科学正日益成为地方、国家和国际政策制定中越来越重要的生物多样性信息来源。 但要充分发挥其潜力，需要采取既能战略性地提升观测价值，又不牺牲参与者灵活性的方法。本文认为，自适应采样（即根据现有数据确定下一步在何处、何时或采样什么）提供了一个这样的框架，它能根据未来观测对特定生态或保护问题的预期价值，动态地确定优先级。 我们回顾了若干新兴案例，这些案例证明了将公民科学工作导向信息需求的可行性，并探讨了未来的自适应采样如何需要将科学问题与参与者的动机相结合，同时运用行为引导机制。通过将生物多样性信息需求与未来的数据采集相联系，自适应采样能够强化公民科学作为生物多样性监测中一个响应迅速的组成部分的作用，并最终改善环境政策与管理所依据的证据基础。
+> 湖北日报发布未来五年湖北生态环境保护规划，重点刷新生态环境质量，提升生态系统整体美观度与健康水平。
 
-**分析**：该条目涉及【生物多样性监测】话题，因来源权威性高且发布时间较新，热度上升。
+**分析**：该条目涉及【湖北生态环境保护规划】话题，因来源较权威且发布时间较新，热度上升。
 
 ---
 
-### 3. [我校师生参加“小青椒·共成长”成都市河湖水生态环境保护青年志愿服务主题示范活动 - 四川农业大学新闻网](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ0dBSFNOTnhXOGMyc1ZzN2k1cTNxNGRXWjNCUmJvVC0wWVNuVE52b2NGTDE3N2Z1X2tnLWFRc3BaZDVaQWc3MkF4SjVXeC1CLVU5UWZ4NWFmZw?oc=5)
+### 3. [研究揭示气候变暖驱动湖泊磷物候与藻华提前机制 - 中国科学院](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCaG9UWXRYc2thMFZfZUVDNy1Sc3Jwbnk0eS1JTDVDemdGZUlzcUUxX3g2ZHF0NWtLRzBwMENhaXpHU1F3d3g2U3ZjR2dWekhqZDlPODRub2VFMkhIMGREN01scHM?oc=5)
 
-- **来源**：Google News 环境保护
-- **热度**：82.0
-- **发布时间**：2026-12-23T09:12:57+00:00
-- **关键词**：生态环境, 环境保护
+- **来源**：Google News 气候变化
+- **热度**：82.4
+- **发布时间**：2026-12-24T02:26:15+00:00
 
-> 四川农业大学师生参加“小青椒·共成长”主题活动，聚焦成都市河湖水生态环境保护的青年志愿服务。
+> 中国科学院研究揭示气候变暖如何加速湖泊磷循环与藻类生长，导致藻华提前出现，阐明了气候变化对水体富营养化的具体机制。
 
-**分析**：该条目涉及【河湖水生态环境保护】话题，因来源较权威且发布时间较新，热度上升。
+**分析**：该条目涉及【气候变暖】话题，因来源较权威且发布时间较新，热度上升。
 
 ---
 
-### 4. [青海省第二轮第三批生态环境保护例行督察通报典型案例-政务公开 - 青海省人民政府](https://news.google.com/rss/articles/CBMickFVX3lxTFBxSW1LQndQdXg2RDdwSldWWW9QYmR3VHo4WVp0cy1hVmdxX1V2MTE3UFJtR25HcEhQWDI3cFZ3d1JTU0F4VktjWnRSbWtmOGdZM2xJRkE1RHlxSFk1UUlvSF9lcmdWVE5uTG5veXdDVVFiZw?oc=5)
+### 4. [“同绘美丽上海•共筑绿色转型”， 政银研协同聚力共促上海绿色高质量发展2026-12-23 - 上海市人民政府](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbksyc0k0TE1UWXI3a0NMR3FqVk9DY3lNTlNTWXhiOVFGSHAwaEtCamN5RlFoZW5VTmJlLWxia1ZFTHNKZFhYeTkxNUlFWkM1OF9uTy1aMHFuSkdzODdvQWJITk5PMlNBTTY2WW50azZmR21TSVg0TzZKa0RURzJFdWdQVXJIYkFfRmc?oc=5)
 
-- **来源**：Google News 环境保护
+- **来源**：Google News 生态环境
 - **热度**：81.8
-- **发布时间**：2026-12-23T10:57:00+00:00
+- **发布时间**：2026-12-24T08:53:55+00:00
+
+> 上海市人民政府联合政银研机构举办活动，聚焦绿色转型与高质量发展，旨在共同推动上海生态文明建设与经济可持续发展。
+
+**分析**：该条目涉及【绿色转型】话题，因来源较权威且发布时间较新，热度上升。
+
+---
+
+### 5. [《极端天气气候灾害风险评估模型系统及企业解决方案》发布：为应对常态化的极端天气风险提供切实可用的防控解决方案 - 中国日报网](https://news.google.com/rss/articles/CBMifEFVX3lxTE1uRi1jdWU3c0dHZTgyMnd6dGlMZkV6RTEwbDZ0eFl3VnktMTNLNVUtMFBaY21EZGRwdkhvenhQU1JSckhVR3N1QUVFdF9reFJVTV8zcElzbFpUdG1HRVQwbVp4Qk1EVWRrWldPUG42Y3ZzTjJ5R1VuMVotR3E?oc=5)
+
+- **来源**：Google News 气候变化
+- **热度**：80.5
+- **发布时间**：2026-12-24T07:32:19+00:00
+
+> 中国日报网发布极端天气气候灾害风险评估模型系统及企业解决方案，旨在通过技术手段为应对常态化极端天气风险提供可靠的防控与应对方案。
+
+**分析**：该条目涉及【极端天气】话题，因来源较权威且发布时间较新，热度上升。
+
+---
+
+### 6. [青海省第二轮第三批生态环境保护例行督察通报典型案例 - 青海新闻网](https://news.google.com/rss/articles/CBMidEFVX3lxTE1wZlo4aFhvRmZ5VWlWYzNQemtQMmFMc2ZNdHF4MnRRcjI4R0t5d0NNaS1Za2N1bnA2d0ZiMUotZjgtX3VxZjlLSmIxUVBkTFNsYnNDWWEweWlkbzFnNkdKck1mRUhUcWdXeVFXcF93aW1HbTV0?oc=5)
+
+- **来源**：Google News 环境保护
+- **热度**：80.0
+- **发布时间**：2026-12-24T02:37:50+00:00
 - **关键词**：生态环境, 环境保护, 督察
 
-> 青海省发布第二轮第三批生态环境保护例行督察通报，公布一批典型案例。
+> 青海省生态环境保护例行督察通报了第二轮第三批典型案例，旨在推动生态环境问题整改，强化监管力度，保障生态安全。
 
 **分析**：该条目涉及【生态环境保护例行督察】话题，因来源较权威且发布时间较新，热度上升。
 
 ---
 
-### 5. [中国环境报社完成武汉市生态环境保护综合执法支队委托专项课题研究，可面向各地提供生态环境执法定制化研究服务 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VVFVtbU83eVl1WS1FTjA3NmdxYWZlcjJiUDFMcllPem5jY2c4ZkNfQ09PSThMd3pNM19VMnhkTG9vU19qOXY0Mll6aG5iV0t4SmFDREE3dUhXQmZjV3NrZA?oc=5)
+### 7. [资源与环境工程学院与中铁隧道局六处工程分公司共建就业实习基地 - 合肥工业大学新闻网](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPQV9JSk9rSlVJTy1nZlBJZ1pHUGNiU1R1MUlYVmhXVmU1bmFlNi1SdzI4WF9rNV9zdGdsVzlWUmNhRkhrYlptY1RvWk5Fc3VmWDY2VmlZWQ?oc=5)
 
-- **来源**：Google News 环境保护
-- **热度**：81.5
-- **发布时间**：2026-12-23T07:34:03+00:00
-- **关键词**：生态环境, 环境保护
+- **来源**：Google News 环境校招实习
+- **热度**：78.3
+- **发布时间**：2026-12-23T13:25:25+00:00
+- **关键词**：实习, 环境工程
 
-> 中国环境报社完成武汉市生态环境保护综合执法支队委托的专项课题研究，提供可定制的生态环境执法研究服务。
+> 资源与环境工程学院与中铁隧道局六处工程分公司合作，共建就业实习基地，旨在促进学生实践锻炼，拓宽就业渠道，服务行业人才培养。
 
-**分析**：该条目涉及【生态环境保护综合执法支队】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 6. [One of the biggest ozone holes in nearly 50 years has formed over Antarctica](https://www.sciencedaily.com/releases/2026/12/261220024128.htm)
-
-- **来源**：ScienceDaily 环境科学
-- **热度**：79.3
-- **发布时间**：2026-12-21T10:18:40+00:00
-- **关键词**：臭氧
-
-> 受一个异常强劲且持久的极地涡旋影响，南极臭氧层空洞已膨胀至近半个世纪以来最大规模之一。然而，卫星观测数据显示了一个令人欣慰的消息：臭氧层的长期恢复仍按计划进行。
-
-**分析**：该条目涉及【臭氧层】话题，因来源权威性高且多家媒体同题报道，热度上升。
+**分析**：该条目涉及【资源与环境工程学院】话题，因来源较权威，热度上升。
 
 ---
 
-### 7. [建管集团与中建生态环境集团签署战略合作框架协议 - 搜狐网](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkJKaEtVSlg1YzJZRzcyMnpDdW9sRF9KYmZBc2Q1MTBUUjltd0FVYUhFZm1xUDVPbGdCc3h6WFM2TVlSbkN3WFRqaVgxQkxpYVJBcVV4NnJ1NndvZGxRb1BHRmdnZHFxZ2pOMGx3SFNVdkliVU9SQWtDcHVPN3dKSzd6dm5PR09Z?oc=5)
-
-- **来源**：Google News 生态环境
-- **热度**：79.0
-- **发布时间**：2026-12-23T08:17:45+00:00
-- **关键词**：生态环境
-
-> 建管集团与中建生态环境集团签署战略合作框架协议，双方将在生态环境领域开展深度合作。
-
-**分析**：该条目涉及【中建生态环境集团】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 8. [Divergent regimes of summer heatwaves over South Asia: drying in the west vs moistening in the east and asynchronous onset](https://iopscience.iop.org/article/10.1088/1748-9326/aeccfa)
+### 8. [Do CMIP6 models reliably represent tropical lightning activity using cloud-top height based parameterizations?](https://iopscience.iop.org/article/10.1088/1748-9326/aecd98)
 
 - **来源**：Environmental Research Letters
-- **热度**：78.6
+- **热度**：75.2
+- **发布时间**：2026-12-22T00:00:00+00:00
+
+> 闪电是地球系统模型中最难模拟的大气现象之一。本研究针对七个CMIP6模型中的热带闪电闪烁率密度（LFRD），结合“热带降水测量任务”闪电成像传感器/OTD卫星观测数据，进行了系统性的多模型评估。 由于仅有四个CMIP6模型采用Price和Rind（1992）方案显式模拟LFRD，因此本评估通过基于日均对流云顶高度（CTH）的离线诊断方法估算LFRD，从而扩大了评估范围。 测试结果证实，日均CTH能够稳健地诊断出与卫星观测结果一致的闪电气候学特征。只有CESM和MRI模型在很大程度上再现了观测到的闪电分布模式。 各模型在LFRD表征方面仍存在显著的当前偏差，这限制了人们对未来CMIP6闪电预测的信心。模型性能似乎较少取决于采用离线诊断还是显式模拟，而更多取决于模型准确表征对流环境的能力，特别是云顶压力和云冰分布。
+
+**分析**：该条目涉及【科研学术】话题，因来源权威性高，热度上升。
+
+---
+
+### 9. [Submesoscale eddy trapping supports planktonic activity beyond the coastal upwelling zone](https://www.pnas.org/doi/abs/10.1073/pnas.2617570123?af=R)
+
+- **来源**：PNAS 环境科学
+- **热度**：73.3
+- **发布时间**：2026-12-22T08:00:00+00:00
+- **关键词**：生态系统
+
+> 《美国国家科学院院刊》，，，2026年12月。意义：小尺度海洋过程日益被公认为海洋变异性和海洋生态系统的重要驱动因素。在此，我们结合亚中尺度流速观测数据和生物测量数据，证明……
+
+**分析**：该条目涉及【海洋生态系统】话题，因来源权威性高，热度上升。
+
+---
+
+### 10. [Systematic review of European cities’ responses to drought](https://iopscience.iop.org/article/10.1088/1748-9326/aec897)
+
+- **来源**：Environmental Research Letters
+- **热度**：72.8
 - **发布时间**：2026-12-23T00:00:00+00:00
 
-> 南亚的极端高温通常被视为一种单一灾害，但我们的研究结果表明，受区域水文气候和季风演变的影响，存在两种在物理机制上截然不同的干热浪和湿热浪模式。 通过利用ERA5（1979–2025）数据集和21个CMIP6模型，我们发现阿富汗–巴基斯坦及印度西北部地区的干热浪正在加剧，当地趋势值超过0.2天/年，且81.4%的干热浪天数集中在5月至6月。 南亚东部、沿海及半岛地区湿热浪事件频发，且持续至季风季节。上游波传播、高压脊增强以及约0.8 °C day−1的局部气温趋势与干热浪事件的变暖相关，其变暖幅度可达约3 K。 湿热浪事件伴随约1–2 g kg⁻¹的湿度异常、短波和潜热交换增强以及水蒸气协同放大。 到2100年，在SSP2–4.5情景下，热浪日数的集合平均年数将达到每年约45–50个干热浪日和约40–45个湿热浪日，而在SSP5–8.5情景下，这种增强趋势更为显著。 综合来看，这些发现揭示了南亚西北部干热极端事件与更东部的湿热极端事件之间存在受季风调制的空间和季节性差异，并伴随着截然不同的环流、大气湿度和地表能量响应。
+> 城市干旱正日益成为整个欧洲关注的问题，特别是在2026年和2022年的干旱之后，这些干旱暴露了各城市在应对准备方面存在显著差异。尽管干旱适应策略正在逐步形成，但应对措施仍显零散，且各地区之间差异显著。 本文对欧洲城市的干旱适应策略进行了系统性综述，分析了2015年至2025年间发表的37篇经同行评审的文章。综述结果显示，地中海沿岸城市的经验占据主导地位，这反映出这些城市面临更高的干旱风险、人口压力以及旅游业驱动的需求。 西欧和中欧城市正日益面临间歇性干旱，而北欧和东欧地区的相关研究仍显不足。 适应措施因城市类型而异：萎缩型或成熟型城市优先考虑提高效率和减少漏损，而发展型城市和大都市则实施更广泛的措施组合，包括海水淡化、资源多元化、基于自然的解决方案以及需求管理，但往往受到体制分散的制约。 这些应对措施可归纳为三种与城市类型相关的常见干旱应对模式，融合了反应性、前瞻性和转型性逻辑，以应对不同的干旱框架：基础设施性能、水安全以及区域碎片化。 我们识别出三大主要行动缺口：(1) 治理与制度能力；(2) 资金与投资不足；(3) 社会接受度与公平性。
 
-**分析**：该条目涉及【干热浪】话题，因来源权威性高且发布时间较新，热度上升。
-
----
-
-### 9. [山西公布2026年第二批涉生态环境监测机构弄虚作假典型案例 - 新浪财经](https://news.google.com/rss/articles/CBMifkFVX3lxTE9qeHVseGYtMTVBVGhLd2VCMXNRaUxIM3F6aXFJdXdsTHJvTk9KYms0VklscmNfOWI1bG5DZmloNVlpelN1WWFpYWdmNkEwelk0N3hDWnpGQ3JPMUJxNW8zQkNTLWdmcmRMenFjaGdrSjdVZ2lVbmdrQmdhSU9rZw?oc=5)
-
-- **来源**：Google News 生态环境
-- **热度**：78.2
-- **发布时间**：2026-12-22T10:44:56+00:00
-- **关键词**：生态环境, 环境监测
-
-> 山西省生态环境厅公布第二批涉生态环境监测机构弄虚作假典型案例，重点曝光监测数据造假行为，旨在严厉打击监测领域违法违规问题，保障生态环境监测数据真实性和权威性。
-
-**分析**：该条目涉及【山西省生态环境厅】话题，因来源较权威且话题稀缺度高，热度上升。
-
----
-
-### 10. [新污染物就在我们身边——揭开它的“神秘面纱”①｜什么是新污染物？ - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MNGhWMEEycERTSmMzM0xkempJVlBSWFFxNE05YW1FVXgzdWRZYmVWNmRTY0xIM1BMeTE1YjZMb3l6azdfdEdFQmpFSTBFLWRYMnZDaUNLODdISE1lN1U4Vg?oc=5)
-
-- **来源**：Google News 环境污染
-- **热度**：78.2
-- **发布时间**：2026-12-22T15:17:00+00:00
-- **关键词**：新污染物
-
-> 文章揭示新污染物的定义、特征及其在环境中的分布与风险，重点介绍了新污染物的识别方法和对生态环境及人体健康的潜在威胁，旨在提高公众对新兴污染问题的认知。
-
-**分析**：该条目涉及【新污染物】话题，因来源较权威且多家媒体同题报道，热度上升。
+**分析**：该条目涉及【干旱适应】话题，因来源权威性高，热度上升。
 
 ---

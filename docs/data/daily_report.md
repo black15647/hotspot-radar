@@ -1,133 +1,139 @@
 # 环境学子雷达 - 每日热点报告
 
-**日期**：2026-12-24
-**总条目数**：25
+**日期**：2026-12-25
+**总条目数**：33
 
-**近7天见解**：近7天环境热点呈现“气候变化与生态环境”双轮驱动的特征，两大类合计占据近60%的关注度，显示出公众对长期趋势与当下生态的高度关注。污染治理与政策法规虽规模相对集中，但整体热度有所回落；能源转型与碳中和话题虽数量有限，但关联度正在上升，成为连接气候与产业的关键节点。科研学术热度保持平稳，
+**近7天见解**：近7天环境热点呈现“气候变化、生态环境、污染治理”三大类集中，其中气候变化类条目最为集中，生态环境与污染治理类呈现明显上升态势，整体热点分布显示出生态治理与应对气候挑战的双重主导特征。
 
 ---
 
 ## 今日热点 TOP 10
 
-### 1. [环科院组织师生集中观看学习中国生态文明大讲堂第三讲 - 南京信息工程大学](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tdXAwU19EU2l4LV9QMWdIaUNmeEd0cVQ0OGxNaVFxYnRNcTFnYUJ0M3VLQ2d5ZTZnR0VaN242ZFRZMUFyRXVYMWpwV1VjZ0djcE9jTkF3TUpKdw?oc=5)
-
-- **来源**：Google News 环境保护
-- **热度**：85.3
-- **发布时间**：2026-12-24T11:30:37+00:00
-
-> 南京信息工程大学师生集中观看学习中国生态文明大讲堂第三讲，深入探讨生态文明建设理论与实践。
-
-**分析**：该条目涉及【中国生态文明大讲堂】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 2. [湖北发布丨未来五年，湖北这样刷新“生态颜值” - 湖北日报传媒集团](https://news.google.com/rss/articles/CBMiWEFVX3lxTE43a1NseFJ5N0FfZ0FORG9kMExlU1ZUZFZmTWdzbm96RW1DdkhHeHJZa0tIbHpYZDN0aVM5andpUElRUGxIYzN3RFRueTExdGxjc0lCVWpNWXo?oc=5)
-
-- **来源**：Google News 环境保护
-- **热度**：84.7
-- **发布时间**：2026-12-24T09:19:34+00:00
-
-> 湖北日报发布未来五年湖北生态环境保护规划，重点刷新生态环境质量，提升生态系统整体美观度与健康水平。
-
-**分析**：该条目涉及【湖北生态环境保护规划】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 3. [研究揭示气候变暖驱动湖泊磷物候与藻华提前机制 - 中国科学院](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCaG9UWXRYc2thMFZfZUVDNy1Sc3Jwbnk0eS1JTDVDemdGZUlzcUUxX3g2ZHF0NWtLRzBwMENhaXpHU1F3d3g2U3ZjR2dWekhqZDlPODRub2VFMkhIMGREN01scHM?oc=5)
-
-- **来源**：Google News 气候变化
-- **热度**：82.4
-- **发布时间**：2026-12-24T02:26:15+00:00
-
-> 中国科学院研究揭示气候变暖如何加速湖泊磷循环与藻类生长，导致藻华提前出现，阐明了气候变化对水体富营养化的具体机制。
-
-**分析**：该条目涉及【气候变暖】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 4. [“同绘美丽上海•共筑绿色转型”， 政银研协同聚力共促上海绿色高质量发展2026-12-23 - 上海市人民政府](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbksyc0k0TE1UWXI3a0NMR3FqVk9DY3lNTlNTWXhiOVFGSHAwaEtCamN5RlFoZW5VTmJlLWxia1ZFTHNKZFhYeTkxNUlFWkM1OF9uTy1aMHFuSkdzODdvQWJITk5PMlNBTTY2WW50azZmR21TSVg0TzZKa0RURzJFdWdQVXJIYkFfRmc?oc=5)
+### 1. [生态环境部等部门联合印发《县城黑臭水体治理攻坚行动计划》 - 中国新闻网](https://news.google.com/rss/articles/CBMiaEFVX3lxTE16cmR1aC00Z05uMURPbXVIblZvQUd6TUFqOXVuOWdfS3R0T083X01wd3pfMFBCSjhjbjgtaWE0TjZUMVNTMldrczktT3E4ZnJZUTdGVlJRa0FZdjJPbmhXV2wyMkkyLVdG?oc=5)
 
 - **来源**：Google News 生态环境
-- **热度**：81.8
-- **发布时间**：2026-12-24T08:53:55+00:00
+- **热度**：88.4
+- **发布时间**：2026-12-25T10:26:30+00:00
+- **关键词**：生态环境
 
-> 上海市人民政府联合政银研机构举办活动，聚焦绿色转型与高质量发展，旨在共同推动上海生态文明建设与经济可持续发展。
+> 生态环境部等部门联合印发《县城黑臭水体治理攻坚行动计划》，旨在通过系统治理提升县城水体生态环境质量。
 
-**分析**：该条目涉及【绿色转型】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 5. [《极端天气气候灾害风险评估模型系统及企业解决方案》发布：为应对常态化的极端天气风险提供切实可用的防控解决方案 - 中国日报网](https://news.google.com/rss/articles/CBMifEFVX3lxTE1uRi1jdWU3c0dHZTgyMnd6dGlMZkV6RTEwbDZ0eFl3VnktMTNLNVUtMFBaY21EZGRwdkhvenhQU1JSckhVR3N1QUVFdF9reFJVTV8zcElzbFpUdG1HRVQwbVp4Qk1EVWRrWldPUG42Y3ZzTjJ5R1VuMVotR3E?oc=5)
-
-- **来源**：Google News 气候变化
-- **热度**：80.5
-- **发布时间**：2026-12-24T07:32:19+00:00
-
-> 中国日报网发布极端天气气候灾害风险评估模型系统及企业解决方案，旨在通过技术手段为应对常态化极端天气风险提供可靠的防控与应对方案。
-
-**分析**：该条目涉及【极端天气】话题，因来源较权威且发布时间较新，热度上升。
+**分析**：该条目涉及【生态环境部】话题，因来源较权威且发布时间较新，热度上升。
 
 ---
 
-### 6. [青海省第二轮第三批生态环境保护例行督察通报典型案例 - 青海新闻网](https://news.google.com/rss/articles/CBMidEFVX3lxTE1wZlo4aFhvRmZ5VWlWYzNQemtQMmFMc2ZNdHF4MnRRcjI4R0t5d0NNaS1Za2N1bnA2d0ZiMUotZjgtX3VxZjlLSmIxUVBkTFNsYnNDWWEweWlkbzFnNkdKck1mRUhUcWdXeVFXcF93aW1HbTV0?oc=5)
+### 2. [湖北召开新闻发布会解读《湖北省生态环境保护“十五五”规划》 - 湖北省人民政府](https://news.google.com/rss/articles/CBMidEFVX3lxTE84cFpINUZKUXV1dWNCQXYtaFJKZlJsakk5MnlPN0l3cU53SV9GYTV2bUNtb0tDU2xlXzU3cGw4Mm5nRDFxVEJ1VVhONzQ0MC16bl9RSXRFM2R6bUh4YzNsOEp1NkpWS1haYl85cVZiVENKNS1i?oc=5)
 
 - **来源**：Google News 环境保护
-- **热度**：80.0
-- **发布时间**：2026-12-24T02:37:50+00:00
+- **热度**：88.0
+- **发布时间**：2026-12-25T06:43:04+00:00
+- **关键词**：生态环境, 环境保护
+
+> 湖北省召开新闻发布会解读《生态环境保护“十五五”规划》，聚焦规划目标与重点任务，推动全省生态文明建设。
+
+**分析**：该条目涉及【湖北省生态环境保护】话题，因来源较权威且发布时间较新，热度上升。
+
+---
+
+### 3. [生态环境部公布2026年11月全国环境空气质量状况 - 京报网](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qLVhSbGloeWpzQjAyTHM0VE5UdkFlOWhfR3ZiOHFOc1BaV3hyRDlwMDRvZmN6UGR5dUZXU3owNzMzZjdLak9sbHoyUEN4SFJ5MWlFaENLNWxKT2lxbEE?oc=5)
+
+- **来源**：Google News 环境污染
+- **热度**：83.5
+- **发布时间**：2026-12-25T09:17:42+00:00
+- **关键词**：生态环境
+
+> 生态环境部公布2026年11月全国环境空气质量状况，发布最新空气污染数据，为公众提供参考依据。
+
+**分析**：该条目涉及【生态环境部】话题，因来源较权威且发布时间较新，热度上升。
+
+---
+
+### 4. [Trump administration to scrap rules around preventing methane emissions](https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules)
+
+- **来源**：The Guardian Environment
+- **热度**：82.5
+- **发布时间**：2026-12-24T13:00:25+00:00
+- **关键词**：温室气体, 环境保护
+
+> 美国环保署（EPA）提议废除拜登政府时期推出的“甲烷超级排放源”计划。特朗普政府准备取消要求行业检测和防止甲烷排放的规定——甲烷是一种强效的温室气体，其绝大多数排放量仅来自少数几家石油和天然气运营商。特朗普领导下的美国环境保护署（EPA）已提议废除“甲烷超级排放源计划”。该计划由乔·拜登政府推出，旨在让第三方机构识别甲烷泄漏，并要求油气公司在五天内对这些泄漏进行调查。继续阅读...
+
+**分析**：该条目涉及【methane emissions】话题，因来源权威性高且话题稀缺度高，热度上升。
+
+---
+
+### 5. [最高检：十二年来办理海洋生态环境保护公益诉讼案5300余件 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TcGh0YmJKM3RZQVQ2ZGNUbDVhMS0wZlZvWFdpa0VyNTBLdFRadV9FWElxMy1LMnN1dHJxNUFqcU9FVmw1cTBXZXAtYVQxWUhyTjNuTl9UejkwSjFKRDlVMg?oc=5)
+
+- **来源**：Google News 环境保护
+- **热度**：82.2
+- **发布时间**：2026-12-25T07:44:11+00:00
+- **关键词**：生态环境, 环境保护
+
+> 最高检报告十二年来办理海洋生态环境保护公益诉讼案5300余件，彰显司法履职成效，保护海洋生态环境。
+
+**分析**：该条目涉及【海洋生态环境保护公益诉讼】话题，因来源较权威且发布时间较新，热度上升。
+
+---
+
+### 6. [安徽省通报第三轮中央生态环境保护督察移交问题追责问责情况 - 凤凰网安徽](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iajhnRkZqaXpqcXV5NmJCVWQ2QW0xanVfVHBjbS1aYzd5Xy1rSlRrbXY1bG45QmRMaFJBWURUNU5fVDFWVHEybGp3?oc=5)
+
+- **来源**：Google News 环境保护
+- **热度**：81.4
+- **发布时间**：2026-12-25T10:03:20+00:00
 - **关键词**：生态环境, 环境保护, 督察
 
-> 青海省生态环境保护例行督察通报了第二轮第三批典型案例，旨在推动生态环境问题整改，强化监管力度，保障生态安全。
+> 安徽省通报第三轮中央生态环境保护督察移交问题追责问责情况，明确责任落实与整改成效，推动生态环境保护责任落实。
 
-**分析**：该条目涉及【生态环境保护例行督察】话题，因来源较权威且发布时间较新，热度上升。
+**分析**：该条目涉及【第三轮中央生态环境保护督察】话题，因来源较权威且发布时间较新，热度上升。
 
 ---
 
-### 7. [资源与环境工程学院与中铁隧道局六处工程分公司共建就业实习基地 - 合肥工业大学新闻网](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPQV9JSk9rSlVJTy1nZlBJZ1pHUGNiU1R1MUlYVmhXVmU1bmFlNi1SdzI4WF9rNV9zdGdsVzlWUmNhRkhrYlptY1RvWk5Fc3VmWDY2VmlZWQ?oc=5)
+### 7. [深圳市生态环境局关于确定深圳市深化近零碳排放区第二批试点项目名单的通知 - 深圳政府在线](https://news.google.com/rss/articles/CBMid0FVX3lxTFBmNXBhMjFxOVJwYUljcWZPVVU4VGFBZ3o1MFpxUlBMMWIzOU5xYXV5bDFueC1QZWxWbXAwVHFGRzFWQ0xjOUFGQWdKVWN2eDBQVEhwVHhwRkczUGIxTnphbWQ0cFpmamw3UjlLVGtaWjhhZXRWYzcw?oc=5)
 
-- **来源**：Google News 环境校招实习
+- **来源**：Google News 生态环境
+- **热度**：78.8
+- **发布时间**：2026-12-25T06:58:00+00:00
+- **关键词**：碳排放, 生态环境
+
+> 深圳市生态环境局发布通知，确定第二批深化近零碳排放区试点项目名单，旨在推动城市碳达峰碳中和目标实施。
+
+**分析**：该条目涉及【深圳市生态环境局】话题，因来源较权威且发布时间较新，热度上升。
+
+---
+
+### 8. [Co-development of interdisciplinary insights on overshoot pathways](https://iopscience.iop.org/article/10.1088/1748-9326/aec895)
+
+- **来源**：Environmental Research Letters
 - **热度**：78.3
-- **发布时间**：2026-12-23T13:25:25+00:00
-- **关键词**：实习, 环境工程
+- **发布时间**：2026-12-24T00:00:00+00:00
+- **关键词**：气候变化
 
-> 资源与环境工程学院与中铁隧道局六处工程分公司合作，共建就业实习基地，旨在促进学生实践锻炼，拓宽就业渠道，服务行业人才培养。
+> At the 2025 Overshoot Conference, eight high-level theses were co-developed by the participants, highlighting Earth-system and socio-ecological irreversibility of overshoot consequences, as well as the benefits of attempting long-term global warming reversal. Participants’ expectations, polled before and after the conference, map onto the lower and u
 
-**分析**：该条目涉及【资源与环境工程学院】话题，因来源较权威，热度上升。
+**分析**：该条目涉及【气候变化】话题，因来源权威性高，热度上升。
 
 ---
 
-### 8. [Do CMIP6 models reliably represent tropical lightning activity using cloud-top height based parameterizations?](https://iopscience.iop.org/article/10.1088/1748-9326/aecd98)
+### 9. [Adaptive sampling can transform citizen science for biodiversity monitoring](https://iopscience.iop.org/article/10.1088/1748-9326/aece1d)
 
 - **来源**：Environmental Research Letters
-- **热度**：75.2
-- **发布时间**：2026-12-22T00:00:00+00:00
-
-> 闪电是地球系统模型中最难模拟的大气现象之一。本研究针对七个CMIP6模型中的热带闪电闪烁率密度（LFRD），结合“热带降水测量任务”闪电成像传感器/OTD卫星观测数据，进行了系统性的多模型评估。 由于仅有四个CMIP6模型采用Price和Rind（1992）方案显式模拟LFRD，因此本评估通过基于日均对流云顶高度（CTH）的离线诊断方法估算LFRD，从而扩大了评估范围。 测试结果证实，日均CTH能够稳健地诊断出与卫星观测结果一致的闪电气候学特征。只有CESM和MRI模型在很大程度上再现了观测到的闪电分布模式。 各模型在LFRD表征方面仍存在显著的当前偏差，这限制了人们对未来CMIP6闪电预测的信心。模型性能似乎较少取决于采用离线诊断还是显式模拟，而更多取决于模型准确表征对流环境的能力，特别是云顶压力和云冰分布。
-
-**分析**：该条目涉及【科研学术】话题，因来源权威性高，热度上升。
-
----
-
-### 9. [Submesoscale eddy trapping supports planktonic activity beyond the coastal upwelling zone](https://www.pnas.org/doi/abs/10.1073/pnas.2617570123?af=R)
-
-- **来源**：PNAS 环境科学
-- **热度**：73.3
-- **发布时间**：2026-12-22T08:00:00+00:00
-- **关键词**：生态系统
-
-> 《美国国家科学院院刊》，，，2026年12月。意义：小尺度海洋过程日益被公认为海洋变异性和海洋生态系统的重要驱动因素。在此，我们结合亚中尺度流速观测数据和生物测量数据，证明……
-
-**分析**：该条目涉及【海洋生态系统】话题，因来源权威性高，热度上升。
-
----
-
-### 10. [Systematic review of European cities’ responses to drought](https://iopscience.iop.org/article/10.1088/1748-9326/aec897)
-
-- **来源**：Environmental Research Letters
-- **热度**：72.8
+- **热度**：78.0
 - **发布时间**：2026-12-23T00:00:00+00:00
+- **关键词**：生物多样性, 环境政策
 
-> 城市干旱正日益成为整个欧洲关注的问题，特别是在2026年和2022年的干旱之后，这些干旱暴露了各城市在应对准备方面存在显著差异。尽管干旱适应策略正在逐步形成，但应对措施仍显零散，且各地区之间差异显著。 本文对欧洲城市的干旱适应策略进行了系统性综述，分析了2015年至2025年间发表的37篇经同行评审的文章。综述结果显示，地中海沿岸城市的经验占据主导地位，这反映出这些城市面临更高的干旱风险、人口压力以及旅游业驱动的需求。 西欧和中欧城市正日益面临间歇性干旱，而北欧和东欧地区的相关研究仍显不足。 适应措施因城市类型而异：萎缩型或成熟型城市优先考虑提高效率和减少漏损，而发展型城市和大都市则实施更广泛的措施组合，包括海水淡化、资源多元化、基于自然的解决方案以及需求管理，但往往受到体制分散的制约。 这些应对措施可归纳为三种与城市类型相关的常见干旱应对模式，融合了反应性、前瞻性和转型性逻辑，以应对不同的干旱框架：基础设施性能、水安全以及区域碎片化。 我们识别出三大主要行动缺口：(1) 治理与制度能力；(2) 资金与投资不足；(3) 社会接受度与公平性。
+> 有效的环境政策和管理依赖于能够检测生态变化并为保护行动提供依据的生物多样性监测。然而，监测资源有限，且现有数据在空间、时间和分类群上的分布仍不均衡。公民科学为地方、国家和国际层面的政策制定提供了日益重要的生物多样性信息来源。 但要充分发挥其潜力，需要采取既能战略性地提升观测价值，又不牺牲参与者灵活性的方法。本文认为，自适应采样（即根据现有数据确定下一步在何处、何时或采样什么）提供了一个这样的框架，它能根据未来观测对特定生态或保护问题的预期价值，动态地确定优先级。 我们回顾了若干新兴案例，这些案例证明了将公民科学工作导向信息需求的可行性，并探讨了未来的自适应采样如何需要将科学问题与参与者的动机相结合，同时运用行为引导机制。通过将生物多样性信息需求与未来的数据采集相衔接，自适应采样能够强化公民科学作为生物多样性监测中具有响应性的组成部分的作用，并最终改善环境政策与管理所依据的证据基础。
 
-**分析**：该条目涉及【干旱适应】话题，因来源权威性高，热度上升。
+**分析**：该条目涉及【生物多样性监测】话题，因来源权威性高且话题稀缺度高，热度上升。
+
+---
+
+### 10. [DR Congo floods kill at least 115 in Kinshasa](https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss)
+
+- **来源**：BBC 科学与环境
+- **热度**：75.9
+- **发布时间**：2026-12-24T23:14:26+00:00
+
+> 官员表示，本周部分遇难者是溺水身亡，还有一些人是触电身亡或因建筑物倒塌而丧生。
+
+**分析**：该条目涉及【洪水】话题，因来源权威性高且发布时间较新，热度上升。
 
 ---

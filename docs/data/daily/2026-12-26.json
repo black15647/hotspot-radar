@@ -1,0 +1,550 @@
+{
+  "report_date": "2026-12-26",
+  "site_name": "环境学子雷达",
+  "total_items": 25,
+  "snapshot_items": 10,
+  "category_stats": {
+    "生态环境": {
+      "count": 7,
+      "total_heat": 513.5
+    },
+    "环境政策": {
+      "count": 2,
+      "total_heat": 162.5
+    },
+    "污染治理": {
+      "count": 5,
+      "total_heat": 355.4
+    },
+    "气候变化": {
+      "count": 7,
+      "total_heat": 482.9
+    },
+    "水处理": {
+      "count": 1,
+      "total_heat": 73.5
+    },
+    "科研学术": {
+      "count": 1,
+      "total_heat": 69.4
+    },
+    "其他": {
+      "count": 2,
+      "total_heat": 124.6
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 23,
+  "failed_sources": 2,
+  "week_total_items": 195,
+  "week_new_keywords": 81,
+  "policy_ratio": 5.6,
+  "items": [
+    {
+      "title": "湖北发布生态环境保护“十五五”规划 明确美丽中国先行区建设时间表 - 人民网－湖北频道",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WU2ZUc3NZb3BlaU5iTjBGSUJIcW9hSlhFbnU1RWFoZThGWG1aQlEyMlhUQzRGRFQtX3ZST01kNzlTcFdzV0w5R1ctVDZyZVN0bnBMbUJsUWJsdW9tMExnWHUzSTRQUDZHSUE?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-25T01:51:00+00:00",
+      "hotness": 84.9,
+      "score_v1": 31.09,
+      "score_v2": 84.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 7.04,
+        "topic_score": 12.22,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 15.56,
+        "info_score": 5.0,
+        "base": 40.84,
+        "base_max": 70.0,
+        "time_factor": 0.6742,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 4,
+        "event_media_count": 4,
+        "event_cluster_source": "ai",
+        "origin_source": "人民网－湖北频道",
+        "raw": 27.53,
+        "display_score": 84.9,
+        "display_mode": "absolute"
+      },
+      "summary": "明确美丽中国先行区建设时间表，聚焦生态文明建设规划",
+      "analysis": "",
+      "topic_tags": [
+        "湖北生态环境保护规划",
+        "生态文明建设"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护"
+      ]
+    },
+    {
+      "title": "厅长当面听取博主“渔猎齐哥”意见 支持环保监督建言 - 中华网新闻",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5obmxXZEowZnh0MnkwU0ZmS2h2UWdUeGpEM3FFMUlrbUpWdFBKOVItY21FSGlIc2Qxc2UyRERQRy1palN6TkdTRnBmYmlEN0dlMXNOVWtNMWZuR1lmS3JYUFhCYzQwNm5tSFF1ZEE1eVQ?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-26T10:08:40+00:00",
+      "hotness": 83.8,
+      "score_v1": 18.16,
+      "score_v2": 83.8,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 15.56,
+        "info_score": 0.0,
+        "base": 26.61,
+        "base_max": 70.0,
+        "time_factor": 0.9854,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 4,
+        "event_media_count": 4,
+        "event_cluster_source": "ai",
+        "origin_source": "中华网新闻",
+        "raw": 26.22,
+        "display_score": 83.8,
+        "display_mode": "absolute"
+      },
+      "summary": "支持环保监督建言，回应网络意见，推动生态治理透明化",
+      "analysis": "",
+      "topic_tags": [
+        "环保监督",
+        "生态治理"
+      ],
+      "category": "环境政策",
+      "matched_keywords": []
+    },
+    {
+      "title": "厅长当面听取“渔猎齐哥”意见！该博主曾曝光河北康保县“甲醛白菜”、湖南慈利县溶洞污染 - 每日经济新闻",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9POE12dmw1QVpUdlpBeFpKWWNFWlppcUcwNjNDR2JBNUtiT0Q5eHV1VFIxeTNtUDE5WmlScUVZSTRDYUxNb3JqR21sTmRQOE9yME5JTkxhMl9NYWw0OG5zcmpxTVBTUQ?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-12-26T08:53:00+00:00",
+      "hotness": 83.5,
+      "score_v1": 17.67,
+      "score_v2": 83.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 15.56,
+        "info_score": 0.0,
+        "base": 26.61,
+        "base_max": 70.0,
+        "time_factor": 0.9689,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 4,
+        "event_media_count": 4,
+        "event_cluster_source": "ai",
+        "origin_source": "每日经济新闻",
+        "raw": 25.79,
+        "display_score": 83.5,
+        "display_mode": "absolute"
+      },
+      "summary": "该博主曾曝光河北康保县甲醛白菜、湖南慈利县溶洞污染，引发督察关注",
+      "analysis": "",
+      "topic_tags": [
+        "溶洞污染"
+      ],
+      "category": "污染治理",
+      "matched_keywords": []
+    },
+    {
+      "title": "安徽省通报第三轮中央生态环境保护督察移交问题追责问责情况 - 凤凰网安徽",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iajhnRkZqaXpqcXV5NmJCVWQ2QW0xanVfVHBjbS1aYzd5Xy1rSlRrbXY1bG45QmRMaFJBWURUNU5fVDFWVHEybGp3?oc=5",
+      "source": "Google News 环境保护",
+      "published": "2026-12-25T10:03:20+00:00",
+      "hotness": 78.7,
+      "score_v1": 36.1,
+      "score_v2": 78.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 9.51,
+        "topic_score": 14.7,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 15.56,
+        "info_score": 5.0,
+        "base": 43.31,
+        "base_max": 70.0,
+        "time_factor": 0.7347,
+        "density_factor": 0.65,
+        "density_note": "地方政务通稿",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 4,
+        "event_media_count": 4,
+        "event_cluster_source": "ai",
+        "origin_source": "凤凰网安徽",
+        "raw": 20.68,
+        "display_score": 78.7,
+        "display_mode": "absolute"
+      },
+      "summary": "移交问题追责问责情况，聚焦生态环境问题整改落实",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境保护督察"
+      ],
+      "category": "环境政策",
+      "matched_keywords": [
+        "生态环境",
+        "环境保护",
+        "督察"
+      ]
+    },
+    {
+      "title": "生态环境部公布2026年11月全国环境空气质量状况 - 中华人民共和国生态环境部",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fS0RfVjRpQTZWUl9QVklPNWFrSDNwNm1zRFE5TlUtYUpHZ3ZPTXJJTFVoS2JMQVhuZmRoeXJhR0ZhVWc2eHJ5ODJGdXBTNHIxS3IwZk1CNllWVmVtT2JqMVJINUlxNmpCS1hmb1FGN1U?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-12-25T15:48:39+00:00",
+      "hotness": 78.7,
+      "score_v1": 25.05,
+      "score_v2": 78.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.15,
+        "topic_score": 9.34,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 0.0,
+        "info_score": 9.0,
+        "base": 26.39,
+        "base_max": 70.0,
+        "time_factor": 0.7837,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "中华人民共和国生态环境部",
+        "raw": 20.68,
+        "display_score": 78.7,
+        "display_mode": "absolute"
+      },
+      "summary": "发布全国环境空气质量月度报告，监测数据涵盖主要污染物指标",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境部",
+        "全国环境空气质量"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "生态环境部公布第四届中国生态文明奖表彰对象名单，殷玉珍在列 - ThePaper.cn",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnamdQS1VabkN6MXF5LXdDUVdiOHN0TTlXSzRtc2lsNWdwSXNwc3RhMWpyeW9QU0ZwenlJNHhLTlpKVFRScnRDR3hXRGMtLTRzVGhHVkRMYjVkczJ5Yi0tZg?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-26T03:18:25+00:00",
+      "hotness": 77.1,
+      "score_v1": 27.79,
+      "score_v2": 77.1,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.15,
+        "topic_score": 9.34,
+        "topic_burst_score": 5.19,
+        "topic_burst_count": 5,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 21.39,
+        "base_max": 70.0,
+        "time_factor": 0.901,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "ThePaper.cn",
+        "raw": 19.27,
+        "display_score": 77.1,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部发布第四届中国生态文明奖获奖名单，殷玉珍等入选。该奖项旨在表彰在生态文明建设方面做出突出贡献的个人或集体，彰显国家对生态文明建设的高度重视和奖励机制。",
+      "analysis": "",
+      "topic_tags": [
+        "生态文明奖"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "Trump administration to scrap rules around preventing methane emissions",
+      "title_en": "Trump administration to scrap rules around preventing methane emissions",
+      "title_zh": "特朗普政府将废除有关防止甲烷排放的规定",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+      "source": "The Guardian Environment",
+      "published": "2026-12-24T13:00:25+00:00",
+      "hotness": 76.8,
+      "score_v1": 24.96,
+      "score_v2": 76.8,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 8.22,
+        "topic_score": 12.01,
+        "topic_burst_score": 3.79,
+        "topic_burst_count": 3,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 31.74,
+        "base_max": 70.0,
+        "time_factor": 0.5981,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "The Guardian Environment",
+        "raw": 18.98,
+        "display_score": 76.8,
+        "display_mode": "absolute"
+      },
+      "summary": "美国环保署（EPA）提议废除拜登政府时期推出的“甲烷超级排放源”计划。特朗普政府准备取消要求行业检测和防止甲烷排放的规定——甲烷是一种强效的温室气体，其绝大多数排放量都来自少数几家石油和天然气运营商。特朗普领导下的美国环境保护署（EPA）已提议废除“甲烷超级排放源计划”。该计划由乔·拜登政府推出，旨在让第三方机构识别甲烷泄漏，并要求油气公司在五天内对这些泄漏进行调查。继续阅读...",
+      "analysis": "",
+      "topic_tags": [
+        "methane emissions"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "温室气体",
+        "环境保护"
+      ]
+    },
+    {
+      "title": "Adaptive sampling can transform citizen science for biodiversity monitoring",
+      "title_en": "Adaptive sampling can transform citizen science for biodiversity monitoring",
+      "title_zh": "自适应采样可推动公民科学在生物多样性监测领域的变革",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aece1d",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-23T00:00:00+00:00",
+      "hotness": 74.7,
+      "score_v1": 21.31,
+      "score_v2": 74.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 9.87,
+        "topic_score": 12.23,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 37.23,
+        "base_max": 70.0,
+        "time_factor": 0.4648,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 17.3,
+        "display_score": 74.7,
+        "display_mode": "absolute"
+      },
+      "summary": "有效的环境政策和管理依赖于能够检测生态变化并为保护行动提供依据的生物多样性监测。然而，监测资源有限，且现有数据在空间、时间和分类群上的分布仍不均衡。公民科学正日益成为地方、国家和国际政策制定中越来越重要的生物多样性信息来源。 但要充分发挥其潜力，需要采取既能战略性地提升观测价值，又不牺牲参与者灵活性的方法。本文认为，自适应采样（即根据现有数据确定下一步在何处、何时或采样什么）提供了一个这样的框架，它能根据未来观测对特定生态或保护问题的预期价值，动态地确定优先级。 我们回顾了若干新兴案例，这些案例证明了将公民科学工作导向信息需求的可行性，并探讨了未来的自适应采样如何需要将科学问题与参与者的动机相结合，同时运用行为引导机制。通过将生物多样性信息需求与未来的数据采集相衔接，自适应采样能够强化公民科学作为生物多样性监测中具有响应性的组成部分的作用，并最终改善环境政策与管理所依据的证据基础。",
+      "analysis": "",
+      "topic_tags": [
+        "生物多样性监测"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生物多样性",
+        "环境政策"
+      ]
+    },
+    {
+      "title": "Co-development of interdisciplinary insights on overshoot pathways",
+      "title_en": "Co-development of interdisciplinary insights on overshoot pathways",
+      "title_zh": "关于超载路径的跨学科见解的联合研究",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aec895",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-24T00:00:00+00:00",
+      "hotness": 73.9,
+      "score_v1": 17.85,
+      "score_v2": 73.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 3.47,
+        "topic_score": 5.83,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 30.83,
+        "base_max": 70.0,
+        "time_factor": 0.5392,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 16.62,
+        "display_score": 73.9,
+        "display_mode": "absolute"
+      },
+      "summary": "At the 2025 Overshoot Conference, eight high-level theses were co-developed by the participants, highlighting Earth-system and socio-ecological irreversibility of overshoot consequences, as well as the benefits of attempting long-term global warming reversal. Participants’ expectations, polled before and after the conference, map onto the lower and u",
+      "analysis": "",
+      "topic_tags": [
+        "气候变化"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "气候变化"
+      ]
+    },
+    {
+      "title": "Hazard-driven prioritisation of transformation products during drinking water treatment",
+      "title_en": "Hazard-driven prioritisation of transformation products during drinking water treatment",
+      "title_zh": "在饮用水处理过程中基于风险的转化产物优先级排序",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0043135426021822?dgcid=rss_sd_all",
+      "source": "Water Research",
+      "published": "2026-12-24T11:13:45.978924+00:00",
+      "hotness": 73.5,
+      "score_v1": 20.35,
+      "score_v2": 73.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 9.79,
+        "topic_score": 9.79,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 0.0,
+        "base": 27.79,
+        "base_max": 70.0,
+        "time_factor": 0.5891,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Water Research",
+        "raw": 16.37,
+        "display_score": 73.5,
+        "display_mode": "absolute"
+      },
+      "summary": "研究聚焦于饮用水处理过程中转化产物的危害驱动优先排序。文章探讨了如何通过危害评估方法，有效识别和控制水处理过程中产生的有害转化产物，以确保饮用水安全和公共健康保障。",
+      "analysis": "",
+      "topic_tags": [
+        "饮用水处理",
+        "危害评估"
+      ],
+      "category": "水处理",
+      "matched_keywords": [
+        "水处理",
+        "饮用水"
+      ]
+    }
+  ]
+}

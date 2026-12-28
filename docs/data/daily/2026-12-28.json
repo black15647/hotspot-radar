@@ -1,0 +1,556 @@
+{
+  "report_date": "2026-12-28",
+  "site_name": "环境学子雷达",
+  "total_items": 29,
+  "snapshot_items": 10,
+  "category_stats": {
+    "污染治理": {
+      "count": 4,
+      "total_heat": 345.7
+    },
+    "气候变化": {
+      "count": 9,
+      "total_heat": 653.9
+    },
+    "生态环境": {
+      "count": 9,
+      "total_heat": 685.3
+    },
+    "水处理": {
+      "count": 4,
+      "total_heat": 292.1
+    },
+    "环境政策": {
+      "count": 1,
+      "total_heat": 78.9
+    },
+    "其他": {
+      "count": 2,
+      "total_heat": 142.1
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 23,
+  "failed_sources": 2,
+  "week_total_items": 194,
+  "week_new_keywords": 82,
+  "policy_ratio": 6.2,
+  "items": [
+    {
+      "title": "生态环境部答21：化工旧址土壤污染怎么治？北京通州、长江沿线探路 - 21财经",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0JjemhUekVkRGZnU2MwNFh4aURZVk05RklKWXFTUnVlMUhnNFhVWkx2YXR0eTQtUWVCS2hXZ3hRa0RLTG1tcDZQanZ0bVdHeVFFejVYMC14RDlmZHlZUFdCLWx6WE9CN01GSVFjQ3N3SnFqUXdQa3RMaDRETFhQOGZINjlJeTl3R1FpdQ?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-28T11:23:00+00:00",
+      "hotness": 92.0,
+      "score_v1": 41.71,
+      "score_v2": 92.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 9.76,
+        "topic_score": 15.65,
+        "topic_burst_score": 5.89,
+        "topic_burst_count": 9,
+        "resonance_score": 8.76,
+        "info_score": 9.0,
+        "base": 41.46,
+        "base_max": 70.0,
+        "time_factor": 0.9704,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "21财经",
+        "raw": 40.23,
+        "display_score": 92.0,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部回应化工旧址土壤污染治理，以北京通州、长江沿线为探路地，探索治理路径。",
+      "analysis": "",
+      "topic_tags": [
+        "土壤污染",
+        "治理"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "土壤污染",
+        "生态环境"
+      ]
+    },
+    {
+      "title": "39个城市开展深化气候适应型城市建设试点，生态环境部：推动多地复制推广 - Jiemian.com",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZVEZXazFPVHZIMzFvUHVRVDB3YS1xVnREZFptYm9Bd2ozSDU0cjNWNEM2aHJTYzFld2VFTU5RcEtKc2RUWHV4UWNRd1VaU2lDUFJTVzduTDQ?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-12-28T07:53:28+00:00",
+      "hotness": 90.7,
+      "score_v1": 36.48,
+      "score_v2": 90.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.14,
+        "topic_score": 10.03,
+        "topic_burst_score": 5.89,
+        "topic_burst_count": 9,
+        "resonance_score": 13.26,
+        "info_score": 9.0,
+        "base": 40.34,
+        "base_max": 70.0,
+        "time_factor": 0.9269,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 3,
+        "event_media_count": 3,
+        "event_cluster_source": "ai",
+        "origin_source": "Jiemian.com",
+        "raw": 37.39,
+        "display_score": 90.7,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部启动39城气候适应型城市试点，旨在推动经验在多地复制推广，提升城市气候韧性。",
+      "analysis": "",
+      "topic_tags": [
+        "气候适应型城市",
+        "生态环境部",
+        "城市气候韧性"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "生态环境部：完善适应气候变化工作体系，将编制中国气候风险区划 - 新京报",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oVkxHMGh5MVRVTVdzUm5tQkN3WHd5QWNabXJERTFzS0ZLTFhpMmE5bmdPN2dBTWFGaWROQmNGcmlUX1lMQl9NR2FVVXdUQXluVzFYTHpFS0swZTZ5SnhaWnpwV1M?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-12-28T07:48:00+00:00",
+      "hotness": 89.5,
+      "score_v1": 42.45,
+      "score_v2": 89.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 6.41,
+        "topic_score": 12.3,
+        "topic_burst_score": 5.89,
+        "topic_burst_count": 9,
+        "resonance_score": 13.26,
+        "info_score": 4.0,
+        "base": 37.61,
+        "base_max": 70.0,
+        "time_factor": 0.9258,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 3,
+        "event_media_count": 3,
+        "event_cluster_source": "ai",
+        "origin_source": "新京报",
+        "raw": 34.82,
+        "display_score": 89.5,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部计划完善气候变化适应体系，将编制中国气候风险区划，提升风险防范能力。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境部",
+        "气候变化适应",
+        "中国气候风险区划"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "气候变化",
+        "生态环境"
+      ]
+    },
+    {
+      "title": "噪声污染去年列全国各类环境问题信访举报第一！生态环境部回应 - 北京日报",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQTN2amlJcDJfTkFNU09QT3VDQUl3Uk1OQ2RRMGppNi1maG1iSUJVZnFPdWNhTm5HcWF6bWdGT0c0SF9PZG9Ub0hZMWx1Tm0wT1V0Z0lwUC1lalRXRXJRZUpOVjJkdzYwZGs5SmtrbElHVkdjaGJ4dnV0Uk0zMm4tcw?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-28T06:28:57+00:00",
+      "hotness": 89.2,
+      "score_v1": 36.03,
+      "score_v2": 89.2,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.14,
+        "topic_score": 10.03,
+        "topic_burst_score": 5.89,
+        "topic_burst_count": 9,
+        "resonance_score": 15.56,
+        "info_score": 4.0,
+        "base": 37.64,
+        "base_max": 70.0,
+        "time_factor": 0.9102,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 4,
+        "event_media_count": 4,
+        "event_cluster_source": "ai",
+        "origin_source": "北京日报",
+        "raw": 34.26,
+        "display_score": 89.2,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部回应噪声污染去年全国环境信访举报第一，说明噪音问题严重，正加强监管与治理。",
+      "analysis": "",
+      "topic_tags": [
+        "噪声污染",
+        "环境信访举报",
+        "生态环境部监管"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "如何应对超强厄尔尼诺？生态环境部：将编制中国气候风险区划 - 京报网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuaFYxeDJjenFpN1NuVGhkZHBXRFUtY044QkwzWEFNWXVFUEtFV3V1M2VoaXltYm5kRko1VC1SSElqdWl0c2FndWlZT09KeXhFck5PNTJUSjhjZkZfOUE?oc=5",
+      "source": "Google News 气候变化",
+      "published": "2026-12-28T09:26:35+00:00",
+      "hotness": 88.7,
+      "score_v1": 37.0,
+      "score_v2": 88.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.14,
+        "topic_score": 10.03,
+        "topic_burst_score": 5.89,
+        "topic_burst_count": 9,
+        "resonance_score": 13.26,
+        "info_score": 4.0,
+        "base": 35.34,
+        "base_max": 70.0,
+        "time_factor": 0.9458,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 3,
+        "event_media_count": 3,
+        "event_cluster_source": "ai",
+        "origin_source": "京报网",
+        "raw": 33.42,
+        "display_score": 88.7,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部将编制中国气候风险区划，以应对超强厄尔尼诺等气候极端事件，提升应对能力。",
+      "analysis": "",
+      "topic_tags": [
+        "超强厄尔尼诺",
+        "生态环境部",
+        "气候风险区划"
+      ],
+      "category": "气候变化",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "生态环境部：畜禽养殖污染防治用上数智手段 - 新京报",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtemF2MDg3NU51ZEpMMENnSXBiOWMzMzFTcmttY0lQYUJFTzdaQmRlSUY5RXJ2bXhVTHdtRFNjMU1zY0lrY0UyTGx5ZEZLSXZwV184YlFycEw4YUR5MUJTUFNFWWI?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-28T08:46:00+00:00",
+      "hotness": 88.6,
+      "score_v1": 40.77,
+      "score_v2": 88.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 8.72,
+        "topic_score": 14.61,
+        "topic_burst_score": 5.89,
+        "topic_burst_count": 9,
+        "resonance_score": 8.76,
+        "info_score": 4.0,
+        "base": 35.42,
+        "base_max": 70.0,
+        "time_factor": 0.9375,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "新京报",
+        "raw": 33.21,
+        "display_score": 88.6,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部推动畜禽养殖污染防治利用数字化手段提升治理效率，助力行业绿色转型升级。",
+      "analysis": "",
+      "topic_tags": [
+        "生态环境部",
+        "畜禽养殖污染防治"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境",
+        "污染防治"
+      ]
+    },
+    {
+      "title": "2026年生态文明论坛在广西贺州举行 - 中华人民共和国生态环境部",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZhWE1MLUw3ejFlcUNjUGFrYU42Q2tKRE4xUE1TQThKS24wZDdOeHI2bWpiN3hyU1FyZ1VQSDFBalZTcmtxc0xPdWxOV1VZaHh0RXpFdGJIZ3VoUnd1VUVpWmdMOTZ3a0cwR2RnY3drVGhTVnc?oc=5",
+      "source": "Google News 生态环境",
+      "published": "2026-12-27T15:53:04+00:00",
+      "hotness": 84.7,
+      "score_v1": 32.64,
+      "score_v2": 84.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 4.14,
+        "topic_score": 10.03,
+        "topic_burst_score": 5.89,
+        "topic_burst_count": 9,
+        "resonance_score": 8.76,
+        "info_score": 9.0,
+        "base": 35.84,
+        "base_max": 70.0,
+        "time_factor": 0.7633,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "中华人民共和国生态环境部",
+        "raw": 27.36,
+        "display_score": 84.7,
+        "display_mode": "absolute"
+      },
+      "summary": "2026年生态文明论坛在广西贺州开幕，汇聚各方共议生态文明建设新路径，推动区域可持续发展。",
+      "analysis": "",
+      "topic_tags": [
+        "生态文明论坛"
+      ],
+      "category": "生态环境",
+      "matched_keywords": [
+        "生态环境"
+      ]
+    },
+    {
+      "title": "生态环境部：切断重金属入田路径 守牢农用地土壤安全底线 - 中国经济网",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaUzhxZnFPRkpYcVpHVVg0d0RzOU5JNm95a0FtSklwck1janJ4MktjbDVLLWI2QkdobHg0N2xoQTlxMjMzZW56aFZwTFZwenZZRU96NlNQb3U2cXE0UVhvaFRkUFhSdkNmcVFhVXMzcDdvZ2ZJZkZn?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-12-28T08:35:00+00:00",
+      "hotness": 83.6,
+      "score_v1": 40.71,
+      "score_v2": 83.6,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 9.76,
+        "topic_score": 15.65,
+        "topic_burst_score": 5.89,
+        "topic_burst_count": 9,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 27.7,
+        "base_max": 70.0,
+        "time_factor": 0.9352,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "中国经济网",
+        "raw": 25.91,
+        "display_score": 83.6,
+        "display_mode": "absolute"
+      },
+      "summary": "生态环境部部署切断重金属入农田路径，筑牢农用地土壤安全防线，守护耕地质量安全。",
+      "analysis": "",
+      "topic_tags": [
+        "重金属",
+        "土壤安全",
+        "生态环境部"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "重金属",
+        "生态环境"
+      ]
+    },
+    {
+      "title": "央视曝光酒厂废水外排污染环境 中国多地开展排查整改 - 联合早报",
+      "title_en": "",
+      "title_zh": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rRV9sOHhXQTdsV3RpR3VxbjRfZk1tT0c2RXBCMUluY2owTTJvOVg2ejlkVnFlVUJqVUQ1dDJsUzc5UVNlVXllSThPOUI0NkFicU9pXzdwbWRJNkgwajA1eDEzVk5icTI3Umow?oc=5",
+      "source": "Google News 环境污染",
+      "published": "2026-12-28T01:58:32+00:00",
+      "hotness": 80.9,
+      "score_v1": 14.76,
+      "score_v2": 80.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 8.05,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 15.56,
+        "info_score": 0.0,
+        "base": 26.61,
+        "base_max": 70.0,
+        "time_factor": 0.86,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 4,
+        "event_media_count": 4,
+        "event_cluster_source": "ai",
+        "origin_source": "联合早报",
+        "raw": 22.89,
+        "display_score": 80.9,
+        "display_mode": "absolute"
+      },
+      "summary": "央视报道酒厂废水外排污染环境，多地随即成立联合调查组开展排查整改，严惩环境违法行为。",
+      "analysis": "",
+      "topic_tags": [
+        "酒厂废水外排",
+        "环境污染",
+        "排查整改"
+      ],
+      "category": "污染治理",
+      "matched_keywords": []
+    },
+    {
+      "title": "Climate Models Are Underestimating the Risk of Extreme Heat Waves",
+      "title_en": "Climate Models Are Underestimating the Risk of Extreme Heat Waves",
+      "title_zh": "气候模型低估了极端热浪的风险",
+      "link": "https://e360.yale.edu/digest/climate-models-heat-waves",
+      "source": "Yale Environment 360",
+      "published": "2026-12-28T08:00:00+00:00",
+      "hotness": 79.1,
+      "score_v1": 17.41,
+      "score_v2": 79.1,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 22.73,
+        "base_max": 70.0,
+        "time_factor": 0.9282,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Yale Environment 360",
+        "raw": 21.1,
+        "display_score": 79.1,
+        "display_mode": "absolute"
+      },
+      "summary": "最新研究表明，未来几年，危险的热浪、洪水和干旱将比预期更加剧烈、更加频繁。在 E360 上阅读更多内容 →",
+      "analysis": "",
+      "topic_tags": [
+        "洪水",
+        "干旱",
+        "气候模型"
+      ],
+      "category": "水处理",
+      "matched_keywords": []
+    }
+  ]
+}

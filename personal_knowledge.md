@@ -16542,3 +16542,162 @@
 
 ---
 
+## 2026-12-28
+
+**今日高频关键词**：`#生态环境` `#气候变化` `#生物多样性` `#气候风险区划` `#废水外排`
+
+**今日 Top10 热点**
+
+### 1. 生态环境部答21：化工旧址土壤污染怎么治？北京通州、长江沿线探路 - 21财经
+- **来源**：Google News 生态环境
+- **热度**：92.0
+- **链接**：https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0JjemhUekVkRGZnU2MwNFh4aURZVk05RklKWXFTUnVlMUhnNFhVWkx2YXR0eTQtUWVCS2hXZ3hRa0RLTG1tcDZQanZ0bVdHeVFFejVYMC14RDlmZHlZUFdCLWx6WE9CN01GSVFjQ3N3SnFqUXdQa3RMaDRETFhQOGZINjlJeTl3R1FpdQ?oc=5
+- **摘要**：生态环境部回应化工旧址土壤污染治理，以北京通州、长江沿线为探路地，探索治理路径。
+- **分析**：该条目涉及【土壤污染】话题，因来源较权威且发布时间较新，热度上升。
+
+### 2. 39个城市开展深化气候适应型城市建设试点，生态环境部：推动多地复制推广 - Jiemian.com
+- **来源**：Google News 气候变化
+- **热度**：90.7
+- **链接**：https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZVEZXazFPVHZIMzFvUHVRVDB3YS1xVnREZFptYm9Bd2ozSDU0cjNWNEM2aHJTYzFld2VFTU5RcEtKc2RUWHV4UWNRd1VaU2lDUFJTVzduTDQ?oc=5
+- **摘要**：生态环境部启动39城气候适应型城市试点，旨在推动经验在多地复制推广，提升城市气候韧性。
+- **分析**：该条目涉及【气候适应型城市】话题，因来源较权威且发布时间较新，热度上升。
+
+### 3. 生态环境部：完善适应气候变化工作体系，将编制中国气候风险区划 - 新京报
+- **来源**：Google News 气候变化
+- **热度**：89.5
+- **链接**：https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oVkxHMGh5MVRVTVdzUm5tQkN3WHd5QWNabXJERTFzS0ZLTFhpMmE5bmdPN2dBTWFGaWROQmNGcmlUX1lMQl9NR2FVVXdUQXluVzFYTHpFS0swZTZ5SnhaWnpwV1M?oc=5
+- **摘要**：生态环境部计划完善气候变化适应体系，将编制中国气候风险区划，提升风险防范能力。
+- **分析**：该条目涉及【生态环境部】话题，因来源较权威且发布时间较新，热度上升。
+
+### 4. 噪声污染去年列全国各类环境问题信访举报第一！生态环境部回应 - 北京日报
+- **来源**：Google News 生态环境
+- **热度**：89.2
+- **链接**：https://news.google.com/rss/articles/CBMigAFBVV95cUxOQTN2amlJcDJfTkFNU09QT3VDQUl3Uk1OQ2RRMGppNi1maG1iSUJVZnFPdWNhTm5HcWF6bWdGT0c0SF9PZG9Ub0hZMWx1Tm0wT1V0Z0lwUC1lalRXRXJRZUpOVjJkdzYwZGs5SmtrbElHVkdjaGJ4dnV0Uk0zMm4tcw?oc=5
+- **摘要**：生态环境部回应噪声污染去年全国环境信访举报第一，说明噪音问题严重，正加强监管与治理。
+- **分析**：该条目涉及【噪声污染】话题，因来源较权威且发布时间较新，热度上升。
+
+### 5. 如何应对超强厄尔尼诺？生态环境部：将编制中国气候风险区划 - 京报网
+- **来源**：Google News 气候变化
+- **热度**：88.7
+- **链接**：https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuaFYxeDJjenFpN1NuVGhkZHBXRFUtY044QkwzWEFNWXVFUEtFV3V1M2VoaXltYm5kRko1VC1SSElqdWl0c2FndWlZT09KeXhFck5PNTJUSjhjZkZfOUE?oc=5
+- **摘要**：生态环境部将编制中国气候风险区划，以应对超强厄尔尼诺等气候极端事件，提升应对能力。
+- **分析**：该条目涉及【超强厄尔尼诺】话题，因来源较权威且发布时间较新，热度上升。
+
+### 6. 生态环境部：畜禽养殖污染防治用上数智手段 - 新京报
+- **来源**：Google News 生态环境
+- **热度**：88.6
+- **链接**：https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtemF2MDg3NU51ZEpMMENnSXBiOWMzMzFTcmttY0lQYUJFTzdaQmRlSUY5RXJ2bXhVTHdtRFNjMU1zY0lrY0UyTGx5ZEZLSXZwV184YlFycEw4YUR5MUJTUFNFWWI?oc=5
+- **摘要**：生态环境部推动畜禽养殖污染防治利用数字化手段提升治理效率，助力行业绿色转型升级。
+- **分析**：该条目涉及【生态环境部】话题，因来源较权威且发布时间较新，热度上升。
+
+### 7. 2026年生态文明论坛在广西贺州举行 - 中华人民共和国生态环境部
+- **来源**：Google News 生态环境
+- **热度**：84.7
+- **链接**：https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZhWE1MLUw3ejFlcUNjUGFrYU42Q2tKRE4xUE1TQThKS24wZDdOeHI2bWpiN3hyU1FyZ1VQSDFBalZTcmtxc0xPdWxOV1VZaHh0RXpFdGJIZ3VoUnd1VUVpWmdMOTZ3a0cwR2RnY3drVGhTVnc?oc=5
+- **摘要**：2026年生态文明论坛在广西贺州开幕，汇聚各方共议生态文明建设新路径，推动区域可持续发展。
+- **分析**：该条目涉及【生态文明论坛】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+### 8. 生态环境部：切断重金属入田路径 守牢农用地土壤安全底线 - 中国经济网
+- **来源**：Google News 环境污染
+- **热度**：83.6
+- **链接**：https://news.google.com/rss/articles/CBMid0FVX3lxTFBaUzhxZnFPRkpYcVpHVVg0d0RzOU5JNm95a0FtSklwck1janJ4MktjbDVLLWI2QkdobHg0N2xoQTlxMjMzZW56aFZwTFZwenZZRU96NlNQb3U2cXE0UVhvaFRkUFhSdkNmcVFhVXMzcDdvZ2ZJZkZn?oc=5
+- **摘要**：生态环境部部署切断重金属入农田路径，筑牢农用地土壤安全防线，守护耕地质量安全。
+- **分析**：该条目涉及【重金属】话题，因来源较权威且发布时间较新，热度上升。
+
+### 9. 央视曝光酒厂废水外排污染环境 中国多地开展排查整改 - 联合早报
+- **来源**：Google News 环境污染
+- **热度**：80.9
+- **链接**：https://news.google.com/rss/articles/CBMia0FVX3lxTE1rRV9sOHhXQTdsV3RpR3VxbjRfZk1tT0c2RXBCMUluY2owTTJvOVg2ejlkVnFlVUJqVUQ1dDJsUzc5UVNlVXllSThPOUI0NkFicU9pXzdwbWRJNkgwajA1eDEzVk5icTI3Umow?oc=5
+- **摘要**：央视报道酒厂废水外排污染环境，多地随即成立联合调查组开展排查整改，严惩环境违法行为。
+- **分析**：该条目涉及【酒厂废水外排】话题，因来源较权威且发布时间较新，热度上升。
+
+### 10. Climate Models Are Underestimating the Risk of Extreme Heat Waves
+- **来源**：Yale Environment 360
+- **热度**：79.1
+- **链接**：https://e360.yale.edu/digest/climate-models-heat-waves
+- **摘要**：最新研究表明，未来几年，危险的热浪、洪水和干旱将比预期更加剧烈、更加频繁。在 E360 上阅读更多内容 →
+- **分析**：该条目涉及【洪水】话题，因来源权威性高且发布时间较新，热度上升。
+
+**今日自动提取候选新词**
+
+- **中国**（出现 5 次）
+  - 上下文：生态环境部：完善适应气候变化工作体系，将编制中国气候风险区划 - 新京报
+  - 上下文：如何应对超强厄尔尼诺？生态环境部：将编制中国气候风险区划 - 京报网
+  - 上下文：生态环境部：切断重金属入田路径 守牢农用地土壤安全底线 - 中国经济网
+- **气候**（出现 4 次）
+  - 上下文：39个城市开展深化气候适应型城市建设试点，生态环境部：推动多地复制推广 - Jiemian.com
+  - 上下文：生态环境部：完善适应气候变化工作体系，将编制中国气候风险区划 - 新京报
+  - 上下文：如何应对超强厄尔尼诺？生态环境部：将编制中国气候风险区划 - 京报网
+- **多地**（出现 3 次）
+  - 上下文：39个城市开展深化气候适应型城市建设试点，生态环境部：推动多地复制推广 - Jiemian.com
+  - 上下文：央视曝光酒厂废水外排污染环境 中国多地开展排查整改 - 联合早报
+  - 上下文：央视曝光个别酒厂废水外排污染环境问题，多地成立联合调查组排查整改 - ThePaper.cn
+- **论坛**（出现 3 次）
+  - 上下文：2026年生态文明论坛在广西贺州举行 - 中华人民共和国生态环境部
+  - 上下文：第二届全球变化生态学前沿论坛举行 - 北京大学新闻网
+  - 上下文：共商美丽中国建设 2026年生态文明论坛举行 - 经济参考报
+- **举行**（出现 3 次）
+  - 上下文：2026年生态文明论坛在广西贺州举行 - 中华人民共和国生态环境部
+  - 上下文：第二届全球变化生态学前沿论坛举行 - 北京大学新闻网
+  - 上下文：共商美丽中国建设 2026年生态文明论坛举行 - 经济参考报
+- **曝光**（出现 3 次）
+  - 上下文：央视曝光酒厂废水外排污染环境 中国多地开展排查整改 - 联合早报
+  - 上下文：央视曝光个别酒厂废水外排污染环境问题，多地成立联合调查组排查整改 - ThePaper.cn
+  - 上下文：央视曝光后，湖南平江县连夜成立联合调查组，赶赴现场 - 腾讯新闻
+- **适应**（出现 2 次）
+  - 上下文：39个城市开展深化气候适应型城市建设试点，生态环境部：推动多地复制推广 - Jiemian.com
+  - 上下文：极端天气频发 我国加快织密“气候适应”防线 - 中国日报网
+- **编制**（出现 2 次）
+  - 上下文：生态环境部：完善适应气候变化工作体系，将编制中国气候风险区划 - 新京报
+  - 上下文：如何应对超强厄尔尼诺？生态环境部：将编制中国气候风险区划 - 京报网
+- **区划**（出现 2 次）
+  - 上下文：生态环境部：完善适应气候变化工作体系，将编制中国气候风险区划 - 新京报
+  - 上下文：如何应对超强厄尔尼诺？生态环境部：将编制中国气候风险区划 - 京报网
+- **京报**（出现 2 次）
+  - 上下文：生态环境部：完善适应气候变化工作体系，将编制中国气候风险区划 - 新京报
+  - 上下文：生态环境部：畜禽养殖污染防治用上数智手段 - 新京报
+- **中华人民共和国**（出现 2 次）
+  - 上下文：2026年生态文明论坛在广西贺州举行 - 中华人民共和国生态环境部
+  - 上下文：- 中华人民共和国生态环境部
+- **酒厂**（出现 2 次）
+  - 上下文：央视曝光酒厂废水外排污染环境 中国多地开展排查整改 - 联合早报
+  - 上下文：央视曝光个别酒厂废水外排污染环境问题，多地成立联合调查组排查整改 - ThePaper.cn
+- **外排**（出现 2 次）
+  - 上下文：央视曝光酒厂废水外排污染环境 中国多地开展排查整改 - 联合早报
+  - 上下文：央视曝光个别酒厂废水外排污染环境问题，多地成立联合调查组排查整改 - ThePaper.cn
+- **污染环境**（出现 2 次）
+  - 上下文：央视曝光酒厂废水外排污染环境 中国多地开展排查整改 - 联合早报
+  - 上下文：央视曝光个别酒厂废水外排污染环境问题，多地成立联合调查组排查整改 - ThePaper.cn
+- **排查**（出现 2 次）
+  - 上下文：央视曝光酒厂废水外排污染环境 中国多地开展排查整改 - 联合早报
+  - 上下文：央视曝光个别酒厂废水外排污染环境问题，多地成立联合调查组排查整改 - ThePaper.cn
+- **整改**（出现 2 次）
+  - 上下文：央视曝光酒厂废水外排污染环境 中国多地开展排查整改 - 联合早报
+  - 上下文：央视曝光个别酒厂废水外排污染环境问题，多地成立联合调查组排查整改 - ThePaper.cn
+- **成立**（出现 2 次）
+  - 上下文：央视曝光个别酒厂废水外排污染环境问题，多地成立联合调查组排查整改 - ThePaper.cn
+  - 上下文：央视曝光后，湖南平江县连夜成立联合调查组，赶赴现场 - 腾讯新闻
+- **联合**（出现 2 次）
+  - 上下文：央视曝光个别酒厂废水外排污染环境问题，多地成立联合调查组排查整改 - ThePaper.cn
+  - 上下文：央视曝光后，湖南平江县连夜成立联合调查组，赶赴现场 - 腾讯新闻
+- **调查组**（出现 2 次）
+  - 上下文：央视曝光个别酒厂废水外排污染环境问题，多地成立联合调查组排查整改 - ThePaper.cn
+  - 上下文：央视曝光后，湖南平江县连夜成立联合调查组，赶赴现场 - 腾讯新闻
+- **risk**（出现 2 次）
+  - 上下文：Ecological risk prioritization and microbial associations reveal site-specific emerging-contaminant signals within conventional pollution gradients across surface- and groundwater
+  - 上下文：Continuous catalytic deep hydrogenation for sustained water-quality risk mitigation of fluorophenol
+- **water**（出现 2 次）
+  - 上下文：Continuous catalytic deep hydrogenation for sustained water-quality risk mitigation of fluorophenol
+  - 上下文：Micro- and macro-scale water quality changes in simulated green building premise plumbing
+- **quality**（出现 2 次）
+  - 上下文：Continuous catalytic deep hydrogenation for sustained water-quality risk mitigation of fluorophenol
+  - 上下文：Micro- and macro-scale water quality changes in simulated green building premise plumbing
+- **mitigation**（出现 2 次）
+  - 上下文：Continuous catalytic deep hydrogenation for sustained water-quality risk mitigation of fluorophenol
+  - 上下文：National goals, sub-national trade-offs: food security, land use and climate mitigation in India
+- **scale**（出现 2 次）
+  - 上下文：Micro- and macro-scale water quality changes in simulated green building premise plumbing
+  - 上下文：Molecular transformation and persistence of dissolved organic matter across leachate ages during full-scale treatment
+
+---
+

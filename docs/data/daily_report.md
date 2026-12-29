@@ -1,138 +1,138 @@
 # 环境学子雷达 - 每日热点报告
 
-**日期**：2026-12-28
+**日期**：2026-12-29
 **总条目数**：29
 
-**近7天见解**：近7天环境热点呈现“气候变化与生态环境双轮驱动”的特征，两大类条目合计突破百大关，成为讨论核心；污染治理与环境政策等务实议题虽占比相对较小，但作为治理落实的关键环节，其关注度呈现明显上升趋势，反映出公众对具体治理成效与政策导向的关注度正在提升。
+**近7天见解**：近7天环境热点呈现生态环境与气候变化双轮驱动的特征，两大类合计逾半数的关注度，显示出公众对长期生态安全与短期气候风险的高度关注。污染治理与水处理等具体领域虽占比相对较小，但作为基础设施的持续热度体现了治理落实的刚性需求。总体来看，科研学术与环境政策的关注度相对分散，整体趋势呈现生态关注与治理行动并重的双线并进态势。
 
 ---
 
 ## 今日热点 TOP 10
 
-### 1. [生态环境部答21：化工旧址土壤污染怎么治？北京通州、长江沿线探路 - 21财经](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0JjemhUekVkRGZnU2MwNFh4aURZVk05RklKWXFTUnVlMUhnNFhVWkx2YXR0eTQtUWVCS2hXZ3hRa0RLTG1tcDZQanZ0bVdHeVFFejVYMC14RDlmZHlZUFdCLWx6WE9CN01GSVFjQ3N3SnFqUXdQa3RMaDRETFhQOGZINjlJeTl3R1FpdQ?oc=5)
+### 1. [Fragile aquatic ecosystems in Near East and North African oases: pathways to sustainable water management](https://iopscience.iop.org/article/10.1088/1748-9326/aece21)
+
+- **来源**：Environmental Research Letters
+- **热度**：86.1
+- **发布时间**：2026-12-29T00:00:00+00:00
+- **关键词**：气候变化, 地下水, 生态系统
+
+> 水生生态系统构成了绿洲社会-生态系统的水文和生态基础，在原本不宜居的干旱地区维持着至关重要的生态系统服务。 近东和北非（NENA）地区拥有全球最密集的传统绿洲农林复合系统，然而，尽管这些社会-生态系统所依赖的水生生态系统正面临前所未有的环境和社会经济压力，但相关研究仍缺乏系统性综述。 我们基于 PRISMA 2020 指南，通过整合来自 Web of Science 和 Scopus 的证据，并辅以质量评估和基于 GIS 的实地情境分析，对九个国际公认的近东和北非（NENA）绿洲系统中的水生生态系统的演变、现状和可持续性进行了系统综述。 结果揭示了两种主要的水文原型：一种是由山间瓦迪河和浅层冲积含水层维持的河流绿洲；另一种是几乎完全依赖化石地下水的地下水型沙漠绿洲（包括低地和沙丘亚型），此外还有兼具这两种水源的过渡型系统。 在这两种原型中，地下水开采量超过自然补给率以及盐度接近海水水平，都导致了严重的水资源退化。 与海湾地区相比，北非绿洲凸显了在保护传统农林复合系统与扩大灌溉经济作物种植之间存在的根本性权衡。此外，从集体管理的传统灌溉系统向私人地下水抽取的转变，从根本上改变了水治理模式，并侵蚀了传统的三层农林复合系统。 随着气候变暖使北非和北欧地区（NENA）成为全球气候变化的热点地区，旅游业和能源部门日益增长的需求预计将进一步加剧对有限水资源的压力。研究结果强调，保护NENA地区绿洲的水生生态系统，应将基于基础设施的干预措施和立法改革与参与式治理相结合。
+
+**分析**：该条目涉及【水生生态系统】话题，因来源权威性高且话题稀缺度高，热度上升。
+
+---
+
+### 2. [周春涌调研中央生态环境保护督察反馈问题整改进展情况和大气污染防治工作 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aY0c4THViSkJTaC1Ob1NwNWRoTWx0aUs0cW0wcFo2VldMOUpxQ0Qtd3lNRkJ6R2pPQVF3QllvaExZV0ZZcnNneTBWTnVhdHBZbkNHei1YLUdzRFRneWpQYQ?oc=5)
+
+- **来源**：Google News 环境保护
+- **热度**：83.6
+- **发布时间**：2026-12-28T14:32:00+00:00
+- **关键词**：大气污染, 生态环境, 环境保护, 污染防治, 督察
+
+> 周春涌调研督察反馈问题整改及大气污染防治工作进展，推动生态环境保护责任落实。
+
+**分析**：该条目涉及【中央生态环境保护督察】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+---
+
+### 3. [应对气候变化，39个城市开展深化气候适应型城市建设试点 - 碳道app](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4za2tYaTBnYXNHSmZUblp2bklXRERrOTBBVjBQdXZ6T01VSUNmZVBXMi1KYU9DY3hpdlBDYmo2ZTUtQWhaQVByUlNBQmp1MmRVR2EzRVhPel9hNVNjeVE?oc=5)
+
+- **来源**：Google News 气候变化
+- **热度**：82.5
+- **发布时间**：2026-12-29T00:12:00+00:00
+- **关键词**：气候变化
+
+> 39个城市开展气候适应型城市建设试点，旨在应对气候变化提升城市韧性与可持续发展能力。
+
+**分析**：该条目涉及【气候适应型城市】话题，因来源较权威且多家媒体同题报道，热度上升。
+
+---
+
+### 4. [Antecedent sea-ice vulnerability amplifies cyclone-associated ice-loss risks in a warming Arctic](https://iopscience.iop.org/article/10.1088/1748-9326/aed0cd)
+
+- **来源**：Environmental Research Letters
+- **热度**：81.6
+- **发布时间**：2026-12-29T00:00:00+00:00
+
+> 随着北极海冰变得越来越薄且流动性越来越强，了解其先期状态如何影响对连续大气扰动的响应变得日益重要。然而，既有的海冰脆弱性在多大程度上加剧了与气旋相关的海冰损失并延长了随后的异常现象，目前仍缺乏定量评估。 在此，我们结合ERA5气旋追踪数据、卫星海冰观测数据、海冰厚度估算值及海洋再分析数据，辅以暴露度匹配比较和概率模型，以探究先期条件如何改变北极海冰对孤立气旋和连续气旋的响应。我们的分析识别出541个孤立事件和312个连续的双气旋序列。 在强气旋强迫作用下，14天内海冰浓度极端损失的概率从相对韧性较强的海冰区域的12%上升至脆弱海冰区域的42%，由此产生了17个百分点（95%置信区间：9–26个百分点）的正向强迫–脆弱性交互作用。 风暴间隔时间越短、海冰状态异常越持久，后续海冰损失越大、恢复速度越慢。将前期海冰状况和气旋历史纳入模型，可提高跨时段的概率预测性能，与仅考虑风暴的模型相比，布里尔得分从0.086降至0.077。 这些发现表明，前期海冰脆弱性会显著改变与气旋相关的损失风险，并强调在持续变暖背景下评估北极环境灾害时，考虑不断变化的海冰状况至关重要。
+
+**分析**：该条目涉及【气候变化】话题，因来源权威性高，热度上升。
+
+---
+
+### 5. [生态环境部：“土十条”实施十年来累计完成1330余个重污染地块修复 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QcjdTeGtCbnZrcnhwREZ5Y1hDUmVsQktIak9LNjFEZ0kza3JPSzdlcElwQUhGMlU1ZEE4NFpKQ0g3S3k5czllVzdSOFA2YmZZcDB3QmwzMmlpdWVwN3RZSg?oc=5)
 
 - **来源**：Google News 生态环境
-- **热度**：92.0
-- **发布时间**：2026-12-28T11:23:00+00:00
-- **关键词**：土壤污染, 生态环境
-
-> 生态环境部回应化工旧址土壤污染治理，以北京通州、长江沿线为探路地，探索治理路径。
-
-**分析**：该条目涉及【土壤污染】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 2. [39个城市开展深化气候适应型城市建设试点，生态环境部：推动多地复制推广 - Jiemian.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZVEZXazFPVHZIMzFvUHVRVDB3YS1xVnREZFptYm9Bd2ozSDU0cjNWNEM2aHJTYzFld2VFTU5RcEtKc2RUWHV4UWNRd1VaU2lDUFJTVzduTDQ?oc=5)
-
-- **来源**：Google News 气候变化
-- **热度**：90.7
-- **发布时间**：2026-12-28T07:53:28+00:00
+- **热度**：81.5
+- **发布时间**：2026-12-29T01:52:43+00:00
 - **关键词**：生态环境
 
-> 生态环境部启动39城气候适应型城市试点，旨在推动经验在多地复制推广，提升城市气候韧性。
+> 生态环境部“土十条”实施十年，累计完成1330余个重污染地块修复，显著改善土壤环境质量。
 
-**分析**：该条目涉及【气候适应型城市】话题，因来源较权威且发布时间较新，热度上升。
+**分析**：该条目涉及【重污染地块修复】话题，因来源较权威且发布时间较新，热度上升。
 
 ---
 
-### 3. [生态环境部：完善适应气候变化工作体系，将编制中国气候风险区划 - 新京报](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oVkxHMGh5MVRVTVdzUm5tQkN3WHd5QWNabXJERTFzS0ZLTFhpMmE5bmdPN2dBTWFGaWROQmNGcmlUX1lMQl9NR2FVVXdUQXluVzFYTHpFS0swZTZ5SnhaWnpwV1M?oc=5)
+### 6. [生态环境部：完善适应气候变化工作体系，将编制中国气候风险区划 - 新京报](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oVkxHMGh5MVRVTVdzUm5tQkN3WHd5QWNabXJERTFzS0ZLTFhpMmE5bmdPN2dBTWFGaWROQmNGcmlUX1lMQl9NR2FVVXdUQXluVzFYTHpFS0swZTZ5SnhaWnpwV1M?oc=5)
 
 - **来源**：Google News 气候变化
-- **热度**：89.5
+- **热度**：81.3
 - **发布时间**：2026-12-28T07:48:00+00:00
 - **关键词**：气候变化, 生态环境
 
-> 生态环境部计划完善气候变化适应体系，将编制中国气候风险区划，提升风险防范能力。
+> 生态环境部完善适应气候变化工作体系，计划编制中国气候风险区划以指导应对气候风险。
 
-**分析**：该条目涉及【生态环境部】话题，因来源较权威且发布时间较新，热度上升。
+**分析**：该条目涉及【生态环境部】话题，因来源较权威且多家媒体同题报道，热度上升。
 
 ---
 
-### 4. [噪声污染去年列全国各类环境问题信访举报第一！生态环境部回应 - 北京日报](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQTN2amlJcDJfTkFNU09QT3VDQUl3Uk1OQ2RRMGppNi1maG1iSUJVZnFPdWNhTm5HcWF6bWdGT0c0SF9PZG9Ub0hZMWx1Tm0wT1V0Z0lwUC1lalRXRXJRZUpOVjJkdzYwZGs5SmtrbElHVkdjaGJ4dnV0Uk0zMm4tcw?oc=5)
+### 7. [监测为民！省生态环境厅这一案例入选全省党建创新案例 - 搜狐网](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWFhNcm5pOUlCNUh6RFVTZHRiejZiMHRsRTJ6RWIzajJleUlJS25laTlFM0xDTkF5dVZJUVUxdEpCM2pFbzlFbnphdjBoSnhBVXVmMDczemFUOE9oNzZxc2t6YW13cWo0SXpBN3k5VEwxVm4tdkdVcWgzM1BmR1NCY2s1d1EwZVdXb1REQQ?oc=5)
 
 - **来源**：Google News 生态环境
-- **热度**：89.2
-- **发布时间**：2026-12-28T06:28:57+00:00
+- **热度**：79.5
+- **发布时间**：2026-12-29T10:42:35+00:00
 - **关键词**：生态环境
 
-> 生态环境部回应噪声污染去年全国环境信访举报第一，说明噪音问题严重，正加强监管与治理。
+> 省生态环境厅案例入选全省党建创新案例，聚焦生态环境监测服务民生实践。
 
-**分析**：该条目涉及【噪声污染】话题，因来源较权威且发布时间较新，热度上升。
+**分析**：该条目涉及【生态环境监测】话题，因来源较权威且发布时间较新，热度上升。
 
 ---
 
-### 5. [如何应对超强厄尔尼诺？生态环境部：将编制中国气候风险区划 - 京报网](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuaFYxeDJjenFpN1NuVGhkZHBXRFUtY044QkwzWEFNWXVFUEtFV3V1M2VoaXltYm5kRko1VC1SSElqdWl0c2FndWlZT09KeXhFck5PNTJUSjhjZkZfOUE?oc=5)
-
-- **来源**：Google News 气候变化
-- **热度**：88.7
-- **发布时间**：2026-12-28T09:26:35+00:00
-- **关键词**：生态环境
-
-> 生态环境部将编制中国气候风险区划，以应对超强厄尔尼诺等气候极端事件，提升应对能力。
-
-**分析**：该条目涉及【超强厄尔尼诺】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 6. [生态环境部：畜禽养殖污染防治用上数智手段 - 新京报](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtemF2MDg3NU51ZEpMMENnSXBiOWMzMzFTcmttY0lQYUJFTzdaQmRlSUY5RXJ2bXhVTHdtRFNjMU1zY0lrY0UyTGx5ZEZLSXZwV184YlFycEw4YUR5MUJTUFNFWWI?oc=5)
+### 8. [[新闻直播间]生态环境部 净土保卫战持续推进 筑牢土壤环境安全 - CCTV节目官网](https://news.google.com/rss/articles/CBMidkFVX3lxTE9yQWRraTNmNENLOW1NX2ExLWIwM2hVWEluUWJFbUtmblhUOXBWakpwWm1wbkNYZklRWERHbzU5T3EwU2tsNjU0TkRWaTgyS29XTWVQRkFHU29sZXJtRlowQVFWOFNubjg3ZnRXeDA1T29hUmRJQXc?oc=5)
 
 - **来源**：Google News 生态环境
-- **热度**：88.6
-- **发布时间**：2026-12-28T08:46:00+00:00
-- **关键词**：生态环境, 污染防治
-
-> 生态环境部推动畜禽养殖污染防治利用数字化手段提升治理效率，助力行业绿色转型升级。
-
-**分析**：该条目涉及【生态环境部】话题，因来源较权威且发布时间较新，热度上升。
-
----
-
-### 7. [2026年生态文明论坛在广西贺州举行 - 中华人民共和国生态环境部](https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZhWE1MLUw3ejFlcUNjUGFrYU42Q2tKRE4xUE1TQThKS24wZDdOeHI2bWpiN3hyU1FyZ1VQSDFBalZTcmtxc0xPdWxOV1VZaHh0RXpFdGJIZ3VoUnd1VUVpWmdMOTZ3a0cwR2RnY3drVGhTVnc?oc=5)
-
-- **来源**：Google News 生态环境
-- **热度**：84.7
-- **发布时间**：2026-12-27T15:53:04+00:00
+- **热度**：78.9
+- **发布时间**：2026-12-28T04:09:00+00:00
 - **关键词**：生态环境
 
-> 2026年生态文明论坛在广西贺州开幕，汇聚各方共议生态文明建设新路径，推动区域可持续发展。
+> 生态环境部持续推进净土保卫战，筑牢土壤环境安全防线，持续加强土壤污染防治力度。
 
-**分析**：该条目涉及【生态文明论坛】话题，因来源较权威且多家媒体同题报道，热度上升。
-
----
-
-### 8. [生态环境部：切断重金属入田路径 守牢农用地土壤安全底线 - 中国经济网](https://news.google.com/rss/articles/CBMid0FVX3lxTFBaUzhxZnFPRkpYcVpHVVg0d0RzOU5JNm95a0FtSklwck1janJ4MktjbDVLLWI2QkdobHg0N2xoQTlxMjMzZW56aFZwTFZwenZZRU96NlNQb3U2cXE0UVhvaFRkUFhSdkNmcVFhVXMzcDdvZ2ZJZkZn?oc=5)
-
-- **来源**：Google News 环境污染
-- **热度**：83.6
-- **发布时间**：2026-12-28T08:35:00+00:00
-- **关键词**：重金属, 生态环境
-
-> 生态环境部部署切断重金属入农田路径，筑牢农用地土壤安全防线，守护耕地质量安全。
-
-**分析**：该条目涉及【重金属】话题，因来源较权威且发布时间较新，热度上升。
+**分析**：该条目涉及【生态环境部】话题，因来源较权威且多家媒体同题报道，热度上升。
 
 ---
 
-### 9. [央视曝光酒厂废水外排污染环境 中国多地开展排查整改 - 联合早报](https://news.google.com/rss/articles/CBMia0FVX3lxTE1rRV9sOHhXQTdsV3RpR3VxbjRfZk1tT0c2RXBCMUluY2owTTJvOVg2ejlkVnFlVUJqVUQ1dDJsUzc5UVNlVXllSThPOUI0NkFicU9pXzdwbWRJNkgwajA1eDEzVk5icTI3Umow?oc=5)
+### 9. [Spatially compounding extreme precipitation disproportionately disrupts intercity human mobility](https://iopscience.iop.org/article/10.1088/1748-9326/aece1f)
 
-- **来源**：Google News 环境污染
-- **热度**：80.9
-- **发布时间**：2026-12-28T01:58:32+00:00
+- **来源**：Environmental Research Letters
+- **热度**：78.3
+- **发布时间**：2026-12-29T00:00:00+00:00
 
-> 央视报道酒厂废水外排污染环境，多地随即成立联合调查组开展排查整改，严惩环境违法行为。
+> 尽管关于空间叠加型极端降水暴露及其预测变化的研究日益增多，但关于此类同时暴露对城际人口流动影响的证据仍然有限。城际人口流动在维持城市间的经济和社会互动方面发挥着基础性作用，因此为理解空间叠加型极端降水对社会的影响提供了一个独特的视角。 本研究在中国范围内开展了一项评估，旨在考察空间叠加的极端降水是否会对城际人口流动造成不成比例的干扰。我们将基于手机定位的移动数据与气象再分析数据相结合，估算了一组高维固定效应模型。 结果表明，两座城市同时发生极端降水，会导致两地间人员流动量估计减少5.7%。这一降幅是两座城市分别发生极端降水所导致的人员流动中断总和的两倍以上，表明其影响被放大。 进一步分析表明，这种放大效应在短、中、长距离城市对以及工作日和非工作日均保持显著且幅度相近，但在北方城市对中比南方城市对更为明显。 此外，“海绵城市”建设——一种旨在改善雨水管理和增强防洪韧性的城市适应策略——似乎能够缓解空间叠加的极端降水对城际人员流动的放大效应，但仅当出发地和目的地均为“海绵城市”时才有效。 总体而言，这些研究结果为空间叠加的气候极端事件所产生的放大社会影响提供了直接的实证支持，并强调了在高度互联的城市之间以及主要城市群内部开展协调一致的气候适应行动对于减轻此类影响的重要性。
 
-**分析**：该条目涉及【酒厂废水外排】话题，因来源较权威且发布时间较新，热度上升。
+**分析**：该条目涉及【极端降水】话题，因来源权威性高，热度上升。
 
 ---
 
-### 10. [Climate Models Are Underestimating the Risk of Extreme Heat Waves](https://e360.yale.edu/digest/climate-models-heat-waves)
+### 10. [Seven pieces of good US environment news that defied Trump’s rollbacks](https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks)
 
-- **来源**：Yale Environment 360
-- **热度**：79.1
-- **发布时间**：2026-12-28T08:00:00+00:00
+- **来源**：The Guardian Environment
+- **热度**：78.1
+- **发布时间**：2026-12-28T13:00:22+00:00
+- **关键词**：生态系统, 环境保护
 
-> 最新研究表明，未来几年，危险的热浪、洪水和干旱将比预期更加剧烈、更加频繁。在 E360 上阅读更多内容 →
+> 尽管总统执意要取消各项保护措施，研究人员和活动人士仍取得了重要胜利。尽管美国经历了一年的政治动荡，环保活动人士仍在州和地方层面取得了重要胜利。尽管特朗普政府持续削弱一系列环境保护措施——包括取消对国家森林的保护措施、开放野生动物栖息地以进行伐木和采矿活动，以及废除政府限制导致气候变暖的污染物的权力——但2026年，环保人士、立法者和研究人员在保护陆地和海洋生态系统方面也取得了显著进展。 继续阅读...
 
-**分析**：该条目涉及【洪水】话题，因来源权威性高且发布时间较新，热度上升。
+**分析**：该条目涉及【斯坦福大学】话题，因来源权威性高，热度上升。
 
 ---

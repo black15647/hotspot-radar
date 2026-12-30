@@ -16829,3 +16829,120 @@
 
 ---
 
+## 2026-12-30
+
+**今日高频关键词**：`#绿色低碳` `#生态环境` `#能源转型` `#环境保护` `#厄尔尼诺`
+
+**今日 Top10 热点**
+
+### 1. Low-carbon landscapes of disparity: a granular geospatial assessment of the demographics of renewable energy siting in the United States
+- **来源**：Environmental Research Letters
+- **热度**：89.2
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aece23
+- **摘要**：建筑和能源供应方面的低碳能源转型正在改变大型和分散式基础设施的选址模式，包括哪些社区距离公用事业规模（⩾1 MW）的太阳能和陆上风电项目最近。 可再生能源领域的文献已记录了选址问题日益加剧的冲突，以及社区在公平正义方面的关切，其中包括实际存在的和被认为存在的当地环境风险。目前尚不清楚这种选址是否遵循了其他能源基础设施中已记录的种族和经济模式。 基于美国本土48州内6455个太阳能项目和1328个风电项目的数据集，我们发现这种关联既取决于技术类型，也取决于项目规模。 黑人和西班牙裔人口比例较高且人口密度较大的县，其太阳能项目数量更多；在通勤范围内，太阳能项目更靠近黑人、西班牙裔和亚裔比例较高的社区。 风电选址在两个尺度上均遵循资源分布规律；其唯一一致的人口统计学关联是：美洲印第安人和阿拉斯加原住民比例较高的地区，风电项目数量较少，且距离这些项目更远。这些发现表明，当项目的许可或部署允许选择时，选址将靠近少数族裔人口聚集区。 采用综合“少数族裔”指标、单尺度设计及合并模型的研究方法可能会掩盖这些模式。我们注意到，相关性较为温和；家庭收入与这两种技术的选址均无关联；且距离本身并不构成危害的证据。本文还讨论了这些发现对选址政策及环境正义筛查工具的启示。
+- **分析**：该条目涉及【可再生能源】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 2. The Global Impact of El Niño, as Shown in NASA Imagery
+- **来源**：Yale Environment 360
+- **热度**：87.1
+- **链接**：https://e360.yale.edu/digest/nasa-satellite-images-2026
+- **摘要**：据世界气象组织称，当前正在发生的厄尔尼诺现象是有记录以来最强烈的，科学家表示，这一气候现象将在未来数月内继续影响全球各地的天气。厄尔尼诺现象的影响如此深远，甚至在卫星图像中都能观察到。在 E360 上阅读更多内容 →
+- **分析**：该条目涉及【气候现象】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 3. Decarbonization pathways and equity implications of Pakistan’s climate ambition
+- **来源**：Environmental Research Letters
+- **热度**：86.6
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aed177
+- **摘要**：如果没有明确的技术路径和投资时间表，气候承诺就可能难以落实。包括巴基斯坦在内的许多签署《巴黎协定》的发展中经济体都面临着这一挑战。 本研究首次对巴基斯坦的能源转型进行了多模型评估，利用MESSAGEix-Pakistan（成本优化模型）和全球变化分析模型（GCAM）-Pakistan（市场均衡模型），针对以下四种情景评估了技术路径、投资需求及公平性影响：当前措施（CMs）、 无条件国家自主贡献（NDC）、有条件国家自主贡献（NDC）以及净零（NZ）。两种模型均表明，在“当前措施”情景下，巴基斯坦的能源系统将日益依赖化石燃料，到2050年，化石燃料在一次能源中的使用量将增加2.1至3.6倍。 实现无条件NDC所需的能源供应投资仅比CMs多6%，因此这是一条“无悔”路径。实现NZ则需要比CMs增加160%的累计能源供应投资。有条件NDC所需的近期投资高于NZ，这主要归因于太阳能、电网和储能方面的需求。 在NZ路径下，电力部门将在MESSAGEix-巴基斯坦模型中于2050年前实现全面脱碳，而GCAM-巴基斯坦模型则保留少量残余排放，这些排放通过配备碳捕获与封存技术的生物能源得到抵消。在两种模型中，NZ路径均要求交通和建筑领域实现快速电气化。 当将国家自主贡献（NDC）减排目标应用于模型模拟的基准排放量（而非官方预测）时，无条件路径在2040年前仍符合基于公平原则的全球碳预算分配方案。 在有条件和净零路径下，排放量降至大多数负担分摊阈值以下，从而将国际气候融资重新定义为对全球碳预算减排措施的补偿，而非发展援助。以太阳能为主导的电气化、在具有约束力的目标下逐步减少煤炭使用，以及工业作为减排最困难的部门，这些措施在整个
+- **分析**：该条目涉及【能源转型】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 4. Electronics exporters that retain less value carry more embodied carbon
+- **来源**：Environmental Research Letters
+- **热度**：83.2
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aece20
+- **摘要**：生态不平等交换理论预测，在贸易中保留价值最少的经济体将承担最大的环境成本，但针对整个经济体的测试结果尚无定论。 一个会计恒等式解释了其中的原因：每美元出口的碳排放量是该经济体所从事的产业环节与所进口内容碳强度的加权平均值（权重为价值保留率），因此这种关联的正负号取决于两者之间的差距，而在碎片化的制造链中，这种关联应发生逆转。 利用经合组织（OECD）的温室气体足迹和增加值贸易账户数据（80个经济体，1995–2022年），我发现，在所有经济活动中，价值保留率与每美元出口碳排放量均呈正相关 （斯皮尔曼相关系数 ρ = +0.12），但在计算机、电子和光学产品领域则呈负相关（45个出口国中 ρ = −0.42，28年间均呈负相关；在不使用比率进行检验时，弹性系数为−0.735）。 全经济范围的碳强度和经济复杂性分别削弱了这种关联的约五分之三和五分之一；两者都可能是中介变量，因此这些并非因果份额。 在各经济体内部，该估计值并不精确（−0.19，标准误 0.18）：该梯度描述了碳在出口商之间的分布情况，而非产业升级会产生何种影响。 双边碳交换条件给出了相同的排序（中高收入出口商的中位数为 1.39，高收入出口商为 0.58）。 就边境碳调整而言，将一个经济体电子行业每项直接排放都计入其出口，最多仅占这些出口所包含碳排放量的中位数4.4%，这一上限会随着价值保留率的提高而上升。
+- **分析**：该条目涉及【碳排放】话题，因来源权威性高且发布时间较新，热度上升。
+
+### 5. 聚焦气候安全韧性和绿色低碳转型，气候变化绿皮书《应对气候变化报告（2026）》发布 - 碳道app
+- **来源**：Google News 气候变化
+- **热度**：80.0
+- **链接**：https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSUlRkN3VnX2l3M0lUbmt4RHhGWjZQTDNxUy1DTjNGeEdLbEg2U1Q5TmYtS1B2bkVqOWRoMXpDWDNDMjZmcGpJYlNEYjhJNVExV2VOWWFMbnJqNk9PYkE?oc=5
+- **摘要**：聚焦气候安全韧性和绿色低碳转型，气候变化绿皮书《应对气候变化报告（2026）》发布 - 碳道a
+- **分析**：该条目涉及【气候安全韧性】话题，因来源较权威且发布时间较新，热度上升。
+
+### 6. Seven pieces of good US environment news that defied Trump’s rollbacks
+- **来源**：The Guardian Environment
+- **热度**：78.4
+- **链接**：https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks
+- **摘要**：尽管总统执意要取消各项保护措施，研究人员和活动人士仍取得了重要胜利。尽管美国经历了一年的政治动荡，环保活动人士仍在州和地方层面取得了重要胜利。尽管特朗普政府持续削弱一系列环境保护措施——包括取消对国家森林的保护措施、开放野生动物栖息地以进行伐木和采矿活动，以及废除政府限制导致气候变暖的污染物的权力——但2026年，环保人士、立法者和研究人员在保护陆地和海洋生态系统方面也取得了显著进展。 继续阅读...
+- **分析**：该条目涉及【斯坦福大学】话题，因来源权威性高且多家媒体同题报道，热度上升。
+
+### 7. 宁夏银川市开展大气污染专项夜查行动4家企业被立案调查 - 搜狐网
+- **来源**：Google News 环境污染
+- **热度**：75.3
+- **链接**：https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGpjRmwxRER2cU1vajdIcFpqM3h5VThNY0dOU296LUttTGlQbFRDQWpkMDBHZ24taGRpczVhZWJwNmIxb2VLZFN4dW8xZlJ3V0FVMVpjaFZDUHByc0ktdXJjOVhYY21YZ1RLUVZDNDIyb204X05YN1Bxc2FlRmp2TDBPMElpQ3RVaWJGNw?oc=5
+- **摘要**：宁夏银川市开展大气污染专项夜查行动4家企业被立案调查
+- **分析**：该条目涉及【大气污染】话题，因来源较权威且发布时间较新，热度上升。
+
+### 8. Particle size sets carbon penetration depth in the subantarctic ocean
+- **来源**：PNAS 环境科学
+- **热度**：74.4
+- **链接**：https://www.pnas.org/doi/abs/10.1073/pnas.2608458124?af=R
+- **摘要**：《美国国家科学院院刊》，，，2027年1月。意义：海洋生物泵每年将约10 Gt的碳（C）从表层海洋输送出去。 大多数方法无法追踪这部分碳在500米以下深度的去向。然而，约80%的碳正是被封存在这些更深的区域……
+- **分析**：该条目涉及【海洋生物泵】话题，因来源权威性高，热度上升。
+
+### 9. 生态环境部：“土十条”实施十年来累计完成1330余个重污染地块修复 - ThePaper.cn
+- **来源**：Google News 环境污染
+- **热度**：73.9
+- **链接**：https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QcjdTeGtCbnZrcnhwREZ5Y1hDUmVsQktIak9LNjFEZ0kza3JPSzdlcElwQUhGMlU1ZEE4NFpKQ0g3S3k5czllVzdSOFA2YmZZcDB3QmwzMmlpdWVwN3RZSg?oc=5
+- **分析**：该条目涉及【重污染地块修复】话题，因来源较权威，热度上升。
+
+### 10. Spatially compounding extreme precipitation disproportionately disrupts intercity human mobility
+- **来源**：Environmental Research Letters
+- **热度**：72.7
+- **链接**：https://iopscience.iop.org/article/10.1088/1748-9326/aece1f
+- **摘要**：尽管关于空间叠加型极端降水暴露及其预测变化的研究日益增多，但关于此类同时暴露对城际人口流动影响的证据仍然有限。城际人口流动在维持城市间的经济和社会互动方面发挥着基础性作用，因此为理解空间叠加型极端降水对社会的影响提供了一个独特的视角。 本研究在中国范围内开展了一项评估，旨在考察空间叠加的极端降水是否会对城际人口流动造成不成比例的干扰。我们将基于手机定位的移动数据与气象再分析数据相结合，估算了一组高维固定效应模型。 结果表明，两座城市同时发生极端降水，会导致两地间人员流动量估计减少5.7%。这一降幅是两座城市分别发生极端降水所导致的人员流动中断总和的两倍以上，表明其影响被放大。 进一步分析表明，这种放大效应在短、中、长距离城市对以及工作日和非工作日均具有显著性且幅度相近，但在北方城市对中比南方城市对更为明显。 此外，“海绵城市”建设——一种旨在改善雨水管理和增强防洪韧性的城市适应策略——似乎能够缓解空间叠加的极端降水对城际人员流动的放大效应，但仅当出发地和目的地均为“海绵城市”时才有效。 总体而言，这些研究结果为空间叠加的气候极端事件所产生的放大社会影响提供了直接的实证支持，并强调了在高度互联的城市之间以及主要城市群内部开展协调一致的气候适应行动对于减轻此类影响的重要性。
+- **分析**：该条目涉及【空间叠加型极端降水】话题，因来源权威性高，热度上升。
+
+**今日自动提取候选新词**
+
+- **carbon**（出现 3 次）
+  - 上下文：Low-carbon landscapes of disparity: a granular geospatial assessment of the demographics of renewable energy siting in the United States
+  - 上下文：Electronics exporters that retain less value carry more embodied carbon
+  - 上下文：Particle size sets carbon penetration depth in the subantarctic ocean
+- **气候**（出现 3 次）
+  - 上下文：聚焦气候安全韧性和绿色低碳转型，气候变化绿皮书《应对气候变化报告（2026）》发布 - 碳道app
+  - 上下文：张海滨：全球气候治理在曲折中前行|新民环球2026年终特刊⑨ - 上观
+  - 上下文：全球持续变暖 超强厄尔尼诺加剧气候风险 - 中国新闻网
+- **中国**（出现 3 次）
+  - 上下文：全球持续变暖 超强厄尔尼诺加剧气候风险 - 中国新闻网
+  - 上下文：贯通大中小学生态文明教育 - 中国教育新闻网
+  - 上下文：葛锐任安徽省生态环境厅党组书记 - 中国经济网
+- **Science**（出现 3 次）
+  - 上下文：Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules | Science
+  - 上下文：Programmed mineralization of metal oxides by de novo–designed protein templates | Science
+  - 上下文：Templating and confining calcium phosphate mineralization within designed protein assemblies | Science
+- **water**（出现 2 次）
+  - 上下文：Continuous catalytic deep hydrogenation for sustained water-quality risk mitigation of fluorophenol
+  - 上下文：Micro- and macro-scale water quality changes in simulated green building premise plumbing
+- **quality**（出现 2 次）
+  - 上下文：Continuous catalytic deep hydrogenation for sustained water-quality risk mitigation of fluorophenol
+  - 上下文：Micro- and macro-scale water quality changes in simulated green building premise plumbing
+- **全球**（出现 2 次）
+  - 上下文：张海滨：全球气候治理在曲折中前行|新民环球2026年终特刊⑨ - 上观
+  - 上下文：全球持续变暖 超强厄尔尼诺加剧气候风险 - 中国新闻网
+- **新闻网**（出现 2 次）
+  - 上下文：全球持续变暖 超强厄尔尼诺加剧气候风险 - 中国新闻网
+  - 上下文：贯通大中小学生态文明教育 - 中国教育新闻网
+- **mineralization**（出现 2 次）
+  - 上下文：Programmed mineralization of metal oxides by de novo–designed protein templates | Science
+  - 上下文：Templating and confining calcium phosphate mineralization within designed protein assemblies | Science
+- **designed**（出现 2 次）
+  - 上下文：Programmed mineralization of metal oxides by de novo–designed protein templates | Science
+  - 上下文：Templating and confining calcium phosphate mineralization within designed protein assemblies | Science
+- **protein**（出现 2 次）
+  - 上下文：Programmed mineralization of metal oxides by de novo–designed protein templates | Science
+  - 上下文：Templating and confining calcium phosphate mineralization within designed protein assemblies | Science
+
+---
+

@@ -1,0 +1,547 @@
+{
+  "report_date": "2027-01-02",
+  "site_name": "环境学子雷达",
+  "total_items": 14,
+  "snapshot_items": 10,
+  "category_stats": {
+    "气候变化": {
+      "count": 4,
+      "total_heat": 283.1
+    },
+    "能源与碳中和": {
+      "count": 2,
+      "total_heat": 147.8
+    },
+    "污染治理": {
+      "count": 1,
+      "total_heat": 74.4
+    },
+    "环境政策": {
+      "count": 1,
+      "total_heat": 73.0
+    },
+    "科研学术": {
+      "count": 1,
+      "total_heat": 72.2
+    },
+    "水处理": {
+      "count": 1,
+      "total_heat": 67.7
+    },
+    "生态环境": {
+      "count": 2,
+      "total_heat": 130.1
+    },
+    "其他": {
+      "count": 2,
+      "total_heat": 129.4
+    }
+  },
+  "total_sources": 28,
+  "success_sources": 14,
+  "failed_sources": 13,
+  "week_total_items": 162,
+  "week_new_keywords": 73,
+  "policy_ratio": 5.6,
+  "items": [
+    {
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "title_en": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "title_zh": "龙卷风和暴雨袭击洛杉矶，玫瑰碗赛事史上首次被迫中止",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学与环境",
+      "published": "2027-01-01T21:48:47+00:00",
+      "hotness": 79.1,
+      "score_v1": 15.08,
+      "score_v2": 79.1,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 0.75,
+        "base": 25.24,
+        "base_max": 70.0,
+        "time_factor": 0.8354,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "BBC 科学与环境",
+        "raw": 21.08,
+        "display_score": 79.1,
+        "display_mode": "absolute"
+      },
+      "summary": "洪水、疏散以及龙卷风威胁，导致这场比赛在其100多年的历史上首次被迫推迟。",
+      "analysis": "",
+      "topic_tags": [
+        "暴雨"
+      ],
+      "category": "气候变化",
+      "matched_keywords": []
+    },
+    {
+      "title": "Low-carbon landscapes of disparity: a granular geospatial assessment of the demographics of renewable energy siting in the United States",
+      "title_en": "Low-carbon landscapes of disparity: a granular geospatial assessment of the demographics of renewable energy siting in the United States",
+      "title_zh": "低碳景观中的差异：对美国可再生能源选址人口统计特征的精细化地理空间评估",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aece23",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-30T00:00:00+00:00",
+      "hotness": 75.4,
+      "score_v1": 25.3,
+      "score_v2": 75.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 11.2,
+        "topic_score": 13.56,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 7.0,
+        "base": 38.56,
+        "base_max": 70.0,
+        "time_factor": 0.4633,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 17.87,
+        "display_score": 75.4,
+        "display_mode": "absolute"
+      },
+      "summary": "建筑和能源供应方面的低碳能源转型正在改变大型和分散式基础设施的选址模式，包括哪些社区距离公用事业规模（⩾1 MW）的太阳能和陆上风电项目最近。 可再生能源领域的文献已记录了选址问题日益加剧的冲突，以及社区在公平正义方面的关切，其中包括实际存在的和被认为存在的当地环境风险。目前尚不清楚这种选址是否遵循了其他能源基础设施中已记录的种族和经济模式。 基于美国本土48州内6455个太阳能项目和1328个风电项目的数据集，我们发现这种关联既取决于技术类型，也取决于项目规模。 黑人和西班牙裔人口比例较高且人口密度较大的县，其太阳能项目数量更多；在通勤范围内，太阳能项目更靠近黑人、西班牙裔和亚裔比例较高的社区。 风电选址在两个尺度上均遵循资源分布规律；其唯一一致的人口统计学关联是：美洲印第安人和阿拉斯加原住民比例较高的地区，风电项目数量较少，且距离这些项目更远。这些发现表明，当项目的许可或部署允许选择时，选址将靠近少数族裔人口聚集区。 采用综合“少数族裔”指标、单尺度设计及合并模型的研究方法可能会掩盖这些模式。我们注意到，相关性较为温和；家庭收入与这两种技术的选址均无关联；且距离本身并不构成危害的证据。本文还讨论了这些发现对选址政策及环境正义筛查工具的启示。",
+      "analysis": "",
+      "topic_tags": [
+        "可再生能源",
+        "太阳能",
+        "风电"
+      ],
+      "category": "能源与碳中和",
+      "matched_keywords": [
+        "能源转型",
+        "可再生能源",
+        "绿色低碳"
+      ]
+    },
+    {
+      "title": "Coupled modelling of ozone micro/nanobubble generation and enhanced mass transfer for efficient pollutant oxidation",
+      "title_en": "Coupled modelling of ozone micro/nanobubble generation and enhanced mass transfer for efficient pollutant oxidation",
+      "title_zh": "臭氧微/纳米气泡生成与增强质量传递的耦合建模，以实现高效污染物氧化",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0043135426022931?dgcid=rss_sd_all",
+      "source": "Water Research",
+      "published": "2026-12-31T11:49:35.824875+00:00",
+      "hotness": 74.4,
+      "score_v1": 16.35,
+      "score_v2": 74.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 6.87,
+        "topic_score": 6.87,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 28.87,
+        "base_max": 70.0,
+        "time_factor": 0.5891,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 2,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Water Research",
+        "raw": 17.01,
+        "display_score": 74.4,
+        "display_mode": "absolute"
+      },
+      "summary": "研究利用微纳气泡与强化传质耦合模型，高效氧化降解水体污染物。",
+      "analysis": "",
+      "topic_tags": [
+        "污染物氧化"
+      ],
+      "category": "污染治理",
+      "matched_keywords": [
+        "臭氧"
+      ]
+    },
+    {
+      "title": "What else is there to say? Future directions for analysing city plans and policies as indicators of climate adaptation progress",
+      "title_en": "What else is there to say? Future directions for analysing city plans and policies as indicators of climate adaptation progress",
+      "title_zh": "还有什么可说的呢？将城市规划和政策作为气候适应进展指标的未来研究方向",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aece25",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-31T00:00:00+00:00",
+      "hotness": 73.0,
+      "score_v1": 11.83,
+      "score_v2": 73.0,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 8.76,
+        "info_score": 0.0,
+        "base": 29.76,
+        "base_max": 70.0,
+        "time_factor": 0.5369,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": true,
+        "event_size": 2,
+        "event_media_count": 2,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 15.98,
+        "display_score": 73.0,
+        "display_mode": "absolute"
+      },
+      "summary": "探讨城市规划与政策作为气候适应进展指标的分析方向与未来研究路径。",
+      "analysis": "",
+      "topic_tags": [
+        "城市规划",
+        "气候适应",
+        "政策分析"
+      ],
+      "category": "环境政策",
+      "matched_keywords": []
+    },
+    {
+      "title": "Future changes in compound low-solar-low-wind days in China based on high-resolution climate projections",
+      "title_en": "Future changes in compound low-solar-low-wind days in China based on high-resolution climate projections",
+      "title_zh": "基于高分辨率气候预测的中国未来“低日照-低风速”日数的变化趋势",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aecd9a",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-30T00:00:00+00:00",
+      "hotness": 72.4,
+      "score_v1": 21.3,
+      "score_v2": 72.4,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 10.17,
+        "topic_score": 12.53,
+        "topic_burst_score": 2.36,
+        "topic_burst_count": 2,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 33.53,
+        "base_max": 70.0,
+        "time_factor": 0.4633,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 15.54,
+        "display_score": 72.4,
+        "display_mode": "absolute"
+      },
+      "summary": "中国追求碳中和的目标正推动风能和太阳能的快速扩张，而这些能源受天气影响的特性，使电力系统面临复合型能源短缺，这对可再生能源的供应构成了挑战。 本文将“太阳能与风能潜力均低于其历史日数据第10百分位数”的情况定义为复合型“低日照-低风速”（LSLW）日。 低分辨率全球气候模型对于此类极端事件的中尺度地形驱动因素提供的空间细节有限。本研究采用“协调区域气候降尺度实验——区域评估协调输出”（CRCDE-CORE）的高分辨率气候模拟集合，以对不同变暖水平下复合型“低日照-低风速”（LSLW）日数的未来变化进行更细致的空间评估。 未来的变化主要表现为频率增加而非强度增强：在全球变暖3℃的情况下（类似于当前政策下本世纪末的变暖水平），全国平均频率每年增加约4.4天（23%），而强度仅增加约4%。 显著的增加主要集中在中国西部，特别是青藏高原地区，该地区某些季节的季节性发生频率可能翻倍以上。在2 °C变暖情景下，预测的变化大多不显著，且显著信号主要局限于中国西部。 在第10百分位阈值下，极端低日照条件的增强占全国范围内总频率增加量的三分之二以上，风速变化和日照-风速耦合效应虽作用较小，但在区域层面仍具有重要影响；在第20百分位阈值下，日照和风速的贡献程度相当。 这些发现凸显了将复合能源干旱风险纳入可再生能源规划的紧迫性，特别是在资源丰富的西部地区，同时也突显了高分辨率建模在理解复合气候影响对能源系统影响方面的价值。",
+      "analysis": "",
+      "topic_tags": [
+        "太阳能",
+        "风能",
+        "碳中和"
+      ],
+      "category": "能源与碳中和",
+      "matched_keywords": [
+        "碳中和",
+        "可再生能源"
+      ]
+    },
+    {
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "title_en": "Turbulent times for farming and environment - but what's ahead?",
+      "title_zh": "农业与环境正处于动荡时期——但未来会怎样？",
+      "link": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学与环境",
+      "published": "2027-01-02T06:50:25+00:00",
+      "hotness": 72.2,
+      "score_v1": 17.62,
+      "score_v2": 72.2,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 0.75,
+        "base": 16.48,
+        "base_max": 70.0,
+        "time_factor": 0.9358,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "BBC 科学与环境",
+        "raw": 15.42,
+        "display_score": 72.2,
+        "display_mode": "absolute"
+      },
+      "summary": "在经历了一年充满挑战的岁月后，这些行业的部分人士对2027年寄予了希望和期待。",
+      "analysis": "",
+      "topic_tags": [
+        "Winter Fair",
+        "farming commun"
+      ],
+      "category": "科研学术",
+      "matched_keywords": []
+    },
+    {
+      "title": "Warming drives nonlinear sediment phosphorus release under hypoxia, with amplification by bioturbation",
+      "title_en": "Warming drives nonlinear sediment phosphorus release under hypoxia, with amplification by bioturbation",
+      "title_zh": "变暖会驱动缺氧条件下沉积物中磷的非线性释放，且该过程会因生物扰动而加剧",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0043135426022773?dgcid=rss_sd_all",
+      "source": "Water Research",
+      "published": "2026-12-31T11:49:35.824875+00:00",
+      "hotness": 71.3,
+      "score_v1": 12.35,
+      "score_v2": 71.3,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 4.0,
+        "base": 25.0,
+        "base_max": 70.0,
+        "time_factor": 0.5891,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Water Research",
+        "raw": 14.73,
+        "display_score": 71.3,
+        "display_mode": "absolute"
+      },
+      "summary": "气候变暖导致缺氧条件下沉积磷释放呈非线性变化，并被生物扰动显著放大。",
+      "analysis": "",
+      "topic_tags": [
+        "缺氧"
+      ],
+      "category": "气候变化",
+      "matched_keywords": []
+    },
+    {
+      "title": "Three-dimensional building morphology influences satellite-derived evapotranspiration estimates",
+      "title_en": "Three-dimensional building morphology influences satellite-derived evapotranspiration estimates",
+      "title_zh": "三维建筑形态对基于卫星数据的蒸散量估算的影响",
+      "link": "https://iopscience.iop.org/article/10.1088/1748-9326/aed23d",
+      "source": "Environmental Research Letters",
+      "published": "2026-12-31T00:00:00+00:00",
+      "hotness": 68.5,
+      "score_v1": 11.83,
+      "score_v2": 68.5,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 24.0,
+        "base_max": 70.0,
+        "time_factor": 0.5369,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Environmental Research Letters",
+        "raw": 12.89,
+        "display_score": 68.5,
+        "display_mode": "absolute"
+      },
+      "summary": "蒸散量（ET）是决定城市水和能量平衡、调节局部气候的关键过程，但在城市中仍难以量化。三维建筑形态不仅影响蒸散过程，还使卫星观测数据的解释变得复杂。以德克萨斯州奥斯汀市为案例，我们研究了建筑形态如何影响基于卫星数据的蒸散量估算。 我们发现，在平均建筑高度≥5 m的区域，基于卫星数据的蒸散量存在一种与建筑高度相关的偏差，这很可能是因为地表能量平衡算法将建筑阴影带来的降温效应解释为潜热通量的增强。 排除这些区域后，我们发现卫星反演的城市蒸散量与建筑密度之间存在非线性关系：当建筑物占地面积低于地表面积的50%时，蒸散量呈现轻微但统计上无显著性的增加；但当超过该阈值时，蒸散量下降而地表温度上升，这与植被覆盖率的降低相一致。 地表温度-植被三角分析进一步揭示了城市开发区域内不同的蒸散发模式。这些发现突显了当前卫星蒸散发反演在复杂城市环境中的局限性，并为改进卫星反演产品和基于过程的模型中的城市蒸散发表征提供了指导。",
+      "analysis": "",
+      "topic_tags": [
+        "能源与碳中和"
+      ],
+      "category": "气候变化",
+      "matched_keywords": []
+    },
+    {
+      "title": "Stage-specific regulation of porewater cadmium and arsenic in rice paddies using Fe-biochar microcapsules and alternate wetting and drying",
+      "title_en": "Stage-specific regulation of porewater cadmium and arsenic in rice paddies using Fe-biochar microcapsules and alternate wetting and drying",
+      "title_zh": "利用铁生物炭微胶囊和交替湿干法对稻田孔隙水中的镉和砷进行生长阶段特异性调控",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0043135426023080?dgcid=rss_sd_all",
+      "source": "Water Research",
+      "published": "2026-12-31T11:49:35.824875+00:00",
+      "hotness": 67.7,
+      "score_v1": 12.35,
+      "score_v2": 67.7,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 18.0,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 0.0,
+        "base": 21.0,
+        "base_max": 70.0,
+        "time_factor": 0.5891,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "Water Research",
+        "raw": 12.37,
+        "display_score": 67.7,
+        "display_mode": "absolute"
+      },
+      "summary": "利用铁生物炭微囊与交替湿干处理，分级调控水稻田间孔隙水中砷、镉的迁移行为。",
+      "analysis": "",
+      "topic_tags": [
+        "水稻田",
+        "孔隙水",
+        "铁生物炭"
+      ],
+      "category": "水处理",
+      "matched_keywords": []
+    },
+    {
+      "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
+      "title_en": "Conservationists optimistic Florida flamingos can flourish after long absence",
+      "title_zh": "环保人士乐观地认为，在长期缺席后，佛罗里达州的火烈鸟将能繁衍生息",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
+      "source": "The Guardian Environment",
+      "published": "2026-12-31T14:43:00+00:00",
+      "hotness": 65.9,
+      "score_v1": 11.03,
+      "score_v2": 65.9,
+      "score_breakdown": {
+        "algorithm": "v3.0",
+        "dimension_max": {
+          "authority": 18.0,
+          "topic": 18.0,
+          "resonance": 18.0,
+          "information": 16.0
+        },
+        "authority_score": 12.73,
+        "keyword_idf_score": 0.0,
+        "topic_score": 3.0,
+        "topic_burst_score": 0.0,
+        "topic_burst_count": 1,
+        "resonance_score": 0.0,
+        "info_score": 3.0,
+        "base": 18.73,
+        "base_max": 70.0,
+        "time_factor": 0.6039,
+        "density_factor": 1.0,
+        "density_note": "",
+        "repeat_penalty": 1.0,
+        "repeat_excused": false,
+        "event_size": 1,
+        "event_media_count": 1,
+        "event_cluster_source": "ai",
+        "origin_source": "The Guardian Environment",
+        "raw": 11.31,
+        "display_score": 65.9,
+        "display_mode": "absolute"
+      },
+      "summary": "野生动物保护组织希望，这些曾几乎被猎杀至灭绝的鸟类回归后，能很快出现繁殖迹象。佛罗里达州的野生动物保护组织越来越有理由相信，在缺席数十年后，该州火烈鸟种群数量已趋于稳定，随后很快将出现这些鸟类成功繁殖的迹象。20世纪初，火烈鸟在佛罗里达州几乎被猎杀至灭绝，主要原因在于其羽毛——它们那长长的粉红色羽毛曾是女士帽子的热门材料。继续阅读...",
+      "analysis": "",
+      "topic_tags": [
+        "Florida",
+        "wildlife conservation"
+      ],
+      "category": "生态环境",
+      "matched_keywords": []
+    }
+  ]
+}
